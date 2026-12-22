@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHExam Result — LEA Agriculturist Self-Review</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       PHExam Result 100% Design System Tokens
+       ===================================================================== */
+    :root {
+      --bg-canvas: #F3F5F8;
+      --bg-card: #FFFFFF;
+      --navy-deep: #0B253A;
+      --navy-pill: #0B2D45;
+      --accent-p: #1D6FD8;
+      --accent-h: #D95324;
+      --accent-green: #2E7D5B;
+      --border-hairline: #E2E8F0;
+      --text-primary: #0F172A;
+      --text-muted: #475569;
+    }
+
+    html, body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Official PHExam Result Logo */
+    .logo-p {
+      color: #1D6FD8;
+      font-style: italic;
+      font-weight: 900;
+      letter-spacing: -0.05em;
+    }
+    .logo-h {
+      color: #D95324;
+      font-style: italic;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+    }
+    .logo-rest {
+      color: #0B253A;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+
+    /* Centered Dark Navy Pill Navigation Bar */
+    .nav-pill-bar {
+      background: linear-gradient(135deg, #062135 0%, #0B3550 100%);
+      border-radius: 9999px;
+      box-shadow: 0 8px 22px -6px rgba(6, 33, 53, 0.38);
+    }
+
+    .nav-link-active {
+      background: rgba(148, 197, 232, 0.22);
+      box-shadow: inset 0 -2px 0 rgba(125, 211, 252, 0.85);
+      border-radius: 9999px;
+    }
+
+    /* Deep Navy-to-Teal Hero Card */
+    .hero-banner {
+      background: linear-gradient(135deg, #041D30 0%, #09324A 60%, #0F465E 100%);
+      border-radius: 20px;
+      box-shadow: 0 18px 36px -14px rgba(4, 29, 48, 0.45);
+    }
+
+    /* White Bordered Card */
+    .ph-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 16px;
+      box-shadow: 0 4px 14px -4px rgba(15, 23, 42, 0.05);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    .ph-card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px -8px rgba(11, 45, 69, 0.14);
+      border-color: #CBD5E1;
+    }
+
+    /* Subject Pill Tab Switcher */
+    .subject-pill {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 9999px;
+      color: #0B253A;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .subject-pill:hover {
+      border-color: #94A3B8;
+    }
+    .subject-pill-active {
+      background: #0B2D45;
+      border-color: #0B2D45;
+      color: #FFFFFF;
+      box-shadow: 0 6px 14px -4px rgba(11, 45, 69, 0.35);
+    }
+
+    /* Navy-to-Green Progress Bar */
+    .ph-progress-track {
+      background-color: #E2E8F0;
+      border-radius: 9999px;
+      overflow: hidden;
+      height: 8px;
+    }
+    .ph-progress-fill {
+      background: linear-gradient(90deg, #0B2D45 0%, #2E7D5B 100%);
+      height: 100%;
+      border-radius: 9999px;
+      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    .modal-backdrop {
+      background: rgba(4, 29, 48, 0.72);
+      backdrop-filter: blur(4px);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in { animation: fadeIn 0.24s ease-out forwards; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- =====================================================================
+       OFFICIAL LOGO & CENTERED DARK NAVY PILL HEADER
+       ===================================================================== -->
+  <header class="w-full pt-5 pb-3 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto flex flex-col items-center">
+      <!-- Official PHExam Result Logo -->
+      <a href="#home" onclick="navigateTo('home'); return false;" class="flex flex-col items-center mb-4 focus:outline-none">
+        <div class="text-3xl sm:text-4xl leading-none flex items-baseline select-none">
+          <span class="logo-p">P</span><span class="logo-h mr-0.5">H</span><span class="logo-rest">Exam Result</span>
+        </div>
+        <span class="text-[11px] font-semibold tracking-[0.14em] uppercase text-slate-500 mt-1.5">
+          LEA Agriculturist Self-Review
+        </span>
+      </a>
+
+      <!-- Centered Dark Navy Pill Navigation Bar -->
+      <nav aria-label="Primary Navigation" class="nav-pill-bar w-full max-w-3xl px-2 py-1.5 flex items-center justify-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar">
+        <button data-nav="home" onclick="navigateTo('home')" class="nav-btn px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold text-white/90 hover:text-white transition whitespace-nowrap">
+          Home
+        </button>
+        <button data-nav="subjects" onclick="navigateTo('subjects')" class="nav-btn px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold text-white/90 hover:text-white transition whitespace-nowrap">
+          Subjects
+        </button>
+        <button data-nav="soil-science" onclick="openSubject('soil-science')" class="nav-btn px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold text-white/90 hover:text-white transition whitespace-nowrap">
+          Soil Science
+        </button>
+        <button data-nav="crop-science" onclick="openSubject('crop-science')" class="nav-btn px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold text-white/90 hover:text-white transition whitespace-nowrap">
+          Crop Science
+        </button>
+        <button data-nav="progress" onclick="navigateTo('progress')" class="nav-btn px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold text-white/90 hover:text-white transition whitespace-nowrap">
+          Progress
+        </button>
+        <button data-nav="guides" onclick="navigateTo('guides')" class="nav-btn px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold text-white/90 hover:text-white transition whitespace-nowrap">
+          Guides
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MAIN DYNAMIC VIEWPORT
+       ===================================================================== -->
+  <main id="app-root" class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-7"></main>
+
+  <!-- =====================================================================
+       QUIET BOTTOM TRUST FOOTER
+       ===================================================================== -->
+  <footer class="w-full border-t border-slate-200/80 bg-white/75 mt-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 text-center space-y-2">
+      <p class="text-[11px] font-bold tracking-[0.22em] text-[#0B253A] uppercase">
+        VERIFIED &middot; ACCESSIBLE &middot; INDEPENDENT
+      </p>
+      <p class="text-xs text-slate-500 max-w-2xl mx-auto leading-relaxed">
+        Independent self-review portal for the Philippine Licensure Examination for Agriculturists (LEA).
+        Exact book-order hierarchy with no login required &mdash; progress saves privately in your browser.
+      </p>
+      <div class="pt-1 flex items-center justify-center gap-4 text-[11px] text-slate-400">
+        <button onclick="toggleDevMode()" id="dev-mode-toggle" class="hover:text-[#1D6FD8] underline underline-offset-2 transition font-medium">
+          Dev Mode: OFF
+        </button>
+        <span>&bull;</span>
+        <span>Cloudflare Pages Ready</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODULAR ADSTERRA-SAFE TIMED AD-GATE MODAL
+       (No popunders, no smartlinks, no live Adsterra scripts injected yet)
+       ===================================================================== -->
+  <div id="ad-gate-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ad-gate-title">
+    <div class="ph-card w-full max-w-lg p-6 sm:p-7 animate-fade-in relative">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#1D6FD8]">Sponsor Unlock Gate</span>
+          <h3 id="ad-gate-title" class="text-lg sm:text-xl font-extrabold text-[#0B253A] mt-0.5">
+            Unlock Quiz Session
+          </h3>
+        </div>
+        <button onclick="closeAdGate()" aria-label="Close modal" class="p-2 rounded-full text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="text-sm text-slate-600 mb-4 leading-relaxed">
+        Watch this safe sponsor slot to unlock your quiz. No popunders, no redirects, and no inappropriate ads.
+      </p>
+
+      <!-- ADSTERRA_BANNER_SLOT -->
+      <div id="adsterra-banner-slot" class="w-full min-h-[180px] rounded-xl border-2 border-dashed border-slate-200 bg-slate-50 flex flex-col items-center justify-center p-4 text-center mb-5">
+        <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1">Advertisement &middot; Placeholder Mode</span>
+        <p class="text-sm font-bold text-[#0B253A]">Adsterra Safe Display / Native Banner Slot</p>
+        <p class="text-xs text-slate-500 mt-1 max-w-xs">
+          Configured via <code>AD_GATE_CONFIG</code> at the top of the script. Paste your filtered Adsterra banner code here when ready.
+        </p>
+      </div>
+
+      <div class="mb-5">
+        <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+          <span class="text-slate-600" id="ad-gate-status">Unlocking quiz in...</span>
+          <span class="text-[#0B253A]" id="ad-gate-timer">15s</span>
+        </div>
+        <div class="ph-progress-track">
+          <div id="ad-gate-progress" class="ph-progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center gap-2.5">
+        <button id="ad-gate-start-btn" disabled onclick="proceedFromAdGate()" class="w-full sm:flex-1 py-3 px-5 rounded-full font-bold text-sm text-white bg-slate-300 cursor-not-allowed transition flex items-center justify-center gap-2">
+          <span>Please wait (15s)...</span>
+        </button>
+        <button onclick="closeAdGate()" class="w-full sm:w-auto py-3 px-5 rounded-full font-semibold text-sm text-slate-600 border border-slate-200 hover:bg-slate-50 transition">
+          Cancel
+        </button>
+      </div>
+
+      <div id="ad-gate-dev-skip" class="hidden mt-3 text-center">
+        <button onclick="skipAdGateForDev()" class="text-xs font-semibold text-[#1D6FD8] hover:underline">
+          [Dev Mode] Skip timer &amp; start quiz immediately &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container (Zero alert() / confirm() usage) -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm pointer-events-none"></div>
+
+  <!-- =====================================================================
+       EXTERNAL MODULAR DATA FILES (data/ folder)
+       Missing files fail gracefully without crashing the app.
+       ===================================================================== -->
+  <script src="data/soil-science.js"></script>
+  <script src="data/crop-science.js"></script>
+  <script src="data/crop-protection.js"></script>
+  <script src="data/animal-science.js"></script>
+  <script src="data/ag-econ-marketing.js"></script>
+  <script src="data/ag-extension.js"></script>
+
+  <!-- =====================================================================
+       MAIN APPLICATION SCRIPT
+       ===================================================================== -->
+  <script>
+    /* =====================================================================
+       1. MODULAR AD-GATE CONFIGURATION
+       ===================================================================== */
+    const AD_GATE_CONFIG = {
+      countdownSeconds: 15,
+      provider: 'adsterra-placeholder', // Switch to 'adsterra' when banner code is ready
+      bannerHtml: ''                    // Paste safe Adsterra 300x250 / Native snippet here
+    };
+
+    /* =====================================================================
+       2. SUBJECT REGISTRY (Loads any available window.*_DATA module)
+       ===================================================================== */
+    const SUBJECT_REGISTRY = [
+      { id: 'soil-science',    shortLabel: 'Soil Science',     title: 'Soil Science',                    file: 'data/soil-science.js',      globalVar: 'SOIL_SCIENCE_DATA',   expectedTopics: 8,  expectedItems: 750 },
+      { id: 'crop-science',    shortLabel: 'Crop Science',     title: 'Crop Science',                    file: 'data/crop-science.js',      globalVar: 'CROP_SCIENCE_DATA',   expectedTopics: 27, expectedItems: 785 },
+      { id: 'crop-protection', shortLabel: 'Crop Protection',  title: 'Crop Protection',                 file: 'data/crop-protection.js',   globalVar: 'CROP_PROTECTION_DATA',expectedTopics: 18, expectedItems: 750 },
+      { id: 'animal-science',  shortLabel: 'Animal Science',   title: 'Animal Science',                  file: 'data/animal-science.js',    globalVar: 'ANIMAL_SCIENCE_DATA', expectedTopics: 11, expectedItems: 798 },
+      { id: 'ag-econ',         shortLabel: 'Ag. Econ & Mktg',  title: 'Agricultural Economics & Marketing', file: 'data/ag-econ-marketing.js', globalVar: 'AG_ECON_DATA',      expectedTopics: 6,  expectedItems: 750 },
+      { id: 'ag-ext',          shortLabel: 'Ag. Ext & Comm',   title: 'Agricultural Extension & Communication', file: 'data/ag-extension.js', globalVar: 'AG_EXT_DATA',     expectedTopics: 32, expectedItems: 750 }
+    ];
+
+    function getSubjectEntry(id) {
+      return SUBJECT_REGISTRY.find(s => s.id === id) || SUBJECT_REGISTRY[0];
+    }
+
+    function getSubjectData(id) {
+      const entry = getSubjectEntry(id);
+      const data = window[entry.globalVar];
+      return data && Array.isArray(data.topics) ? data : null;
+    }
+
+    /* =====================================================================
+       3. NO-LOGIN LOCAL STORAGE STATE
+       ===================================================================== */
+    const STORAGE_KEY = 'ph_exam_result_lea_v2';
+
+    function defaultState() {
+      return {
+        passedSubtopics: {},   // { [subId]: { score, total, pct, ts } }
+        passedTopics: {},      // { [topicId]: { score, total, pct, ts } }
+        passedCombined: {},    // { [cpId]: { score, total, pct, ts } }
+        unlockedQuizzes: {},   // { [quizKey]: true }
+        devMode: false
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        return { ...defaultState(), ...JSON.parse(raw) };
+      } catch (e) {
+        return defaultState();
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        showToast('Could not save progress to localStorage.', 'error');
+      }
+    }
+
+    let appState = loadState();
+
+    /* =====================================================================
+       4. APP ROUTER & STATE
+       ===================================================================== */
+    let currentView = 'home';
+    let activeSubjectId = 'soil-science';
+    let activeTopicId = null;
+    let activeSubtopicId = null;
+    let activeQuiz = null;
+    let pendingAdGate = null;
+    let adTimerInterval = null;
+    let adSecondsLeft = AD_GATE_CONFIG.countdownSeconds;
+
+    function navigateTo(view, opts = {}) {
+      currentView = view;
+      if (opts.subjectId) activeSubjectId = opts.subjectId;
+      if (opts.topicId !== undefined) activeTopicId = opts.topicId;
+      if (opts.subtopicId !== undefined) activeSubtopicId = opts.subtopicId;
+      updateNavHighlight();
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openSubject(subjectId) {
+      navigateTo('subject', { subjectId, topicId: null, subtopicId: null });
+    }
+
+    function updateNavHighlight() {
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const nav = btn.dataset.nav;
+        const active =
+          nav === currentView ||
+          (currentView === 'subject' && nav === activeSubjectId) ||
+          (nav === 'subjects' && ['lesson', 'quiz'].includes(currentView));
+        btn.classList.toggle('nav-link-active', active);
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('text-white/90', !active);
+      });
+    }
+
+    /* =====================================================================
+       5. PROGRESSION & STATS HELPERS
+       ===================================================================== */
+    function isTopicUnlocked(data, topicIdx) {
+      if (appState.devMode) return true;
+      if (topicIdx === 0) return true;
+      const prevTopic = data.topics[topicIdx - 1];
+      if (!appState.passedTopics[prevTopic.id]) return false;
+      // Check if a 4-topic combined checkpoint immediately followed prevTopic
+      const cp = (data.combinedCheckpoints || []).find(c => c.afterTopic === topicIdx);
+      if (cp && !appState.passedCombined[cp.id]) return false;
+      return true;
+    }
+
+    function isSubtopicUnlocked(data, topicIdx, subIdx) {
+      if (appState.devMode) return true;
+      if (!isTopicUnlocked(data, topicIdx)) return false;
+      if (subIdx === 0) return true;
+      const prevSub = data.topics[topicIdx].subtopics[subIdx - 1];
+      return !!appState.passedSubtopics[prevSub.id];
+    }
+
+    function isTopicQuizUnlocked(data, topicIdx) {
+      if (appState.devMode) return true;
+      const topic = data.topics[topicIdx];
+      if (!topic || !topic.subtopics || topic.subtopics.length === 0) return false;
+      return topic.subtopics.every(s => !!appState.passedSubtopics[s.id]);
+    }
+
+    function isCombinedUnlocked(data, cp) {
+      if (appState.devMode) return true;
+      const startIdx = Math.max(0, cp.afterTopic - 4);
+      const slice = data.topics.slice(startIdx, cp.afterTopic);
+      return slice.length > 0 && slice.every(t => !!appState.passedTopics[t.id]);
+    }
+
+    function getSubjectProgress(entry) {
+      const data = getSubjectData(entry.id);
+      if (!data) return { loaded: false, passedSubs: 0, totalSubs: 0, passedTopics: 0, totalTopics: entry.expectedTopics, pct: 0 };
+      const totalSubs = data.topics.reduce((a, t) => a + (t.subtopics ? t.subtopics.length : 0), 0);
+      const passedSubs = data.topics.reduce((a, t) => a + (t.subtopics ? t.subtopics.filter(s => !!appState.passedSubtopics[s.id]).length : 0), 0);
+      const passedTopics = data.topics.filter(t => !!appState.passedTopics[t.id]).length;
+      const pct = totalSubs > 0 ? Math.round((passedSubs / totalSubs) * 100) : 0;
+      return { loaded: true, passedSubs, totalSubs, passedTopics, totalTopics: data.topics.length, pct };
+    }
+
+    /* =====================================================================
+       6. VIEW RENDERERS
+       ===================================================================== */
+    function render() {
+      const root = document.getElementById('app-root');
+      switch (currentView) {
+        case 'home':     root.innerHTML = renderHome(); break;
+        case 'subjects': root.innerHTML = renderSubjectsOverview(); break;
+        case 'subject':  root.innerHTML = renderSubjectDetail(activeSubjectId); break;
+        case 'lesson':   root.innerHTML = renderLessonReader(); break;
+        case 'quiz':     root.innerHTML = renderQuizRunner(); break;
+        case 'progress': root.innerHTML = renderProgressView(); break;
+        case 'guides':   root.innerHTML = renderGuidesView(); break;
+        default:         root.innerHTML = renderHome();
+      }
+    }
+
+    function renderSubjectPills(selectedId) {
+      return `
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          ${SUBJECT_REGISTRY.map(s => `
+            <button onclick="openSubject('${s.id}')" class="subject-pill ${s.id === selectedId ? 'subject-pill-active' : ''} px-4 py-2 text-xs sm:text-sm font-semibold">
+              ${s.shortLabel}
+            </button>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderHome() {
+      const loadedCount = SUBJECT_REGISTRY.filter(s => !!getSubjectData(s.id)).length;
+      const totalPassedSubs = Object.keys(appState.passedSubtopics).length;
+
+      return `
+        <div class="space-y-8 animate-fade-in">
+          <!-- Deep Navy-to-Teal Hero Card -->
+          <section class="hero-banner px-5 py-9 sm:px-10 sm:py-12 text-center text-white">
+            <div class="inline-flex items-center px-3.5 py-1 rounded-full bg-white/10 border border-white/15 text-[10px] sm:text-[11px] font-bold tracking-[0.16em] uppercase text-sky-100 mb-5">
+              INDEPENDENT PHILIPPINE EXAM REVIEWER
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-black uppercase tracking-tight leading-tight max-w-2xl mx-auto">
+              LEA AGRICULTURIST SELF-REVIEW
+            </h1>
+            <p class="text-sm sm:text-base text-slate-200/90 mt-3 max-w-xl mx-auto leading-relaxed">
+              Learn first, pass the quiz, unlock the next topic &mdash; no login required.
+            </p>
+
+            <!-- White Rounded Quick-Jump Bar -->
+            <div class="bg-white rounded-2xl p-2 sm:p-2.5 max-w-2xl mx-auto mt-7 shadow-lg flex flex-col sm:flex-row gap-2 text-left">
+              <select id="hero-subject-select" class="flex-1 px-3.5 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-[#0B253A] focus:outline-none focus:ring-2 focus:ring-[#1D6FD8]">
+                ${SUBJECT_REGISTRY.map(s => {
+                  const ok = !!getSubjectData(s.id);
+                  return `<option value="${s.id}" ${s.id === activeSubjectId ? 'selected' : ''}>${s.title} ${ok ? '— Ready' : '— Pending Upload'}</option>`;
+                }).join('')}
+              </select>
+              <button onclick="jumpFromHero()" class="px-6 py-3 rounded-xl bg-[#0B2D45] hover:bg-[#0B3550] text-white text-sm font-bold transition whitespace-nowrap">
+                Jump to Subject &rarr;
+              </button>
+            </div>
+
+            <!-- Two Pill CTA Buttons -->
+            <div class="flex flex-wrap items-center justify-center gap-3 mt-6">
+              <button onclick="openSubject('soil-science')" class="px-6 py-2.5 rounded-full bg-white text-[#0B253A] text-sm font-bold hover:bg-slate-100 transition shadow">
+                Start Reviewing
+              </button>
+              <button onclick="navigateTo('progress')" class="px-6 py-2.5 rounded-full bg-white/10 border border-white/25 text-white text-sm font-semibold hover:bg-white/20 transition">
+                My Progress (${totalPassedSubs} passed)
+              </button>
+            </div>
+          </section>
+
+          <!-- 6-Subject Pill Tab Switcher -->
+          ${renderSubjectPills(activeSubjectId)}
+
+          <!-- 6-Subject Card Grid -->
+          <section>
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="text-sm sm:text-base font-extrabold uppercase tracking-wider text-[#0B253A]">
+                All 6 LEA Subjects (${loadedCount}/6 Data Files Loaded)
+              </h2>
+              <button onclick="navigateTo('subjects')" class="text-xs sm:text-sm font-semibold text-[#1D6FD8] hover:underline">
+                View overview &rarr;
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              ${SUBJECT_REGISTRY.map(entry => {
+                const p = getSubjectProgress(entry);
+                return `
+                  <article onclick="openSubject('${entry.id}')" class="ph-card ph-card-hover p-5 cursor-pointer flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-[10px] font-bold uppercase tracking-[0.12em] ${p.loaded ? 'text-[#2E7D5B]' : 'text-slate-400'}">
+                          ${p.loaded ? '&#9679; MODULE LOADED' : 'PENDING DATA FILE'}
+                        </span>
+                        <span class="text-[11px] font-semibold text-slate-400">${p.totalTopics} Topics &middot; ${entry.expectedItems} Items</span>
+                      </div>
+                      <h3 class="text-lg font-extrabold text-[#0B253A] mt-1">${entry.title}</h3>
+                      <p class="text-xs text-slate-500 mt-1">
+                        ${p.loaded ? `${p.totalSubs} lessons ready in exact book order.` : `Awaiting <code>${entry.file}</code>`}
+                      </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100">
+                      <div class="ph-progress-track mb-2">
+                        <div class="ph-progress-fill" style="width: ${p.pct}%"></div>
+                      </div>
+                      <div class="flex items-center justify-between text-xs">
+                        <span class="text-slate-500 font-medium">
+                          ${p.loaded ? `${p.passedSubs} / ${p.totalSubs} subtopics passed` : 'Not uploaded yet'}
+                        </span>
+                        <span class="font-bold text-[#0B253A]">${p.pct}%</span>
+                      </div>
+                    </div>
+                  </article>
+                `;
+              }).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function jumpFromHero() {
+      const sel = document.getElementById('hero-subject-select');
+      if (sel) openSubject(sel.value);
+    }
+
+    function renderSubjectsOverview() {
+      return `
+        <div class="space-y-6 animate-fade-in">
+          <div class="text-center max-w-2xl mx-auto">
+            <h1 class="text-2xl sm:text-3xl font-black uppercase text-[#0B253A] tracking-tight">LEA Subject Modules</h1>
+            <p class="text-sm text-slate-600 mt-1.5">
+              Each subject loads independently from <code>data/</code> in exact book order with 2 balanced subtopics per topic.
+            </p>
+          </div>
+          ${renderSubjectPills(activeSubjectId)}
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            ${SUBJECT_REGISTRY.map(entry => {
+              const p = getSubjectProgress(entry);
+              return `
+                <article class="ph-card p-5 flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <span class="text-[11px] font-bold uppercase tracking-wider ${p.loaded ? 'text-[#2E7D5B]' : 'text-amber-600'}">
+                        ${p.loaded ? 'READY' : 'PENDING UPLOAD'}
+                      </span>
+                      <span class="text-[11px] font-mono text-slate-400">${entry.file}</span>
+                    </div>
+                    <h2 class="text-lg font-extrabold text-[#0B253A] mt-1">${entry.title}</h2>
+                    <div class="ph-progress-track my-3">
+                      <div class="ph-progress-fill" style="width: ${p.pct}%"></div>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between text-xs mt-1">
+                    <span class="text-slate-500">${p.loaded ? `${p.passedTopics}/${p.totalTopics} topics passed` : `${entry.expectedTopics} topics expected`}</span>
+                    <button onclick="openSubject('${entry.id}')" class="font-bold text-[#1D6FD8] hover:underline">Open &rarr;</button>
+                  </div>
+                </article>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSubjectDetail(subjectId) {
+      const entry = getSubjectEntry(subjectId);
+      const data = getSubjectData(subjectId);
+
+      if (!data) {
+        return `
+          <div class="space-y-6 animate-fade-in">
+            ${renderSubjectPills(subjectId)}
+            <div class="ph-card p-8 sm:p-10 text-center max-w-2xl mx-auto">
+              <div class="inline-flex items-center px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-[11px] font-bold uppercase tracking-wider mb-3">
+                Data Module Pending
+              </div>
+              <h1 class="text-2xl font-black text-[#0B253A]">${entry.title}</h1>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                This subject's data file has not been added yet. Upload <code class="px-2 py-0.5 rounded bg-slate-100 text-[#0B253A] font-semibold">${entry.file}</code> to your GitHub <code>data/</code> folder and refresh Cloudflare Pages to unlock all ${entry.expectedTopics} topics.
+              </p>
+              <button onclick="openSubject('soil-science')" class="mt-6 px-6 py-2.5 rounded-full bg-[#0B2D45] text-white text-sm font-bold hover:bg-[#0B3550] transition">
+                Browse Loaded Subjects &rarr;
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      const p = getSubjectProgress(entry);
+
+      return `
+        <div class="space-y-6 animate-fade-in">
+          ${renderSubjectPills(subjectId)}
+
+          <!-- Subject Hero Banner -->
+          <section class="hero-banner px-6 py-7 text-white flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-sky-200">EXACT BOOK ORDER &middot; ${data.topics.length} TOPICS</span>
+              <h1 class="text-2xl sm:text-3xl font-black uppercase tracking-tight mt-1">${data.title}</h1>
+              <p class="text-sm text-slate-200/90 mt-1">${data.subtitle || 'GreenEMPIRE Licensure Examination in Agriculture Reviewer'}</p>
+            </div>
+            <div class="bg-white/10 border border-white/15 rounded-2xl px-5 py-3 text-center shrink-0">
+              <div class="text-2xl font-black">${p.pct}%</div>
+              <div class="text-[10px] uppercase tracking-widest text-sky-100">Mastery</div>
+            </div>
+          </section>
+
+          <!-- Topics & 2 Subtopics Each -->
+          <div class="space-y-4">
+            ${data.topics.map((topic, tIdx) => {
+              const tUnlocked = isTopicUnlocked(data, tIdx);
+              const tPassed = appState.passedTopics[topic.id];
+              const tQuizReady = isTopicQuizUnlocked(data, tIdx);
+              const cp = (data.combinedCheckpoints || []).find(c => c.afterTopic === (tIdx + 1));
+
+              let html = `
+                <article class="ph-card p-5 sm:p-6 ${!tUnlocked ? 'opacity-80 bg-slate-50/70' : ''}">
+                  <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 pb-4 border-b border-slate-100">
+                    <div>
+                      <span class="text-[11px] font-bold uppercase tracking-[0.12em] ${tUnlocked ? 'text-[#1D6FD8]' : 'text-slate-400'}">
+                        TOPIC ${topic.number}
+                      </span>
+                      <h2 class="text-lg sm:text-xl font-extrabold text-[#0B253A] mt-0.5">${topic.title}</h2>
+                    </div>
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold self-start ${
+                      tPassed ? 'bg-emerald-100 text-emerald-800' :
+                      tUnlocked ? 'bg-sky-50 text-[#0B253A]' :
+                      'bg-slate-200 text-slate-600'
+                    }">
+                      ${tPassed ? `&#10003; Passed (${tPassed.pct}%)` : tUnlocked ? 'Unlocked' : '&#128274; Locked'}
+                    </span>
+                  </div>
+
+                  <div class="mt-4 space-y-2.5">
+                    ${(topic.subtopics || []).map((sub, sIdx) => {
+                      const sUnlocked = isSubtopicUnlocked(data, tIdx, sIdx);
+                      const sPassed = appState.passedSubtopics[sub.id];
+                      return `
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-xl border ${sPassed ? 'border-emerald-200 bg-emerald-50/40' : sUnlocked ? 'border-slate-200 bg-white' : 'border-slate-100 bg-slate-50'}">
+                          <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                              <span class="text-sm font-bold text-[#0B253A]">${sub.title}</span>
+                              ${sPassed ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">&#10003; ${sPassed.score}/${sPassed.total}</span>` : ''}
+                            </div>
+                            <p class="text-xs text-slate-500 mt-0.5">Read manual notes first, then ${(sub.quiz || []).length}-item quiz (pass &ge; 4/5)</p>
+                          </div>
+                          <button ${!sUnlocked ? 'disabled' : ''} onclick="navigateTo('lesson', { subjectId: '${subjectId}', topicId: '${topic.id}', subtopicId: '${sub.id}' })" class="px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap transition ${
+                            sUnlocked ? 'bg-[#0B2D45] hover:bg-[#0B3550] text-white' : 'bg-slate-200 text-slate-500 cursor-not-allowed'
+                          }">
+                            ${sPassed ? 'Review Lesson &rarr;' : sUnlocked ? 'Read Lesson &rarr;' : '&#128274; Locked'}
+                          </button>
+                        </div>
+                      `;
+                    }).join('')}
+                  </div>
+
+                  <!-- Topic Quiz Row -->
+                  <div class="mt-4 pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                      <div class="text-xs font-bold uppercase tracking-wider text-[#0B253A]">Topic ${topic.number} Mastery Quiz</div>
+                      <p class="text-xs text-slate-500">Strictly from Topic ${topic.number} questions. Pass &ge; 80% to unlock next topic.</p>
+                    </div>
+                    <button ${!tQuizReady ? 'disabled' : ''} onclick="openAdGate('topic', '${subjectId}', '${topic.id}')" class="px-5 py-2.5 rounded-full text-xs font-bold whitespace-nowrap transition ${
+                      tPassed ? 'bg-[#2E7D5B] text-white' :
+                      tQuizReady ? 'bg-[#1D6FD8] hover:bg-blue-700 text-white shadow' :
+                      'bg-slate-200 text-slate-500 cursor-not-allowed'
+                    }">
+                      ${tPassed ? 'Retake Topic Quiz' : tQuizReady ? 'Watch Ad to Unlock Topic Quiz &rarr;' : '&#128274; Pass Both Subtopics First'}
+                    </button>
+                  </div>
+                </article>
+              `;
+
+              // 4-Topic Combined Checkpoint Quiz
+              if (cp) {
+                const cpPassed = appState.passedCombined[cp.id];
+                const cpReady = isCombinedUnlocked(data, cp);
+                const passPct = Math.round((cp.passingScore || 0.9) * 100);
+                html += `
+                  <div class="ph-card p-5 border-l-4 border-l-[#1D6FD8] bg-sky-50/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                      <span class="text-[11px] font-bold uppercase tracking-[0.12em] text-[#1D6FD8]">4-TOPIC CHECKPOINT</span>
+                      <h3 class="text-base font-extrabold text-[#0B253A] mt-0.5">${cp.title}</h3>
+                      <p class="text-xs text-slate-600 mt-0.5">Assembled strictly from the 4 preceding topics. Pass &ge; ${passPct}% to unlock the next block.</p>
+                    </div>
+                    <button ${!cpReady ? 'disabled' : ''} onclick="openAdGate('combined', '${subjectId}', '${cp.id}')" class="px-5 py-2.5 rounded-full text-xs font-bold whitespace-nowrap transition ${
+                      cpPassed ? 'bg-[#2E7D5B] text-white' :
+                      cpReady ? 'bg-[#0B2D45] hover:bg-[#0B3550] text-white' :
+                      'bg-slate-200 text-slate-500 cursor-not-allowed'
+                    }">
+                      ${cpPassed ? `&#10003; Passed (${cpPassed.pct}%)` : cpReady ? 'Watch Ad to Unlock Checkpoint &rarr;' : '&#128274; Complete Preceding Topics'}
+                    </button>
+                  </div>
+                `;
+              }
+
+              return html;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderLessonReader() {
+      const data = getSubjectData(activeSubjectId);
+      if (!data) return renderSubjectDetail(activeSubjectId);
+      const topic = data.topics.find(t => t.id === activeTopicId);
+      const sub = topic?.subtopics.find(s => s.id === activeSubtopicId);
+      if (!sub) return renderSubjectDetail(activeSubjectId);
+
+      const passed = appState.passedSubtopics[sub.id];
+      const quizLen = (sub.quiz || []).length;
+
+      return `
+        <div class="max-w-3xl mx-auto space-y-5 animate-fade-in">
+          <button onclick="openSubject('${activeSubjectId}')" class="text-xs sm:text-sm font-semibold text-[#1D6FD8] hover:underline">
+            &larr; Back to ${data.title}
+          </button>
+
+          <article class="ph-card p-6 sm:p-9">
+            <div class="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.12em] text-[#1D6FD8] mb-2">
+              <span>${data.title}</span>
+              <span class="text-slate-300">&middot;</span>
+              <span>Topic ${topic.number}: ${topic.title}</span>
+            </div>
+
+            <h1 class="text-xl sm:text-2xl font-black text-[#0B253A] tracking-tight mb-5">${sub.title}</h1>
+
+            <div class="space-y-3 text-sm sm:text-base leading-relaxed text-slate-700">
+              ${(sub.notes || []).map(note => `
+                <div class="flex gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+                  <span class="text-[#1D6FD8] font-black mt-0.5">&bull;</span>
+                  <p>${note}</p>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <div class="text-sm font-extrabold text-[#0B253A]">Finished reading? Take the quiz.</div>
+                <p class="text-xs text-slate-500 mt-0.5">
+                  ${quizLen}-item quiz &middot; Score at least <strong>4/5 (80%)</strong> to unlock the next subtopic.
+                  ${passed ? `<span class="text-[#2E7D5B] font-semibold">Best: ${passed.score}/${passed.total}</span>` : ''}
+                </p>
+              </div>
+              <button onclick="openAdGate('subtopic', '${activeSubjectId}', '${topic.id}', '${sub.id}')" class="px-6 py-3 rounded-full bg-[#0B2D45] hover:bg-[#0B3550] text-white text-sm font-bold shadow transition whitespace-nowrap">
+                Watch Ad to Unlock 5-Item Quiz &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+      `;
+    }
+
+    /* =====================================================================
+       7. AD-GATE MODAL CONTROLLER
+       ===================================================================== */
+    function openAdGate(type, subjectId, targetId, subtopicId = null) {
+      pendingAdGate = { type, subjectId, targetId, subtopicId };
+      const modal = document.getElementById('ad-gate-modal');
+      const slot = document.getElementById('adsterra-banner-slot');
+      const startBtn = document.getElementById('ad-gate-start-btn');
+      const devSkip = document.getElementById('ad-gate-dev-skip');
+
+      if (AD_GATE_CONFIG.provider === 'adsterra' && AD_GATE_CONFIG.bannerHtml) {
+        slot.innerHTML = AD_GATE_CONFIG.bannerHtml;
+      }
+
+      devSkip.classList.toggle('hidden', !appState.devMode);
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+
+      adSecondsLeft = AD_GATE_CONFIG.countdownSeconds;
+      updateAdGateUI();
+
+      startBtn.disabled = true;
+      startBtn.className = 'w-full sm:flex-1 py-3 px-5 rounded-full font-bold text-sm text-white bg-slate-300 cursor-not-allowed transition flex items-center justify-center gap-2';
+
+      clearInterval(adTimerInterval);
+      adTimerInterval = setInterval(() => {
+        adSecondsLeft--;
+        updateAdGateUI();
+        if (adSecondsLeft <= 0) {
+          clearInterval(adTimerInterval);
+          enableAdGateStart();
+        }
+      }, 1000);
+    }
+
+    function updateAdGateUI() {
+      const total = AD_GATE_CONFIG.countdownSeconds;
+      const pct = Math.min(100, Math.round(((total - Math.max(0, adSecondsLeft)) / total) * 100));
+      document.getElementById('ad-gate-timer').textContent = `${Math.max(0, adSecondsLeft)}s`;
+      document.getElementById('ad-gate-progress').style.width = `${pct}%`;
+      if (adSecondsLeft > 0) {
+        document.getElementById('ad-gate-status').textContent = 'Unlocking quiz in...';
+        document.getElementById('ad-gate-start-btn').innerHTML = `<span>Please wait (${adSecondsLeft}s)...</span>`;
+      }
+    }
+
+    function enableAdGateStart() {
+      const startBtn = document.getElementById('ad-gate-start-btn');
+      document.getElementById('ad-gate-status').textContent = 'Unlocked & ready!';
+      startBtn.disabled = false;
+      startBtn.innerHTML = `<span>Start Quiz &rarr;</span>`;
+      startBtn.className = 'w-full sm:flex-1 py-3 px-5 rounded-full font-bold text-sm text-white bg-[#2E7D5B] hover:bg-emerald-800 cursor-pointer shadow transition flex items-center justify-center gap-2';
+    }
+
+    function skipAdGateForDev() {
+      clearInterval(adTimerInterval);
+      adSecondsLeft = 0;
+      updateAdGateUI();
+      enableAdGateStart();
+      proceedFromAdGate();
+    }
+
+    function closeAdGate() {
+      clearInterval(adTimerInterval);
+      const modal = document.getElementById('ad-gate-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      pendingAdGate = null;
+    }
+
+    function proceedFromAdGate() {
+      if (!pendingAdGate) return;
+      const job = { ...pendingAdGate };
+      const key = job.subtopicId || job.targetId;
+      appState.unlockedQuizzes[key] = true;
+      saveState();
+      closeAdGate();
+      launchQuiz(job);
+    }
+
+    /* =====================================================================
+       8. QUIZ ENGINE (Strict Topic/Subtopic Matching — No Cross-Mixing)
+       ===================================================================== */
+    function launchQuiz({ type, subjectId, targetId, subtopicId }) {
+      const data = getSubjectData(subjectId);
+      if (!data) return;
+
+      let title = '';
+      let passPct = 80;
+      let questions = [];
+      let saveKey = '';
+
+      if (type === 'subtopic') {
+        const topic = data.topics.find(t => t.id === targetId);
+        const sub = topic.subtopics.find(s => s.id === subtopicId);
+        title = sub.title;
+        passPct = 80; // >= 4/5
+        questions = (sub.quiz || []).slice();
+        saveKey = sub.id;
+      } else if (type === 'topic') {
+        const topic = data.topics.find(t => t.id === targetId);
+        title = `Topic ${topic.number} Quiz: ${topic.title}`;
+        passPct = 80;
+        // Use explicit topicQuiz if populated; otherwise assemble strictly from this Topic's own subtopics
+        questions = (topic.topicQuiz && topic.topicQuiz.length > 0)
+          ? topic.topicQuiz.slice()
+          : (topic.subtopics || []).flatMap(s => s.quiz || []);
+        saveKey = topic.id;
+      } else if (type === 'combined') {
+        const cp = (data.combinedCheckpoints || []).find(c => c.id === targetId);
+        title = cp.title;
+        passPct = Math.round((cp.passingScore || 0.9) * 100);
+        const startIdx = Math.max(0, cp.afterTopic - 4);
+        const blockTopics = data.topics.slice(startIdx, cp.afterTopic);
+        questions = blockTopics.flatMap(t => {
+          return (t.topicQuiz && t.topicQuiz.length > 0)
+            ? t.topicQuiz
+            : (t.subtopics || []).flatMap(s => s.quiz || []);
+        });
+        saveKey = cp.id;
+      }
+
+      if (questions.length === 0) {
+        showToast('No questions found for this section yet.', 'error');
+        return;
+      }
+
+      activeQuiz = {
+        type,
+        subjectId,
+        targetId,
+        subtopicId,
+        saveKey,
+        title,
+        passPct,
+        questions,
+        currentIndex: 0,
+        answers: new Array(questions.length).fill(null),
+        submitted: false
+      };
+
+      navigateTo('quiz');
+    }
+
+    function selectAnswer(idx) {
+      if (!activeQuiz || activeQuiz.submitted) return;
+      activeQuiz.answers[activeQuiz.currentIndex] = idx;
+      render();
+    }
+
+    function prevQ() {
+      if (activeQuiz.currentIndex > 0) { activeQuiz.currentIndex--; render(); }
+    }
+
+    function nextQ() {
+      if (activeQuiz.currentIndex < activeQuiz.questions.length - 1) { activeQuiz.currentIndex++; render(); }
+    }
+
+    function submitQuiz() {
+      const unanswered = activeQuiz.answers.filter(a => a === null).length;
+      if (unanswered > 0) {
+        showToast(`Please answer all questions (${unanswered} remaining).`, 'error');
+        return;
+      }
+      activeQuiz.submitted = true;
+      const correct = activeQuiz.questions.reduce((acc, q, i) => acc + (activeQuiz.answers[i] === q.answer ? 1 : 0), 0);
+      const total = activeQuiz.questions.length;
+      const pct = Math.round((correct / total) * 100);
+      const passed = pct >= activeQuiz.passPct;
+
+      if (passed) {
+        const rec = { score: correct, total, pct, ts: Date.now() };
+        if (activeQuiz.type === 'subtopic') appState.passedSubtopics[activeQuiz.saveKey] = rec;
+        else if (activeQuiz.type === 'topic') appState.passedTopics[activeQuiz.saveKey] = rec;
+        else if (activeQuiz.type === 'combined') appState.passedCombined[activeQuiz.saveKey] = rec;
+        saveState();
+        showToast(`Passed (${pct}%)! Next section unlocked.`, 'success');
+      } else {
+        showToast(`Scored ${pct}%. Need ${activeQuiz.passPct}% to unlock.`, 'error');
+      }
+      render();
+    }
+
+    function renderQuizRunner() {
+      if (!activeQuiz) return renderHome();
+      const { title, questions, currentIndex, answers, submitted, passPct, subjectId } = activeQuiz;
+      const total = questions.length;
+      const q = questions[currentIndex];
+      const progressPct = Math.round(((currentIndex + 1) / total) * 100);
+
+      if (submitted) {
+        const correct = questions.reduce((acc, item, i) => acc + (answers[i] === item.answer ? 1 : 0), 0);
+        const pct = Math.round((correct / total) * 100);
+        const passed = pct >= passPct;
+
+        return `
+          <div class="max-w-3xl mx-auto space-y-5 animate-fade-in">
+            <div class="ph-card p-7 text-center">
+              <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3 ${passed ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">
+                ${passed ? '&#10003; PASSED' : 'TRY AGAIN'}
+              </div>
+              <h1 class="text-2xl sm:text-3xl font-black text-[#0B253A]">${correct} / ${total} (${pct}%)</h1>
+              <p class="text-sm text-slate-600 mt-2">
+                ${passed
+                  ? `You cleared the ${passPct}% requirement. Your next lesson/topic is now unlocked.`
+                  : `You need at least ${passPct}% to unlock the next section. Review the answer key below.`}
+              </p>
+              <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                <button onclick="openSubject('${subjectId}')" class="px-6 py-2.5 rounded-full bg-[#0B2D45] text-white text-sm font-bold hover:bg-[#0B3550] transition">
+                  Back to Subject &rarr;
+                </button>
+                ${!passed ? `
+                  <button onclick="openAdGate('${activeQuiz.type}', '${activeQuiz.subjectId}', '${activeQuiz.targetId}', ${activeQuiz.subtopicId ? `'${activeQuiz.subtopicId}'` : 'null'})" class="px-6 py-2.5 rounded-full border border-slate-300 text-slate-700 text-sm font-semibold hover:bg-slate-50 transition">
+                    Retake Quiz (Watch Ad)
+                  </button>
+                ` : ''}
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              ${questions.map((item, idx) => {
+                const ok = answers[idx] === item.answer;
+                return `
+                  <div class="ph-card p-5 border-l-4 ${ok ? 'border-l-[#2E7D5B]' : 'border-l-rose-500'}">
+                    <div class="flex items-center justify-between text-[11px] font-bold uppercase tracking-wider mb-1">
+                      <span class="${ok ? 'text-[#2E7D5B]' : 'text-rose-600'}">Q${idx + 1} &middot; ${ok ? 'Correct' : 'Incorrect'}</span>
+                      <span class="text-slate-400">${item.source || ''}</span>
+                    </div>
+                    <p class="text-sm font-bold text-[#0B253A]">${item.q}</p>
+                    <p class="text-xs text-slate-600 mt-2">
+                      <strong>Correct Answer:</strong> ${item.choices[item.answer]}
+                      ${!ok ? ` &mdash; <span class="text-rose-600">You chose: ${item.choices[answers[idx]]}</span>` : ''}
+                    </p>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="max-w-3xl mx-auto space-y-5 animate-fade-in">
+          <div class="flex items-center justify-between">
+            <button onclick="openSubject('${subjectId}')" class="text-xs sm:text-sm font-semibold text-slate-500 hover:text-[#0B253A]">
+              &larr; Exit Quiz
+            </button>
+            <span class="text-xs font-bold text-[#1D6FD8] uppercase tracking-wider">Pass: ${passPct}%</span>
+          </div>
+
+          <div class="ph-card p-6 sm:p-8">
+            <div class="mb-5">
+              <div class="flex items-center justify-between text-xs font-semibold text-slate-500 mb-1.5">
+                <span class="truncate pr-2">${title}</span>
+                <span>${currentIndex + 1} / ${total}</span>
+              </div>
+              <div class="ph-progress-track">
+                <div class="ph-progress-fill" style="width: ${progressPct}%"></div>
+              </div>
+            </div>
+
+            <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">${q.source || 'Reviewer Question'}</div>
+            <h2 class="text-base sm:text-xl font-extrabold text-[#0B253A] leading-snug mb-5">
+              ${currentIndex + 1}. ${q.q}
+            </h2>
+
+            <div class="space-y-2.5">
+              ${(q.choices || []).map((choice, cIdx) => {
+                const selected = answers[currentIndex] === cIdx;
+                return `
+                  <button onclick="selectAnswer(${cIdx})" class="w-full text-left p-4 rounded-xl border text-sm font-medium transition flex items-center gap-3 ${
+                    selected
+                      ? 'border-[#0B2D45] bg-sky-50 text-[#0B253A] font-semibold ring-1 ring-[#0B2D45]'
+                      : 'border-slate-200 hover:border-slate-300 bg-white text-slate-700'
+                  }">
+                    <span class="w-6 h-6 rounded-full border flex items-center justify-center text-xs font-bold shrink-0 ${
+                      selected ? 'bg-[#0B2D45] text-white border-[#0B2D45]' : 'border-slate-300 text-slate-500'
+                    }">
+                      ${String.fromCharCode(65 + cIdx)}
+                    </span>
+                    <span>${choice}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-slate-100 flex items-center justify-between gap-3">
+              <button onclick="prevQ()" ${currentIndex === 0 ? 'disabled' : ''} class="px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border border-slate-200 text-slate-600 disabled:opacity-40 hover:bg-slate-50 transition">
+                &larr; Previous
+              </button>
+              ${currentIndex < total - 1
+                ? `<button onclick="nextQ()" class="px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-[#0B2D45] text-white hover:bg-[#0B3550] transition">Next &rarr;</button>`
+                : `<button onclick="submitQuiz()" class="px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-[#2E7D5B] text-white hover:bg-emerald-800 shadow transition">Submit Quiz &#10003;</button>`
+              }
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /* =====================================================================
+       9. PROGRESS VIEW (Export / Download / Import / Reset)
+       ===================================================================== */
+    function renderProgressView() {
+      const jsonStr = JSON.stringify(appState);
+      return `
+        <div class="space-y-6 animate-fade-in">
+          <div class="text-center max-w-2xl mx-auto">
+            <h1 class="text-2xl sm:text-3xl font-black uppercase text-[#0B253A] tracking-tight">Your Review Progress</h1>
+            <p class="text-sm text-slate-600 mt-1.5">Saved privately in your browser (<code>localStorage</code>). Zero login required.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            ${SUBJECT_REGISTRY.map(entry => {
+              const p = getSubjectProgress(entry);
+              return `
+                <div class="ph-card p-5">
+                  <div class="flex items-center justify-between">
+                    <span class="text-[11px] font-bold uppercase tracking-wider ${p.loaded ? 'text-[#2E7D5B]' : 'text-slate-400'}">
+                      ${p.loaded ? 'LOADED' : 'PENDING'}
+                    </span>
+                    <span class="text-sm font-black text-[#0B253A]">${p.pct}%</span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-[#0B253A] mt-1">${entry.title}</h3>
+                  <div class="ph-progress-track my-3">
+                    <div class="ph-progress-fill" style="width: ${p.pct}%"></div>
+                  </div>
+                  <p class="text-xs text-slate-500">
+                    ${p.loaded ? `${p.passedSubs}/${p.totalSubs} subtopics &middot; ${p.passedTopics}/${p.totalTopics} topics passed` : `Awaiting ${entry.file}`}
+                  </p>
+                </div>
+              `;
+            }).join('')}
+          </div>
+
+          <div class="ph-card p-6 space-y-4">
+            <h2 class="text-base font-extrabold text-[#0B253A]">Export &amp; Import JSON Backup</h2>
+            <p class="text-xs sm:text-sm text-slate-600">Transfer your unlocked topics and quiz scores across devices.</p>
+            <textarea id="progress-json-box" rows="3" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs font-mono text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#1D6FD8]">${jsonStr}</textarea>
+            <div class="flex flex-wrap gap-2.5">
+              <button onclick="copyProgressJson()" class="px-5 py-2.5 rounded-full bg-[#0B2D45] text-white text-xs font-bold hover:bg-[#0B3550] transition">Copy JSON</button>
+              <button onclick="downloadProgressJson()" class="px-5 py-2.5 rounded-full bg-[#1D6FD8] text-white text-xs font-bold hover:bg-blue-700 transition">Download .json</button>
+              <button onclick="importProgressJson()" class="px-5 py-2.5 rounded-full border border-slate-300 text-[#0B253A] text-xs font-bold hover:bg-slate-50 transition">Import JSON</button>
+              <button onclick="resetAllProgress()" class="px-5 py-2.5 rounded-full border border-rose-200 text-rose-600 text-xs font-bold hover:bg-rose-50 transition ml-auto">Reset Progress</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /* =====================================================================
+       10. CLEAN GUIDES TAB
+       ===================================================================== */
+    function renderGuidesView() {
+      return `
+        <div class="space-y-6 animate-fade-in">
+          <div class="text-center max-w-2xl mx-auto">
+            <h1 class="text-2xl sm:text-3xl font-black uppercase text-[#0B253A] tracking-tight">Reviewer Guides</h1>
+            <p class="text-sm text-slate-600 mt-1.5">How the Learn-First flow, passing rules, local saving, and Cloudflare Pages deployment work.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <article class="ph-card p-6">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#1D6FD8]">GUIDE 01</span>
+              <h3 class="text-lg font-extrabold text-[#0B253A] mt-1">Learn-First &amp; Passing Rules</h3>
+              <ul class="text-sm text-slate-600 mt-3 space-y-2 list-disc pl-5">
+                <li>Read each subtopic's manual notes before taking the quiz.</li>
+                <li><strong>Subtopic Quiz:</strong> 5 items &mdash; pass <strong>&ge; 4/5 (80%)</strong> to unlock the next subtopic.</li>
+                <li><strong>Topic Quiz:</strong> Pass <strong>&ge; 80%</strong> to unlock the next Topic.</li>
+                <li><strong>4-Topic Combined Checkpoint:</strong> Pass <strong>&ge; 90%</strong> to unlock the next 4-topic block.</li>
+              </ul>
+            </article>
+
+            <article class="ph-card p-6">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#1D6FD8]">GUIDE 02</span>
+              <h3 class="text-lg font-extrabold text-[#0B253A] mt-1">No-Login localStorage Saving</h3>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                Your progress is stored directly inside your browser using <code>localStorage</code>. Nothing is uploaded to any server. Visit the <strong>Progress</strong> tab anytime to copy or download a JSON backup code to move between phone and laptop.
+              </p>
+            </article>
+
+            <article class="ph-card p-6 sm:col-span-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#1D6FD8]">GUIDE 03</span>
+              <h3 class="text-lg font-extrabold text-[#0B253A] mt-1">Uploading to GitHub &amp; Cloudflare Pages</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Place your files in this exact folder structure inside your GitHub repository. Cloudflare Pages will automatically deploy every push:</p>
+              <pre class="mt-3 p-4 rounded-xl bg-[#0B253A] text-sky-100 text-xs overflow-x-auto leading-relaxed">your-repo/
+├── index.html
+└── data/
+    ├── soil-science.js
+    ├── crop-science.js
+    ├── crop-protection.js
+    ├── animal-science.js
+    ├── ag-econ-marketing.js
+    └── ag-extension.js</pre>
+            </article>
+          </div>
+        </div>
+      `;
+    }
+
+    /* =====================================================================
+       11. UTILITIES
+       ===================================================================== */
+    function copyProgressJson() {
+      const box = document.getElementById('progress-json-box');
+      if (!box) return;
+      box.select();
+      document.execCommand('copy');
+      showToast('Progress JSON copied!', 'success');
+    }
+
+    function downloadProgressJson() {
+      const blob = new Blob([JSON.stringify(appState, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'ph-exam-lea-progress.json';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Downloaded backup file.', 'success');
+    }
+
+    function importProgressJson() {
+      const box = document.getElementById('progress-json-box');
+      if (!box) return;
+      try {
+        appState = { ...defaultState(), ...JSON.parse(box.value) };
+        saveState();
+        showToast('Progress imported!', 'success');
+        render();
+      } catch (e) {
+        showToast('Invalid JSON format.', 'error');
+      }
+    }
+
+    function resetAllProgress() {
+      appState = defaultState();
+      saveState();
+      showToast('Local progress reset.', 'info');
+      render();
+    }
+
+    function toggleDevMode() {
+      appState.devMode = !appState.devMode;
+      saveState();
+      document.getElementById('dev-mode-toggle').textContent = `Dev Mode: ${appState.devMode ? 'ON' : 'OFF'}`;
+      showToast(`Dev Mode ${appState.devMode ? 'ON — locks & timers skippable' : 'OFF'}`, 'info');
+      render();
+    }
+
+    function showToast(msg, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const colors = {
+        success: 'bg-[#2E7D5B] text-white',
+        error: 'bg-rose-600 text-white',
+        info: 'bg-[#0B2D45] text-white'
+      };
+      el.className = `pointer-events-auto px-4 py-3 rounded-xl text-xs font-semibold shadow-lg animate-fade-in ${colors[type] || colors.info}`;
+      el.textContent = msg;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transition = 'opacity 0.25s ease';
+        setTimeout(() => el.remove(), 260);
+      }, 3000);
+    }
+
+    /* Boot */
+    document.getElementById('dev-mode-toggle').textContent = `Dev Mode: ${appState.devMode ? 'ON' : 'OFF'}`;
+    updateNavHighlight();
+    render();
+  </script>
+</body>
+</html>
