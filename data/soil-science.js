@@ -1,7 +1,7 @@
 window.SOIL_SCIENCE_DATA = {
   "id": "soil-science",
   "title": "Soil Science",
-  "subtitle": "GreenEMPIRE Licensure Examination in Agriculture Reviewer",
+  "subtitle": "Original Licensure Examination for Agriculturists (LEA) Comprehensive Study Guide",
   "totalTopics": 8,
   "totalSubtopics": 16,
   "topics": [
@@ -14,84 +14,75 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-1-1",
           "title": "I.1 Soil, Soil Surface, Soil Individual (Pedon & Polypedon) & Approaches in Studying Soil",
           "notes": [
-            "I. CONCEPT OF SOIL",
-            "Soil",
-            "• a mixture of organic and inorganic materials which developed on the earth's surface through weathering process of rocks and minerals and whose properties are conditioned in various degrees by the influence of climate, living organisms, and topography acting on the parent material over a period of time",
-            "• serves as a medium of plant growth (physical support for anchorage of plant roots; water and nutrient supplier)",
-            "• considered a non-renewable resource because it takes about a hundred years for natural processes to form an inch of soil",
-            "• a natural body with dimensions of thickness and width with indistinct horizontal boundaries enabling it to blend with other soils and vertical boundaries of the air above it and the unweathered rocks below it",
-            "Soil surface",
-            "• this term is based on the upper limit of soil which is the boundary between soil and either air, shallow water, live plants, or plant materials that have not begun to decompose",
-            "Soil individual",
-            "i. Pedon",
-            "• a hexagonal column of soil measuring from 1 to 10 m² in top surface area",
-            "• the basic sampling unit used in soil surveys",
-            "ii. Polypedon",
-            "• an essential soil individual, comprising an identifiable series of soils in an area",
-            "• made up of multiple pedons and has distinctive characteristics that differentiate it from surrounding polypedons",
-            "Approaches in the study of soil",
-            "i. Pedological approach",
-            "• (Greek: pedon, soil or earth) the study of soils with principal interest on characterization and differentiation of their properties and with only minor emphasis on their practical use",
-            "• Ex. Study of soils for their taxonomic classification; soil as a natural body",
-            "ii. Edaphological approach",
-            "• (Greek: edaphos, soil or ground) the study of soils with emphasis on their practical use, particularly the relationship of soil properties to plant growth",
-            "• Ex. Study of soil fertility; Variability of soil productivity; Methods of conserving and improving productivity"
+            "1. Defining Soil as a Natural Body and Growth Medium",
+            "Soil is a dynamic, three-dimensional natural body covering the upper portion of the Earth's land surface. It develops slowly as weathering breaks down parent rocks and minerals and as climate, living organisms, and relief reshape that weathered material over time. Because it forms over centuries—often requiring 100 to 500 years to produce just a few centimeters of topsoil—soil is regarded in agriculture as a practically non-renewable resource.",
+            "As a medium for terrestrial plant life, soil fulfills four essential functions simultaneously: (a) physical anchorage that keeps roots upright against wind and water; (b) a reservoir for water held between rainfall or irrigation events; (c) a bank of essential mineral nutrients released through weathering and microbial cycling; and (d) an aerated root-zone network that supplies oxygen for root respiration while venting carbon dioxide.",
+            "Spatially, soil has measurable depth and lateral extent. Its upper boundary meets the atmosphere, shallow water, living plants, or undecomposed surface litter. Its lower boundary grades into hard, unweathered bedrock or deep parent material below the reach of roots and biological activity. Laterally, one soil type rarely ends at a knife-sharp edge; instead, it transitions gradually across the landscape into neighboring soils.",
+            "2. The Soil Surface Boundary",
+            "In soil mapping and taxonomy, the soil surface serves as the reference zero-depth line from which horizon depths are measured. It marks the upper interface separating soil material from air, shallow standing water, living vegetation, or fresh plant residues that have not yet started decomposing.",
+            "3. Soil Individuals: Pedon and Polypedon",
+            "Because the soil mantle is continuous across continents, soil scientists divide it into discrete conceptual units for sampling and classification:",
+            "• Pedon: The smallest three-dimensional volume that can be recognized and sampled as a soil individual. Commonly pictured as a roughly hexagonal column, a pedon has a lateral top-surface area of about 1 to 10 m² depending on internal horizon variability, and extends downward through the root zone to the bottom of the diagnostic horizons.",
+            "• Polypedon: A contiguous cluster of similar pedons occupying a real tract of land. A polypedon shares a narrow, uniform range of properties that sets it apart from adjacent polypedons and serves as the concrete landscape unit corresponding to a named soil series.",
+            "4. Two Core Approaches in Studying Soil",
+            "• Pedological Approach (Greek: pedon = ground or earth): Treats soil primarily as a natural, evolving body. Pedologists focus on how soils originate (soil genesis), their internal morphology, chemical and mineralogical properties, and how to classify and map them—regardless of immediate agricultural use.",
+            "• Edaphological Approach (Greek: edaphos = soil as habitat/support): Treats soil specifically in relation to living plants and crop production. Edaphologists investigate soil fertility, nutrient cycling, water availability, tillage response, acidity correction, and conservation practices aimed at sustaining high yields."
           ],
           "quiz": [
             {
-              "q": "A dynamic natural body on the earth's surface composed of both living and non-living materials where plants can grow.",
+              "q": "Roughly how long does natural soil formation typically take to build a single inch (2.5 cm) of fertile topsoil?",
               "choices": [
-                "Soil profile",
-                "Soil",
-                "Soil horizon",
-                "Soil pedon"
-              ],
-              "answer": 1,
-              "source": "Soil Science Q1"
-            },
-            {
-              "q": "The study of soil from the standpoint of higher plants or plant production.",
-              "choices": [
-                "Petrology",
-                "Edaphology",
-                "Pedology",
-                "Physiology"
-              ],
-              "answer": 1,
-              "source": "Soil Science Q2"
-            },
-            {
-              "q": "The smallest volume that can be called a soil individual.",
-              "choices": [
-                "Soil profile",
-                "Regolith",
-                "Pedon",
-                "Polypedon"
+                "1 to 2 years",
+                "10 to 15 years",
+                "Several hundred years",
+                "Less than one growing season"
               ],
               "answer": 2,
-              "source": "Soil Science Q107"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Pedon is the smallest volume that can be observed for purposes of soil classification. What is its range of dimension?",
+              "q": "A soil scientist digging a profile pit to map horizon sequence and classify a soil order without recommending fertilizer is following which approach?",
               "choices": [
-                "1–2 m²",
-                "1–10 m²",
-                "8–12 m²",
-                "10–20 m²"
+                "Edaphological",
+                "Pedological",
+                "Agronomic",
+                "Pathological"
               ],
               "answer": 1,
-              "source": "Soil Science Q167"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The soil is called a ________ because it comes from the weathering of naturally occurring rocks and minerals.",
+              "q": "What is the approximate surface area of a standard pedon used as the smallest unit of soil classification?",
               "choices": [
-                "Dynamic body",
-                "Natural body",
-                "Natural resource",
-                "Weathered rock"
+                "0.01 to 0.1 m²",
+                "1 to 10 m²",
+                "50 to 100 m²",
+                "1,000 to 10,000 m²"
               ],
               "answer": 1,
-              "source": "Soil Science Q9"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which term refers to a contiguous group of similar pedons on the landscape that shares enough uniform traits to represent a soil series?",
+              "choices": [
+                "Solum",
+                "Regolith",
+                "Polypedon",
+                "Horizon"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "From the perspective of crop production, studying why one field requires lime and nitrogen to support maize yields represents:",
+              "choices": [
+                "Petrology",
+                "Pedology",
+                "Edaphology",
+                "Geomorphology"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -99,216 +90,83 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-1-2",
           "title": "I.2 Fields of Study in Soil Science & Different Components of Soil",
           "notes": [
-            "Fields of study in Soil Science",
-            "i. Soil Fertility: quality of a soil to provide optimum level of nutrients for plant growth",
-            "ii. Soil Physics: characteristics, processes, or reactions of a soil caused by physical forces",
-            "iii. Soil Chemistry: interactions of solid, liquid, and gaseous phases or components of soil",
-            "iv. Soil Microbiology: soil biochemical reaction carried out primarily by microorganisms",
-            "v. Soil Conservation and Management: protection of soil against physical loss by erosion or chemical deterioration; totality of all tillage operations, cropping practices, fertilization, liming etc. conducted on a soil for crop production",
-            "vi. Soil Survey and Classification: deals with the structural characteristics, mode of origin, and systematic arrangement of soils",
-            "vii. Soil mineralogy: structural chemistry of the solid components of soil",
-            "viii. Land use: deals with the allocation of lands for general or broad purposes such as agriculture, forestry, settlement and military reservations",
-            "Different components of soil — the proportion of the different components varies in properties among soils",
-            "i. Soil solids",
-            "Mineral matter, 45%",
-            "• comes from the weathering of rocks and minerals",
-            "• composed of sand, silt, and clay particles vary among soils",
-            "• major source of all nutrient elements (except nitrogen, carbon, and oxygen) needed for plant growth",
-            "Organic matter, 5%",
-            "• derived from the decayed and decaying remains of plants and animals intimately mixed with the mineral matter",
-            "• the chief natural source of nitrogen; indicative of the nitrogen status of the soil",
-            "• also contributes phosphorus, sulfur, and micronutrients but in smaller amounts compared to mineral sources",
-            "• enables the soil to store cations",
-            "• promotes the formation and stabilization of aggregates, giving the soil greater permeability and porosity",
-            "• Organic soils contain more than 20% organic matter; most soils contain less than 20% organic matter, thus classified as mineral soils",
-            "ii. Pore spaces",
-            "Air, 20-30%",
-            "• occupies the pore spaces of the soil",
-            "• composed largely of elemental nitrogen (78%), oxygen (20%), carbon dioxide (0.5%), and traces of other gases",
-            "• provides oxygen for respiration of plant roots",
-            "• For dryland or upland crops, it is ideal that at least half of the pore spaces be occupied by air.",
-            "• There must be enough aeration at the root zone for easy exchange of CO₂ and O₂ between the soil pores and the aboveground atmosphere so that CO₂ would not build up to high levels which can be toxic to plant roots.",
-            "• The CO₂ in soil air is typically higher in concentration than that aboveground because of the accumulation from CO₂ evolution from organic matter decomposition, plant root respiration, and reaction products of carbonate materials.",
-            "Water, 20-30%",
-            "• also occupies the pore spaces of the soil",
-            "• contains dissolved gases and salts or compounds as well as dissociated ions of various nutrient elements",
-            "• carries the nutrients to the proximity of roots where they can be absorbed",
-            "• also serves as a weathering agent of minerals to constantly renew the nutrient supply in the soil",
-            "• needed by the plant in large amounts for their metabolic functions",
-            "• In paddy soils such as in lowland rice fields, the pore spaces are nearly filled with water.",
-            "• The dissolved CO₂ in soil water forms carbonic acid which is a solvent that can release nutrients from minerals."
+            "1. Major Sub-Disciplines of Soil Science",
+            "Modern soil science integrates physical, chemical, biological, and land-use disciplines:",
+            "• Soil Fertility: Examines the soil's capacity to supply essential nutrients in adequate amounts and balanced ratios for optimal plant growth.",
+            "• Soil Physics: Deals with mechanical and physical behavior—texture, structure, density, porosity, water retention, aeration, heat flow, and soil strength.",
+            "• Soil Chemistry: Investigates reactions among solid colloids, soil solution ions, and gases, including cation/anion exchange, pH, buffering, salinity, and sodicity.",
+            "• Soil Microbiology and Biochemistry: Focuses on soil biota (bacteria, fungi, actinomycetes, algae, protozoa, earthworms) and microbially mediated nutrient transformations.",
+            "• Soil Conservation and Management: Designs tillage, cropping, erosion control, fertilization, and liming systems to protect soils from physical loss and chemical degradation.",
+            "• Soil Survey, Genesis, and Classification (Pedology): Characterizes soil profiles, interprets modes of formation, organizes taxonomic classes, and produces soil maps.",
+            "• Soil Mineralogy: Studies the crystal structure, weathering behavior, and surface chemistry of primary and secondary soil minerals.",
+            "• Land-Use Planning: Allocates land areas rationally among farming, forestry, aquaculture, settlements, conservation reserves, and infrastructure.",
+            "2. Volume Composition of an Ideal Agricultural Loam Soil",
+            "An ideal upland loam soil in good tilth consists of roughly 50% solid materials and 50% pore space by volume:",
+            "• Mineral Matter (~45% of total volume): Inorganic fragments of sand, silt, and clay derived from weathered rocks and minerals. It forms the structural skeleton of soil and supplies nearly all essential mineral nutrients except carbon, hydrogen, oxygen (from air/water), and most native nitrogen.",
+            "• Organic Matter (~5% of total volume): Decomposed and decomposing plant and animal remains (humus plus fresher residues). Though small by volume, organic matter stores the majority of native soil nitrogen, adds smaller amounts of P, S, and micronutrients, boosts cation exchange capacity (CEC), stabilizes granular aggregates, darkens topsoil, and expands water storage. Note: Soils with >20% organic matter by weight (or >12–18% organic carbon depending on clay content under USDA rules) are classed as organic soils; most cultivated soils are mineral soils.",
+            "• Soil Water (~20–30% of total volume): Occupies pores alongside air, forming the soil solution. It dissolves gases, salts, and nutrient ions, transports them toward roots, drives mineral weathering, and sustains plant transpiration and metabolism. In flooded paddy rice soils, water nearly fills all pore spaces.",
+            "• Soil Air (~20–30% of total volume): Shares pore spaces with water. Upland crops perform best when roughly half the total pore volume holds air so O₂ enters and CO₂ exits smoothly. Typical soil air has about 78% N₂, slightly less O₂ (~18–20.5%) than open air, and much higher CO₂ (0.3–1.0% or more, versus ~0.04% in ambient air) due to root respiration, microbial breakdown of organic matter, and carbonate reactions. Poor drainage lets CO₂ build up and O₂ drop, injuring roots."
           ],
           "quiz": [
             {
-              "q": "A soil consists of the three components, namely: solid, liquid and gas.",
+              "q": "By volume, an ideal well-aggregated upland loam soil contains roughly what split of solid phase versus pore space?",
               "choices": [
-                "The solid is composed of inorganic matter and organic matter",
-                "The liquid is a solution with dissolved ions in it",
-                "The gas component is about 80% nitrogen gas (N₂)",
-                "All of the above"
-              ],
-              "answer": 3,
-              "source": "Soil Science Q6"
-            },
-            {
-              "q": "The most abundant gas in the soil atmosphere is:",
-              "choices": [
-                "CO₂",
-                "O₂",
-                "N₂",
-                "Ar"
-              ],
-              "answer": 2,
-              "source": "Soil Science Q17"
-            },
-            {
-              "q": "The mineral matter component of soils makes up about:",
-              "choices": [
-                "25%",
-                "30%",
-                "50%",
-                "45%"
-              ],
-              "answer": 3,
-              "source": "Soil Science Q165"
-            },
-            {
-              "q": "What is the approximate volume composition of a loam soil in a good tilth?",
-              "choices": [
-                "25% solid and 75% pore space",
-                "50% solid and 50% pore space",
-                "75% solid and 25% pore space",
-                "40% solid and 60% pore space"
+                "25% solid / 75% pore space",
+                "50% solid / 50% pore space",
+                "75% solid / 25% pore space",
+                "90% solid / 10% pore space"
               ],
               "answer": 1,
-              "source": "Soil Science Q244"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The percentage of mineral matter in the soil.",
+              "q": "Why does soil air typically contain a much higher concentration of carbon dioxide (CO₂) than the open atmosphere above it?",
               "choices": [
-                "5%",
-                "25%",
-                "45%",
-                "35%"
+                "Atmospheric CO₂ sinks heavily into clay pores",
+                "Root respiration and microbial organic matter decomposition release CO₂ continuously inside soil pores",
+                "Soil minerals absorb oxygen and convert it directly into CO₂",
+                "Rainwater carries dissolved CO₂ up from the water table"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which branch of soil science specifically examines crystal structure and weathering products of clay minerals?",
+              "choices": [
+                "Soil Physics",
+                "Soil Fertility",
+                "Soil Mineralogy",
+                "Land-Use Planning"
               ],
               "answer": 2,
-              "source": "Soil Science Q538"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which soil solid fraction acts as the principal natural reservoir of soil nitrogen and strongly stabilizes soil aggregates despite representing only ~5% of an ideal soil's volume?",
+              "choices": [
+                "Sand",
+                "Silt",
+                "Organic matter",
+                "Primary quartz"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "In a continuously flooded lowland rice paddy, the pore spaces are predominantly occupied by:",
+              "choices": [
+                "Air only",
+                "Water",
+                "Humus crystals",
+                "Dry mineral salts"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
       ],
-      "topicQuiz": [
-        {
-          "q": "A dynamic natural body on the earth's surface composed of both living and non-living materials where plants can grow.",
-          "choices": [
-            "Soil profile",
-            "Soil",
-            "Soil horizon",
-            "Soil pedon"
-          ],
-          "answer": 1,
-          "source": "Q1"
-        },
-        {
-          "q": "The study of soil from the standpoint of higher plants or plant production.",
-          "choices": [
-            "Petrology",
-            "Edaphology",
-            "Pedology",
-            "Physiology"
-          ],
-          "answer": 1,
-          "source": "Q2"
-        },
-        {
-          "q": "A soil consists of solid, liquid and gas phases; which statement is true?",
-          "choices": [
-            "Solid is inorganic + organic matter",
-            "Liquid is a solution with dissolved ions",
-            "Gas is ~80% N₂",
-            "All of the above"
-          ],
-          "answer": 3,
-          "source": "Q6"
-        },
-        {
-          "q": "The soil is called a ________ because it comes from weathering of naturally occurring rocks and minerals.",
-          "choices": [
-            "Dynamic body",
-            "Natural body",
-            "Natural resource",
-            "Weathered rock"
-          ],
-          "answer": 1,
-          "source": "Q9"
-        },
-        {
-          "q": "The most abundant gas in the soil atmosphere is:",
-          "choices": [
-            "CO₂",
-            "O₂",
-            "N₂",
-            "Ar"
-          ],
-          "answer": 2,
-          "source": "Q17"
-        },
-        {
-          "q": "The smallest volume that can be called a soil individual.",
-          "choices": [
-            "Soil profile",
-            "Regolith",
-            "Pedon",
-            "Polypedon"
-          ],
-          "answer": 2,
-          "source": "Q107"
-        },
-        {
-          "q": "The highest gas composition of soil air.",
-          "choices": [
-            "N₂",
-            "Ar",
-            "CO₂",
-            "O₂"
-          ],
-          "answer": 0,
-          "source": "Q152"
-        },
-        {
-          "q": "The mineral matter component of soils makes up about:",
-          "choices": [
-            "25%",
-            "30%",
-            "50%",
-            "45%"
-          ],
-          "answer": 3,
-          "source": "Q165"
-        },
-        {
-          "q": "Pedon dimension range for soil classification:",
-          "choices": [
-            "1–2 m²",
-            "1–10 m²",
-            "8–12 m²",
-            "10–20 m²"
-          ],
-          "answer": 1,
-          "source": "Q167"
-        },
-        {
-          "q": "Approximate volume composition of a loam soil in good tilth:",
-          "choices": [
-            "25% solid / 75% pore",
-            "50% solid / 50% pore",
-            "75% solid / 25% pore",
-            "40% solid / 60% pore"
-          ],
-          "answer": 1,
-          "source": "Q244"
-        }
-      ]
+      "topicQuiz": []
     },
     {
       "id": "ss-topic-2",
@@ -319,127 +177,76 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-2-1",
           "title": "II.1 Rocks, Modes of Formation, 8 Most Abundant Elements & Minerals",
           "notes": [
-            "II. WEATHERING AND SOIL FORMATION",
-            "Rocks: aggregates of minerals",
-            "Petrology: study of rocks",
-            "3 General classification of rocks",
-            "i. Igneous rocks",
-            "• original rocks formed from the solidification of molten magma at temperatures of 900°C to 1600°C within or outside the earth's crust",
-            "• The most common soil-forming igneous rocks are granite, diorite, gabbro, ryolite, andesite, basalt, and obsidian",
-            "• Granite and diorite are lighter in color due to the high proportion of light-colored minerals such as feldspar and muscovite.",
-            "• Gabbro is dark in color due to the predominance of dark-colored minerals such as biotite, hornblende, and augite.",
-            "• Granite is acidic while basalt is basic.",
-            "• Basalt and andesite are among the dominant soil-forming rocks in the Philippines. Examples are the soil series of Adtuyon, Antipolo, Guimbalaon, and Jasaan",
-            "ii. Sedimentary rocks",
-            "• formed from other existing rocks through fragmentation, transport (by water) and recementation",
-            "• concentrated near the crust's surface, thus exert a dominant effect on many soils of the world",
-            "• The most important soil-forming sedimentary rocks are limestone, dolomite, sandstone, and shale.",
-            "• Limestone is made up chiefly of the carbonate mineral, calcite or CaCO₃",
-            "• Dolomite is also a carbonated material composed of calcium magnesium carbonate CaMg(CO₃)₂",
-            "• Sandstone is composed of cemented sand grains.",
-            "• Shale is made up of fine particles of clay which become consolidated after deposition in bodies of water.",
-            "• Soils derived from shale/sandstone are soil series of Alaminos, Bantay, Bauang, Lugo and Ubay.",
-            "• Soils derived from limestone are soil series of Faraon, Bolinao, Binangonan, and Alimodian which are the soils in Cebu and Bohol.",
-            "iii. Metamorphic rocks",
-            "• formed from other existing rocks through the processes of remelting and recrystallization under very high temperature and pressure",
-            "• The most typical soil-forming metamorphic rocks are gneiss, schist, quartzite, slate, and marble.",
-            "• Marble is the metamorphic form of limestone.",
-            "2 Modes of rock formation",
-            "i. Extrusive (volcanic) formation",
-            "• happens when the magma is ejected out of the earth's crust through volcanic eruption and solidifies on the surface",
-            "• There is abrupt cooling of the magma and less time for crystal growth.",
-            "• The rock formed is fine-grained. Ex. basalt",
-            "ii. Intrusive (plutonic) formation",
-            "• happens when magma solidifies within the earth's crust",
-            "• There is more time for crystal growth of the magma because of slow cooling due to high temperature.",
-            "• The rock formed is coarse-grained. Ex. Granite",
-            "8 Most abundant elements in the earth's crust",
-            "i. Oxygen (46.6%)",
-            "ii. Silicon (27.7%)",
-            "iii. Aluminum (8.13%)",
-            "iv. Iron (5.0%)",
-            "v. Magnesium (2.09%)",
-            "vi. Calcium (3.63%)",
-            "vii. Sodium (2.83%)",
-            "viii. Potassium (8.13%) [Note: exact figure as printed in manual]",
-            "Mineral",
-            "• a naturally occurring inorganic substance with more or less definite chemical composition and specific physical properties",
-            "• serves as building block of rocks",
-            "Mineralogy: study of minerals and their properties",
-            "2 General classifications of minerals",
-            "i. Primary minerals",
-            "• persist in the soil in their original state due to high resistance to decomposition",
-            "• chief sources of the sand and silt fractions of soils",
-            "• Some of the most important primary minerals:",
-            "  ○ Quartz, SiO₂ (microline): a predominantly Quartz parent material is expected to give rise to sandy soils; does not contribute to soil fertility because of its main composition of SiO₂",
-            "  ○ Orthoclase, KAlSi₃O₈ (anorthite): contributes K upon weathering",
-            "  ○ Sodium-plagioclase, NaAlSi₃O₈ (albite): contributes Na upon weathering",
-            "  ○ Calcium-plagioclase, CaAl₂Si₂O₈: contributes Calcium upon weathering",
-            "  ○ Muscovite, KAl₃Si₃O₁₀(OH)₂ (white mica)",
-            "  ○ Biotite (black mica)",
-            "  ○ Hornblende",
-            "  ○ Augite",
-            "  ○ Apatite",
-            "ii. Secondary minerals",
-            "• arise from the chemical breakdown of the least resistant primary minerals",
-            "• contributes the clay fraction to the soil",
-            "• The more commonly occurring secondary minerals are: Calcite, Dolomite, Gypsum, Limonite, Hematite, Gibbsite, Kaolinite, Montmorillonite, Illite"
+            "1. Rocks and Petrology",
+            "Petrology is the study of rocks, which are naturally occurring consolidated aggregates of one or more minerals. Soil parent material originates from three broad rock classes:",
+            "• Igneous Rocks: Formed by the cooling and solidification of molten magma (roughly 700–1,200+ °C). Felsic (acidic, light-colored, high silica) rocks like granite and rhyolite are rich in quartz and feldspars; mafic (basic, dark-colored, rich in Fe and Mg) rocks like basalt and gabbro contain biotite, hornblende, and augite. In the Philippines, basalt and andesite are major soil formers underlying series such as Adtuyon, Antipolo, Guimbalaon, and Jasaan.",
+            "• Sedimentary Rocks: Formed from weathered rock fragments, chemical precipitates, or organic remains transported (commonly by water or wind), deposited in layers (stratified), and cemented/compacted into stone. Key soil-forming examples include limestone (chiefly calcite, CaCO₃), dolomite (CaMg(CO₃)₂), sandstone (cemented sand grains), and shale (compacted clay/silt). Philippine series derived from shale/sandstone include Alaminos, Bantay, Bauang, Lugo, and Ubay; limestone-derived series prominent in Cebu and Bohol include Faraon, Bolinao, Binangonan, and Alimodian.",
+            "• Metamorphic Rocks: Formed when existing igneous or sedimentary rocks undergo intense heat, pressure, and/or chemically active fluids without fully melting, producing recrystallization or foliation. Key soil formers include gneiss (from granite), schist, quartzite (from sandstone), slate (from shale), and marble (from limestone).",
+            "2. Modes of Igneous Rock Formation",
+            "• Intrusive (Plutonic) Rocks: Cool slowly deep beneath the Earth's surface, allowing large visible crystals to grow (coarse-grained / phaneritic texture, e.g., granite, diorite, gabbro).",
+            "• Extrusive (Volcanic) Rocks: Cool rapidly after lava erupts onto the surface, leaving little time for crystal growth (fine-grained / aphanitic or glassy texture, e.g., basalt, andesite, rhyolite, obsidian).",
+            "3. Eight Most Abundant Elements in the Earth's Crust (by weight)",
+            "Oxygen (O): 46.6% | Silicon (Si): 27.7% | Aluminum (Al): 8.1% | Iron (Fe): 5.0% | Calcium (Ca): 3.6% | Sodium (Na): 2.8% | Potassium (K): 2.6% | Magnesium (Mg): 2.1% (together accounting for ~98.5% of continental crust mass; O and Si alone make up nearly three-quarters!).",
+            "4. Minerals and Mineralogy",
+            "A mineral is a naturally occurring, inorganic solid with a defined (or narrowly varying) chemical composition and an ordered crystalline structure. Mineralogy studies their composition, properties, and stability.",
+            "• Primary Minerals: Crystallized directly from molten magma and persist largely unaltered in coarse soil fractions (sand and silt). Examples: Quartz (SiO₂ — very resistant, gives sandy soils, supplies no plant nutrients); Orthoclase/K-feldspar (KAlSi₃O₈ — supplies K); Albite/Na-plagioclase (NaAlSi₃O₈ — supplies Na); Anorthite/Ca-plagioclase (CaAl₂Si₂O₈ — supplies Ca); Muscovite (white mica, resistant K-bearing sheet silicate); Biotite (black mica, Fe/Mg/K-bearing, weathers faster); Hornblende & Augite (ferromagnesian); Apatite (Ca-phosphate, major native source of P).",
+            "• Secondary Minerals: Formed at or near the Earth's surface from chemical alteration of primary minerals or precipitation from solution; they dominate the clay fraction. Key examples: Silicate clays (kaolinite, montmorillonite/smectite, illite/hydrous mica, vermiculite, halloysite); Hydrous oxides of Fe & Al (hematite, goethite, limonite, gibbsite, boehmite); Carbonates/sulfates (calcite, dolomite, gypsum)."
           ],
           "quiz": [
             {
-              "q": "Rocks formed by cooling and solidification of molten magma and lava in the crust.",
+              "q": "Which element makes up the largest proportion by weight of the Earth's continental crust (~46.6%)?",
               "choices": [
-                "Extrusive rocks",
-                "Igneous rocks",
-                "Sedimentary rocks",
-                "Intrusive rocks"
-              ],
-              "answer": 1,
-              "source": "Soil Science Q12"
-            },
-            {
-              "q": "Rocks formed when magma did not reach the earth's surface but solidifies in cavities or cracks.",
-              "choices": [
-                "Extrusive rocks",
-                "Intrusive rocks",
-                "Granitic rocks",
-                "Basaltic rocks"
-              ],
-              "answer": 1,
-              "source": "Soil Science Q20"
-            },
-            {
-              "q": "A sedimentary rock which is a recemented clay.",
-              "choices": [
-                "Conglomerate",
-                "Sandstone",
-                "Siltstone",
-                "Shale"
-              ],
-              "answer": 3,
-              "source": "Soil Science Q26"
-            },
-            {
-              "q": "The study of rock.",
-              "choices": [
-                "Pedology",
-                "Rockology",
-                "Petrology",
-                "Hydrology"
+                "Silicon",
+                "Aluminum",
+                "Oxygen",
+                "Iron"
               ],
               "answer": 2,
-              "source": "Soil Science Q41"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A metamorphosed limestone produces:",
+              "q": "Which pair correctly matches a parent sedimentary rock with its metamorphic equivalent?",
               "choices": [
-                "Shale",
-                "Marble",
-                "Dolomite",
-                "Schist"
+                "Shale → Marble",
+                "Limestone → Marble",
+                "Sandstone → Slate",
+                "Granite → Limestone"
               ],
               "answer": 1,
-              "source": "Soil Science Q183"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Basalt is fine-grained compared to coarse-grained granite because basalt:",
+              "choices": [
+                "Contains more quartz",
+                "Formed intrusively deep underground",
+                "Cooled rapidly at the Earth's surface after volcanic eruption",
+                "Originated from compressed clay sediments"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which primary mineral is the principal native geological source of phosphorus in soils?",
+              "choices": [
+                "Quartz",
+                "Apatite",
+                "Orthoclase",
+                "Muscovite"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which Philippine soil series is characteristically derived from limestone parent material, commonly found in Cebu and Bohol?",
+              "choices": [
+                "Lipa series",
+                "Guadalupe series",
+                "Faraon series",
+                "Antipolo series"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -447,164 +254,80 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-2-2",
           "title": "II.2 Weathering, 5 Factors of Soil Formation (CLORPT), Soil Profile & Horizons",
           "notes": [
-            "2 Types of weathering of rocks and minerals",
-            "i. Physical weathering",
-            "• breaking up of rocks and minerals into smaller pieces without any drastic alteration of their chemical composition",
-            "• Example: Unloading which refers to the imperceptible movement of rock formation towards the earth's surface resulting in cracking of rocks.",
-            "• Example: A freezing water in narrow cracks in the rocks can cause physical disintegration due to expansion and contraction in response to the alternate cooling and heating.",
-            "ii. Chemical weathering",
-            "• involves change in the chemical structure and composition of rocks and minerals which results into simpler products",
-            "• The processes involved are:",
-            "  ○ Hydrolysis: the reaction of water with the mineral resulting in the destruction of the original chemical structure and the formation of an acid and base. Ex. Potassium feldspar reacted with water to form silicic acid and potassium hydroxide (base)",
-            "  ○ Hydration: also involves the reaction of water with the mineral but not leading to the destruction of the chemical structure; The result is a rigid attachment or association with a water molecule. Ex. The transformation of hematite to limonite",
-            "  ○ Oxidation: changes the iron in the mineral from ferrous (reduced) to ferric (oxidized) form; the reduction in size and increase in valency of Fe results in the weakening and instability of the mineral's structure. Ex. Ferrous oxide to hematite",
-            "  ○ Carbonation: the reaction of carbonic acid (H₂CO₃) with a mineral to produce a more soluble product. Ex. The transformation of calcite to calcium bicarbonate",
-            "  ○ Solution: the dissolution of minerals through the solvent action of H₂CO₃ or H⁺ ions which results into the separation or dissociation of component cations. Ex. Silica is dissolved from minerals and washed off from the soils.",
-            "Stages of soil formation: Rocks and its component minerals undergo weathering resulting into the partially broken parent material. Further weathering allows development of soil horizons.",
-            "i. Physical weathering: reducing the size of the parent material (rocks and minerals) particles",
-            "ii. Rearranging the mineral particles",
-            "iii. Adding of organic matter",
-            "iv. Chemical weathering: changing the composition and structure of minerals including clay formation",
-            "v. Formation of soil horizons",
-            "5 factors of soil formation (CLORPT)",
-            "1. Climate: affects the amount of leaching that takes place in the soil and the speed with which soil horizons develop",
-            "Temperature",
-            "• As the mean annual temperature increases, the weathering of rocks and minerals in the soil will be faster.",
-            "• For every 10°C rise in temperature, the rate of biochemical reactions doubles.",
-            "• Tropical soils will weather faster because of faster chemical reactions which can occur throughout the year.",
-            "Rainfall",
-            "• Areas with more rainfall will have greater weathering (hydration and hydrolysis) and greater leaching.",
-            "• Leaching occurs when water moves through the soil and removes the soluble constituents.",
-            "• Soluble silica and bases are leached out to give rise to soils high in kaolinite and sesquioxides.",
-            "• Water is an agent of erosion and deposition of soil materials.",
-            "• At optimum levels, water facilitates decomposition of organic matter.",
-            "• Cool and wet areas will have more leaching than hot and wet areas.",
-            "• In areas with low rainfall, silica and basic cations like Ca, Mg, Na and K accumulate and form montmorillonitic soils.",
-            "• Hot and dry areas have slower soil formation resulting to a shallow solum.",
-            "2. Living organism",
-            "• affects soil formation through their effect on the amount and kind of organic material decomposed and accumulated",
-            "• Vegetation affects the thickness and color of the surface horizons.",
-            "• Bioturbation: the mixing of the soil by organisms",
-            "• Soils of forested areas (dipterocarps) have thin surface horizon, leached, light colored zone below the surface and an accumulation zone that is often brown or red in color.",
-            "• Soils of grassland areas have thick, black surface horizon.",
-            "3. Relief or Topography",
-            "• The shape or contour of the land surface affects the movement and accumulation of water which can modify the effect of the climate factor.",
-            "• Steep slopes: less water to soak the soil but more runoff to erode the surface thus preventing the formation of a thicker soil profile",
-            "• Flat lowlands: develop thicker solum due to accumulation of moisture and deposition of soil materials from the uplands",
-            "• Soils at the summit and shoulder will develop horizons the fastest.",
-            "• Soils on the backslope will develop slower.",
-            "• Soils at the footslope will collect sediments from the upslope.",
-            "4. Parent material",
-            "• the partly weathered mineral or organic debris from which true soil (solum) is formed",
-            "• the starting point of soil formation at zero time of formation",
-            "2 general classification of parent material:",
-            "• sedentary or residual: those that develop in place and formed from the rock below where it is found",
-            "• transported: those which are transported by various agents and deposited in other sites where they form the soil. The different types based on the agent and manner of transport are the following:",
-            "  ○ Alluvium: accumulated from running water i.e. rivers and streams; Ex. Soils surrounding the Cagayan river; the central plains of Luzon",
-            "  ○ Lacustrine: materials that are accumulated in former lakewaters",
-            "  ○ Marine: materials that are accumulated in former oceans",
-            "  ○ Glacial till or moraine: those that are carried and deposited by moving glaciers",
-            "  ○ Aeolian: those that are carried and deposited by the wind; Ex. Sand dunes; extensive soils around Taal volcano developed from volcanic ash",
-            "  ○ Volcanic tuff: a stratified rock hardened (lithified) from deposited fine dust or ash emitted on a volcanic eruption; Soil series of Lipa, Guadalupe, Ibaan, Magallanes, Tagaytay, Novaliches, and Taal are formed from volcanic tuff parent material.",
-            "  ○ Colluvium (printed Collovium): those transported and deposited by gravity",
-            "5. Time",
-            "• (age of soil) the length of time in years since the land surface became stable depends on how much development the soil has undergone",
-            "• A young soil has minimal soil development and few horizons.",
-            "• Alluvial soil is generally a young soil because of the constant deposition which renews the parent material.",
-            "• The older the soil, the less it reflects the properties of the parent material.",
-            "• As development proceeds, more of the soluble components particularly the bases are leached out.",
-            "• Old soils have thick solum but are generally acidic and low in fertility.",
-            "Soil profile: a vertical cross section of the soil exposing all of its horizons",
-            "Soil horizon: a layer of soil or soil material approximately parallel to the land surface and differing from adjacent horizons in physical, chemical and biological properties",
-            "Horizon differentiation: process wherein each horizon acquires distinctly different properties from the others due to various mechanisms of addition, losses, translocation and transformation",
-            "Mechanisms of Addition and Transformation",
-            "i. Enrichment: general term for the addition of any material to the soil body",
-            "ii. Melanization: admixing of organic matter to the mineral matter which darkens the soil",
-            "iii. Cumulization: addition of mineral matter through wind and water to the soil body",
-            "Mechanisms of translocation",
-            "i. Illuviation: general term for the movement of soil material from one part of the soil to another resulting in the formation of argillic (clayey) layers",
-            "ii. Calcification: the transfer and accumulation of calcium carbonate in particular soil horizon",
-            "iii. Decalcification: removal of calcium carbonate from the soil horizon",
-            "iv. Salinization: accumulation of soluble salts of sulfates and chlorides of calcium, magnesium, sodium and potassium in certain horizons; Opposite: Desalinization",
-            "v. Alkalinization (solonization): accumulation of sodium ions; Opposite: Dealkalinization (solodization)",
-            "vi. Podzolization (Silication): the translocation of aluminium and iron and/or organic matter thus, concentrating the silica in the leached layer",
-            "vii. Laterization (Desilication): the transfer of silica from the solum, thus concentrating the aluminium and iron oxides and sesquioxides in the leached layer",
-            "viii. Leucinization: paling or loss of dark color of the soil due to the removal of organic matter from the solum",
-            "ix. Lessivage: specific term for the movement of fine mineral particles from the top soil resulting in the enrichment of clay on the lower horizon",
-            "Solum: A and B, zone of pedogenic activity; considered as the true soil because these are the layers reached and used by the roots as source of water and nutrient",
-            "Pedoturbation: the biological (by soil organisms) and physical (freezing, thawing, wetting, drying) mixing of soil materials resulting into the homogenization of the solum",
-            "Regolith: all loose materials above the bedrock (A, B, and C horizons)",
-            "Naming soil horizons",
-            "i. One capital letter is used to designate master horizons (A, B, C)",
-            "ii. Two are used for transitional horizons (AB, BC)",
-            "iii. Lowercase subscripts are used to subdivide master and transitional horizons (Bt, Ap) and to designate important horizon properties",
-            "iv. Descriptive soil profile symbols:",
-            "• O: Horizon dominated by organic matter",
-            "• A: Organic-rich, mineral horizon at or adjacent to the surface",
-            "• E: Mineral horizon of maximum eluviation",
-            "• B: Mineral horizon of maximum illuviation and formed beneath an O, A, or E",
-            "• C: Weathered parent material",
-            "• R: underlying consolidated bedrock",
-            "Surface Horizons: mainly influenced by the addition of organic matter — O: surface litter (Oi, Oe, Oa); A: topsoil (Ap); AB: transition horizon",
-            "Subsurface horizons: developed due to the translocation, transformation and losses — E (zone of leaching) - B (subsoil) - Bt, Bw, Bk",
-            "C horizon: weathered parent material; outside the zone of soil development; little altered by soil forming processes",
-            "R horizon: bedrock; impenetrable layer"
+            "1. Weathering: Physical vs. Chemical Processes",
+            "• Physical (Mechanical) Weathering: Breaks rocks into smaller pieces without altering mineral chemistry. Mechanisms include temperature expansion/contraction (exfoliation), freeze–thaw wedging in rock cracks, pressure release (unloading), abrasion by wind/water/glaciers, and wedging by growing plant roots.",
+            "• Chemical Weathering: Alters chemical composition and crystal structure, producing simpler soluble ions and secondary clay minerals. Key reactions:",
+            "  - Hydrolysis: Water reacts chemically with a mineral (H⁺ replaces structural cations), splitting it into new minerals and soluble bases/acids (e.g., K-feldspar + H₂O → clay + silicic acid + KOH).",
+            "  - Hydration: Water molecules bind rigidly inside a mineral's structure without splitting it (e.g., hematite + H₂O → limonite/goethite).",
+            "  - Oxidation / Reduction: Loss of electrons by Fe²⁺ to Fe³⁺ (oxidation) weakens crystal structures and forms reddish/yellowish oxides; waterlogging drives reduction (Fe³⁺ → Fe²⁺), producing bluish-gray gley colors.",
+            "  - Carbonation: Carbonic acid (H₂CO₃ = CO₂ + H₂O) converts insoluble carbonates such as calcite (CaCO₃) into soluble calcium bicarbonate (Ca(HCO₃)₂).",
+            "  - Solution: Simple dissolution of soluble salts (e.g., halite, gypsum) or silica in water/dilute acid.",
+            "2. Five Factors of Soil Formation (Dokuchaev & Jenny: S = f[CL, O, R, P, T])",
+            "• Climate (CL): Most powerful active factor. Higher temperature doubles biochemical reaction rates roughly every 10°C (van 't Hoff / Q₁₀ rule), accelerating tropical weathering. High rainfall increases hydrolysis and leaching of soluble silica and bases (favoring kaolinite and Fe/Al oxides); low rainfall retains silica and bases (favoring smectites/montmorillonite and carbonates).",
+            "• Organisms (O): Vegetation governs organic matter input and horizon color. Grasslands produce deep, dark, fertile surface horizons (high root turnover); forests produce thinner organic surface layers above lighter leached zones. Animals and roots perform bioturbation (biological mixing).",
+            "• Relief / Topography (R): Controls water infiltration, runoff, and erosion. Steep slopes suffer more runoff and erosion, yielding thinner profiles; flat lowlands accumulate water and eroded sediments, forming deep sola. Summit/shoulder positions drain well; footslopes collect colluvium/alluvium.",
+            "• Parent Material (P): The initial unconsolidated material at 'time zero.' Classified as residual/sedentary (weathered in place) or transported: Alluvium (running water — Central Luzon Plains, Cagayan River), Colluvium (gravity at slope bases), Lacustrine (former lakes), Marine (former ocean beds), Aeolian/Eolian (wind — sand dunes), Glacial till/moraine (glaciers), and Volcanic ash/tuff (pyroclastic deposits — Lipa, Guadalupe, Ibaan, Tagaytay, Novaliches, and Taal series).",
+            "• Time (T): Elapsed duration since parent material stabilized. Young soils (e.g., fresh alluvial plains) closely resemble parent material and have weak A/C profiles; old weathered tropical soils have thick sola, pronounced horizons, acidic pH, and depleted bases.",
+            "3. Soil Profile, Horizons, and Pedogenic Processes",
+            "A soil profile is a vertical cross-section showing layers (horizons) roughly parallel to the surface. Master horizons are designated by capital letters: O (organic litter: Oi fibric, Oe hemic, Oa sapric), A (organic-enriched mineral topsoil; Ap = plowed), E (zone of maximum eluviation/leaching, light-colored), B (zone of illuviation/accumulation; Bt = clay, Bw = color/structure, Bk = carbonates, Bs/Bh = Fe/OM), C (partially weathered parent material), R (hard bedrock).",
+            "• Solum = A + (E) + B (the 'true soil' shaped by active pedogenesis and reached by roots). Regolith = A + (E) + B + C (all loose material above bedrock).",
+            "• Key Soil-Forming Transformations & Translocations: Enrichment (any addition), Melanization (darkening by humus), Cumulization (addition of mineral sediments by wind/water), Leucinization (paling due to OM loss), Eluviation (washing out), Illuviation (washing in), Lessivage (downward movement of fine clay), Calcification/Decalcification (CaCO₃ accumulation/removal), Salinization/Desalinization (soluble salts), Alkalinization/Solodization (Na⁺), Podzolization (silication — Al/Fe/OM move down leaving silica behind in cool acid sands), Laterization (desilication — silica leaches out leaving Fe/Al oxides behind in humid tropics), Pedoturbation (biological or physical mixing that homogenizes horizons)."
           ],
           "quiz": [
             {
-              "q": "An example of physical weathering process is:",
+              "q": "Which chemical weathering process occurs when water molecules attach rigidly to a mineral such as hematite converting to limonite without destroying the basic silicate framework?",
               "choices": [
                 "Exfoliation",
-                "Hydrolysis",
                 "Hydration",
-                "Oxidation"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q30"
-            },
-            {
-              "q": "The most influential factor in soil formation.",
-              "choices": [
-                "Biosphere",
-                "Climate",
-                "Parent material",
-                "Time"
+                "Hydrolysis",
+                "Carbonation"
               ],
               "answer": 1,
-              "source": "Soil Science Q76"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Water deposited sediments are called:",
+              "q": "Transported parent material deposited along the base of steep slopes primarily by the force of gravity is called:",
               "choices": [
-                "Colluvial deposits",
-                "Alluvial deposits",
-                "Glacial deposits",
-                "Aeolian deposits"
+                "Alluvium",
+                "Lacustrine",
+                "Colluvium",
+                "Aeolian deposit"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which combination of master horizons strictly makes up the soil 'solum' (true soil)?",
+              "choices": [
+                "A, B, and C",
+                "A and B (including E if present)",
+                "C and R",
+                "O, A, B, C, and R"
               ],
               "answer": 1,
-              "source": "Soil Science Q97"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The true soil (solum) corresponds to horizon(s):",
+              "q": "In humid tropical regions, intense leaching removes soluble silica while concentrating iron and aluminum oxides. This pedogenic process is termed:",
               "choices": [
-                "A, B, C",
-                "A, B, C, D",
-                "C",
-                "A, B"
+                "Podzolization",
+                "Calcification",
+                "Desilication (Laterization)",
+                "Salinization"
               ],
-              "answer": 3,
-              "source": "Soil Science Q67"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Loose earth materials above solid rock.",
+              "q": "A lowercase suffix 't' attached to a master horizon (such as Bt) designates:",
               "choices": [
-                "Regolith",
-                "Solum",
-                "Pedon",
-                "Profile"
+                "Tillage or plowing disturbance",
+                "Illuvial accumulation of silicate clay",
+                "Accumulation of calcium carbonate",
+                "Perennially frozen soil"
               ],
-              "answer": 0,
-              "source": "Soil Science Q21"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -620,191 +343,82 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-3-1",
           "title": "III.1 Soil Texture, Structure, Pore Spaces, Bulk & Particle Density & Porosity",
           "notes": [
-            "III. PHYSICAL PROPERTIES OF THE SOIL",
-            "Soil Texture",
-            "• the relative proportion of the various size fractions: sand, silt and clay in the soil",
-            "• a relatively stable property of the soil",
-            "• No amount of organic matter added can alter soil texture since it is determined by proportions of the inorganic components sand, silt and clay.",
-            "• When flooding deposits huge amounts of any of these fractions in an area, then that is the case when soil texture can change.",
-            "• Soil texture can also change when volcanic eruption deposits huge amount of sand-sized particles in an area.",
-            "• Generally, coarse-textured soils are less fertile because they contain many primary minerals such as plagioclase feldspars, quartz, and magnetite with low bases and do not release many nutrients important to plants. They are also easily leached.",
-            "• Upland crops are more suitably grown in coarse to medium-textured soils, particularly the tuber crops where the tubers can more easily develop.",
-            "• Fine to medium-textured soils are more suitable for growing paddy rice because water can be impounded longer than in sandy soils.",
-            "• The sand and silt fractions provide for the framework for the soil because of their bigger particle sizes",
-            "• Large spaces in between sand and silt particles facilitate air and water movement, so coarse-textured soils are better drained.",
-            "• Clayey soils are generally more fertile but tend to be plastic and sticky when wet.",
-            "• Clayey soils have greater water holding capacity because of greater total volume of pore spaces.",
-            "• Water moves slowly in clayey soils but farther in the long run because the water channels are mostly through capillary pores.",
-            "• References for soil separates diameter: (USDA) United States Department of Agriculture and (ISSA) International Soil Science Society",
-            "Soil separates and their characteristics",
-            "• Sand particles are the largest fractions and are more or less rounded.",
-            "• Particles of sandy soils are more loosely cemented so they are easier tilled even when wet or dry.",
-            "• Relationship between particle size and surface area:",
-            "  ○ The smaller the particle size, the greater is the total surface area of a given mass of soil.",
-            "  ○ Clayey soils have greater surface area than sandy soils.",
-            "Table 1. Properties of the different soil separates.",
-            "• Sand | USDA: 2–0.05 mm | ISSA: 2–0.02 mm | Feel: Coarse, gritty | Mineral sources: Mostly primary minerals (quartz and feldspars) | Shape: Cubic to spherical",
-            "• Silt | USDA: 0.05–0.002 mm | ISSA: 0.02–0.002 mm | Feel: Smooth, powdery | Mineral sources: Mostly primary minerals (quartz and feldspars) | Shape: Cubic to spherical",
-            "• Clay | USDA: <0.002 mm | ISSA: <0.002 mm | Feel: Sticky and plastic when moist | Mineral sources: Mostly secondary 'clay' minerals having high specific surface area | Shape: Plate-like, flake-like, some are tubular",
-            "Table 2. Comparison between sand and clay separates.",
-            "• Sands: Low total porosity (more macropores) | Clays: High total porosity (more micropores)",
-            "• Sands: Low water holding capacity (droughty) | Clays: High water holding capacity",
-            "• Sands: Very good aeration | Clays: Poor aeration and drainage",
-            "• Sands: Easy to till ('light' soil) | Clays: Difficult to till ('heavy' soil)",
-            "• Sands: Non sticky and non plastic when wet | Clays: Very sticky and plastic when wet",
-            "• Sands: Low nutrient holding capacity (less fertile) | Clays: High nutrient holding capacity (more fertile)",
-            "Textural Triangle: shows the percentage of sand, silt and clay at various textural classes. To find the textural class of soil in the Textural Triangle given their respective percentages of soil separates, simply find the intersection point where the soil separates meet. (Figure 1. The Textural Triangle — lifted from http://www.public.iastate.edu/~arossi/texture%20triangle.jpg)",
-            "The 12 Textural Classes",
-            "• The first three classes are classified roughly as coarse-textured soils",
-            "• Loam to silty clay loam are medium-textured soils",
-            "• Sandy clay to clay are fine-textured soils",
-            "• Loam is the ideal texture for growing most crops because this class has nearly equal proportions of desirable properties attributed to sand, silt and clay",
-            "Table 3. The 12 Textural Classes.",
-            "• 1. Sands: 1. Sand (S) (85% sand or more); 2. Loamy sand (LS) (75–85% sand)",
-            "• 2. Loams: 3. Sandy loam (SL) (43–52% sand); 4. Loam (L) (less than 52% sand, 7–27% clay, 28–50% silt); 5. Silt loam (SiL) (less than 50% silt); 6. Silt (Si); 7. Sandy clay loam (SCL); 8. Silty clay loam (SiCL); 9. Clay loam (CL)",
-            "• 3. Clays: 10. Sandy clay (SC); 11. Silty Clay (SiC); 12. Clay (C) (40% clay and more, less than 45% sand, less than 40% silt)",
-            "Soil texture determination",
-            "i. Feel method",
-            "• rapid method which can be used in the field without the use of any elaborate instruments",
-            "• qualitative method and can only approximate the soil texture",
-            "• rubbing moist soil between the fingers and estimating the characteristic 'feel' of the dominant soil separate in the soil",
-            "• The word texture refers to the sensation when one rubs the material with the finger: Sandy soils will feel gritty and rough; Silty soils are smooth and powdery; Clayey soils are plastic sticky.",
-            "ii. Roll method",
-            "• The moist sample is kneaded into a rod and the texture is approximated by the ability to form rods or of the rods to remain intact when bent into a loop.",
-            "• Sandy soils do not form rods.",
-            "• Medium textured soils such as loam and silt loam form rods but which break easily when a loop is formed.",
-            "• Clayey soils such as silty clay, sandy clay, and clay form a continuous rod and which can be molded into a ring without cracking or breaking.",
-            "iii. Mechanical analysis (Hydrometer method and Pipette method)",
-            "• uses the principle expressed by Stoke's Law of sedimentation which states that the settling velocity of soil particles in an aqueous medium is directly proportional to the square of their diameter multiplied by a constant",
-            "• In equation, V = KD², where V = settling velocity, K = constant to correct for variations in temperature and viscosity of the soil suspension, D = diameter of the particles, mm",
-            "• The bigger the particle, the faster is the settling velocity.",
-            "• In a soil suspension where the soil separates (sand, silt, and clay) were dispersed, sand will settle first (after about 4 minutes) followed by silt, and lastly by clay particles (about 7 hours).",
-            "• Hydrometer Method: Destroying the organic matter to remove the cementing material of the soil separates; Dispersing the soil vigorously with sodium hexametaphosphate; The suspension is made up to one liter in a Bouyoucos (printed Buoyoucous) jar; A hydrometer is floated at specific time intervals",
-            "Soil structure",
-            "• refers to the clustering of the soil particles into characteristic aggregates of various sizes, shapes and stability",
-            "• the shape that the soil takes based on its physical and chemical properties",
-            "• an unstable property",
-            "• The nature of soil structure does not depend on the relative proportion of sand silt and clay because it deteriorates with poor soil and crop management.",
-            "• Soil structure is affected by the kind and amount of cementing materials, the position of the soil in the profile, and by the management the soil has been subjected to.",
-            "• The greater the amount of cementing materials, the greater the aggregation and stability of soil structure.",
-            "• The major cementing agents in soil structure formation are colloidal clay, oxides of iron and aluminium (sesquioxides) and organic matter.",
-            "• Humus binds particles together by virtue of its gel-like property.",
-            "• Decomposing organic matter produce by-products of microbial metabolism which act as cementing substances.",
-            "• Fungi and streptomycetes produce mucilaginous substances that bind soil particles together.",
-            "• Calcium-rich (calcareous) soils are generally well granulated while sodium-rich (sodic) soils are highly dispersed",
-            "Structureless conditions: Little or no aggregation (the particles occur as single grains e.g. in sandy soils); Compacted soils (the soil particles are bound together in large mass e.g. paddy soils)",
-            "• The best soil structure for good plant growth is the granular specifically, crumb structure because it has good distribution of large and small pores.",
-            "• Laying mulch on the soil surface prevents destruction of the soil aggregates by raindrops as well as provides organic matter that can later be plowed under.",
-            "• Infiltration is fastest where soil structure is granular or single-grained, moderate for prismatic or blocky and slow for massive and platy.",
-            "• Sustainable soil management depends on how we manage good soil structure",
-            "Structural classes based on the shapes of the aggregates",
-            "i. Prismatic structure: pillar-like with level tops",
-            "ii. Columnar structure: pillar-like with rounded tops; like prismatic structure, commonly occur in subsoils and in soils of arid and semi-arid regions",
-            "iii. Blocky structure: cube-like and has more or less sharp edges and the rectangular faces are distinct",
-            "iv. Sub-angular blocky structure: has edges which are more or less rounded; like the blocky structure, typical in clayey subsoils particularly in humid regions",
-            "v. Platy structure: has disc-like aggregates; commonly found in virgin soils and subsoils; generally make the soil poorly drained",
-            "vi. Spheroidal structure: rounded aggregates which are more porous; characteristic of surface soils especially those high in organic matter content — Granular / Crumb resembles cookie crumbs; commonly found in surface horizons where roots have been growing",
-            "Table 4. Comparison between soils with good and poor soil structure.",
-            "• Poor soil structure: Massive or compacted soil | Dominantly micropores | Poor drainage | Poor aeration | Poor root growth | Hard to till | Low porosity | High bulk density",
-            "• Good soil structure: Well-aggregated crumb | Balanced macro and micropores | Micropores for water storage | Macropores for drainage, aeration and root growth | Easy to till | High total porosity | Low bulk density",
-            "Soil pore spaces",
-            "• fraction of the soil volume occupied by air and water",
-            "• The micropores (small-sized pores) are formed within the aggregate; they store water.",
-            "• The macropores (large-sized pores) are formed in between aggregates; they drain excess water, provide aeration and root proliferation.",
-            "• As a medium for plant growth, a soil should have good proportion of the micropores and macropores.",
-            "Bulk density",
-            "• the mass (dry weight) per unit volume of soil",
-            "• Mathematically, B.D. = Ws / Vt, where: B.D. = bulk density in g/cm³, Ws = oven-dried weight of soil in g, Vt = total volume of soil clod in cm³ (includes solids and pore spaces)",
-            "• measure of degree of compaction of the soil and an indicator of porosity",
-            "• The more compacted the soil, the greater is the bulk density value and the less porous it is.",
-            "• The range of bulk density values for sand and sandy loam soils is 1.20 to 1.80 g/cm³.",
-            "• The range of bulk density values for clay, clay loam and silt loam is 1.0 to 1.60 g/cm³.",
-            "Table 5. Interpretation of some bulk density values.",
-            "• 1.0 to 1.3 g/cm³: Normal soil",
-            "• >1.3 g/cm³: Compacted soil, poor soil structure",
-            "• <1.0 g/cm³: Very loose soil",
-            "• B.D. generally is higher with depth due to compaction brought about by the weight of overlying layers",
-            "• Soils in the deeper horizons have higher bulk density due to their lower organic matter content, less aggregation, less root penetration.",
-            "Factors affecting bulk density",
-            "i. Soil texture: The coarser the texture, the higher the bulk density and vice-versa. Sandy soils have higher bulk density because the particles tend to lie closer together; they are more closely packed. Fine-textured soils such as silt loam, clay loam, and clay are generally well aggregated with large pores between aggregates giving low bulk density values.",
-            "ii. OM content: Higher OM, lower B.D.",
-            "iii. Cultivation: If cultivation results in compaction, B.D. is higher. If cultivation results in loosening of soil, B.D. is lower.",
-            "iv. Depth in the Profile",
-            "Particle density",
-            "• mass (dry weight) per unit volume of soil excluding the pore spaces within that soil volume",
-            "• In equation, P.D. = Ws / Vs, where: P.D. = Particle density in g/cm³, Ws = oven-dried weight of soil in g, Vs = volume of soil solids in cm³",
-            "• Values of P.D. have a narrower range of 2.50 to 2.75 g/cm³; Mean P.D. = 2.65 g/cm³",
-            "• P.D. of a given soil is constant thus unaffected by fineness of the particles nor by the arrangement of soil colloids",
-            "• P.D. may indicate the mineral ancestry of the soil",
-            "• High P.D. (>2.70 g/cm³) may indicate soils derived from heavy (iron-bearing) minerals (magnetite, hornblende, zircon)",
-            "• Low P.D. (<2.50 g/cm³) may indicate soils have high organic matter",
-            "• Since organic matter is generally higher in topsoils than in subsoils, surface soils usually have lower particle density.",
-            "• P.D. of organic matter is 1.20 to 1.50 g/cm³",
-            "Porosity",
-            "• Porosity signifies the extent of pore space expressed as percentage of the bulk volume of the soil.",
-            "• In equation, % Pore spaces = {1 − (B.D. / P.D.)} × 100",
-            "• The higher the bulk density of the soil, the lower is its porosity.",
-            "• As the bulk density approaches the value of the particle density, the percentage porosity approaches zero.",
-            "• If we can compact the soil to the extent that no pore space is left, B.D. will be equal to P.D.",
-            "Aeration Porosity",
-            "• The volume of soil pore spaces left occupied by air after the other pore spaces are filled with moisture",
-            "• For upland/dryland crops, it is ideal that only about half of the total volume of soil pores be filled with water to let the plant roots to 'breathe'."
+            "1. Soil Texture and Soil Separates",
+            "Soil texture describes the relative proportions (% by weight) of sand, silt, and clay particles (<2 mm fine-earth fraction). It is an inherent, nearly permanent soil property—adding organic matter improves structure, not texture. Texture only shifts when major floods, erosion, landslides, or volcanic ashfalls deposit new mineral separates.",
+            "Particle-Size Limits (Diameter):",
+            "• Sand: 2.0–0.05 mm (USDA) | 2.0–0.02 mm (ISSA). Gritty feel, rounded primary minerals (mostly quartz/feldspars), large macropores, rapid drainage/aeration, low nutrient and water retention ('light' soil — easy to till).",
+            "• Silt: 0.05–0.002 mm (USDA) | 0.02–0.002 mm (ISSA). Smooth, floury/powdery feel, mostly primary minerals, moderate water retention and porosity.",
+            "• Clay: <0.002 mm (USDA & ISSA). Sticky and plastic when wet, plate-like secondary clay minerals, enormous specific surface area per gram, high total porosity (mostly micropores), high water-holding and nutrient-holding capacity, slow drainage, difficult to till ('heavy' soil).",
+            "The 12 USDA Textural Classes group broadly into Coarse (Sand, Loamy Sand, Sandy Loam), Medium (Loam, Silt Loam, Silt, Sandy Clay Loam, Silty Clay Loam, Clay Loam), and Fine (Sandy Clay, Silty Clay, Clay). Loam balances sand, silt, and clay properties and is ideal for most upland crops; clay and clay loam are preferred for flooded lowland rice because they minimize percolation losses.",
+            "2. Determining Soil Texture",
+            "• Feel & Roll (Ribbon) Methods: Quick qualitative field checks using moist soil. Sand feels gritty and will not form a ribbon/ring; silt feels silky/powdery; clay forms a long continuous ribbon or bends into an unbroken ring.",
+            "• Mechanical Analysis (Hydrometer / Pipette Methods): Quantitative lab tests based on Stokes' Law, V = K·D², where settling velocity (V) is proportional to the square of particle diameter (D). In water, sand settles within minutes, silt within hours, and clay remains suspended longest. Organic matter is oxidized (e.g., H₂O₂) and aggregates are dispersed chemically with sodium hexametaphosphate (Calgon) before taking timed hydrometer or pipette readings.",
+            "3. Soil Structure and Aggregation",
+            "Soil structure is the spatial arrangement of primary sand, silt, and clay particles into secondary aggregates called peds (natural) as distinct from clods (tillage-formed). Unlike texture, structure is dynamic and easily degraded by compaction, excessive tillage, raindrop impact, or high Na⁺.",
+            "Major cementing agents include organic matter/humus, microbial gums/polysaccharides, fungal hyphae, colloidal clay, and Fe/Al oxides. Ca²⁺ encourages flocculation (granulation), whereas Na⁺ causes dispersion (crusting, sealing).",
+            "Common Structural Shapes: Granular/Crumb (porous rounded peds — ideal for surface horizons and rapid infiltration); Platy (thin horizontal discs — restricts downward drainage); Blocky / Sub-angular blocky (cube-like — typical in B horizons); Prismatic / Columnar (vertical pillars with flat vs. rounded caps — common in subsoils, columnar in sodic subsoils); Structureless (single-grain in loose sand or massive in puddled paddy soils).",
+            "4. Pore Spaces, Densities, and Porosity (with Worked Examples)",
+            "• Macropores (large inter-aggregate pores): Drain gravitational water, conduct O₂/CO₂ exchange, and allow root penetration. Micropores (tiny intra-aggregate pores): Retain plant-available water.",
+            "• Bulk Density (BD) = Ws / Vt, where Ws = oven-dry mass of soil (g) and Vt = total bulk volume including solids + pores (cm³). Typical mineral soils: 1.0–1.3 g/cm³ (well-aggregated loam/clay) to 1.3–1.8 g/cm³ (compacted or sandy soil). BD rises with compaction and depth (lower OM, overburden weight).",
+            "• Particle Density (PD) = Ws / Vs, excluding pore space. Mineral soils average ~2.65 g/cm³ (range 2.50–2.75 g/cm³); organic matter is only 1.2–1.5 g/cm³; heavy Fe-bearing minerals push PD >2.70 g/cm³. PD is unaffected by compaction or structure.",
+            "• Total Porosity (%) = [1 − (BD / PD)] × 100. Example: If BD = 1.30 g/cm³ and PD = 2.60 g/cm³, Porosity = [1 − (1.30/2.60)] × 100 = 50%.",
+            "• Aeration Porosity: Pore volume still holding air after gravitational water drains (field capacity). Upland crops need roughly half of total porosity (~20–25% of total soil volume) filled with air."
           ],
           "quiz": [
             {
-              "q": "The relative distribution of sand, silt, and clay is called soil:",
+              "q": "According to USDA particle-size criteria, silt particles fall within which diameter range?",
               "choices": [
-                "Texture",
-                "Structure",
-                "Cation exchange capacity",
-                "pH"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q36"
-            },
-            {
-              "q": "The physicist who formulated the law governing the rate of settling particles in viscous medium.",
-              "choices": [
-                "Jenny",
-                "Dokuchaev",
-                "Lal",
-                "Stoke"
-              ],
-              "answer": 3,
-              "source": "Soil Science Q18"
-            },
-            {
-              "q": "The upper diameter size limit of clay particles is:",
-              "choices": [
-                "2.0 mm",
-                "0.002 mm",
-                "0.2 mm",
-                "0.02 mm"
+                "2.0 to 0.05 mm",
+                "0.05 to 0.002 mm",
+                "0.002 to 0.0002 mm",
+                "Larger than 2.0 mm"
               ],
               "answer": 1,
-              "source": "Soil Science Q93"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Type of soil structure that is best for growing upland crops.",
+              "q": "In a Bouyoucos hydrometer analysis, sodium hexametaphosphate is added primarily to:",
               "choices": [
-                "Crumb",
+                "Oxidize soil organic matter",
+                "Disperse soil aggregates into individual primary particles",
+                "Raise soil pH to 8.5",
+                "Accelerate sand flocculation"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "A dry soil core with bulk volume 100 cm³ has an oven-dry weight of 135 g and particle density of 2.70 g/cm³. What is its total porosity?",
+              "choices": [
+                "25%",
+                "40%",
+                "50%",
+                "65%"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which soil property is least likely to change from adding compost or practicing minimum tillage?",
+              "choices": [
+                "Bulk density",
+                "Aggregate stability",
+                "Soil texture",
+                "Total porosity"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which aggregate type is most favorable for aeration, infiltration, and seedling emergence in upland crop topsoils?",
+              "choices": [
                 "Massive",
                 "Platy",
-                "Loam"
+                "Columnar",
+                "Granular/Crumb"
               ],
-              "answer": 0,
-              "source": "Soil Science Q205"
-            },
-            {
-              "q": "A soil with a bulk density of 1.3 g/cm³ and a particle density of 2.60 g/cm³ will have a porosity of:",
-              "choices": [
-                "50%",
-                "25%",
-                "5%",
-                "75%"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q203"
+              "answer": 3,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -812,125 +426,83 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-3-2",
           "title": "III.2 Soil Water, Moisture Constants, Movement, Consistency & Color",
           "notes": [
-            "Soil water",
-            "• constitutes the primary source of water for terrestrial plants",
-            "• carries the ions and the solutes to plant roots where they can be absorbed",
-            "• moves further in fine textured soils than in coarse textured soils",
-            "• Soil moisture that surrounds soil particles is held at varying degrees of tenacity.",
-            "• The farther away the moisture film from the surface of the soil particle, the weaker is the attraction between soil and moisture.",
-            "• Soil moisture is held more tenaciously in fine textured soils because of the proximity of the predominant micropores present.",
-            "• For the benefit of the plant growing on the soil, it is best to maintain the soil moisture content within the rootzone of the plants as close as possible to the upper limit of the available moisture range.",
-            "Soil moisture tension (SMT)",
-            "• the force by which water is held in the soil",
-            "• the force that must be overcome by plant roots to draw water from the soil",
-            "• expressed in atmospheres (atm) or bars, where 1 atm = 1.01325 bar; 1 bar = 0.9869 atm",
-            "• Tension becomes larger when the amount of water stored or retained is smaller.",
-            "• SMT is low in wet soils and increases as the soil dries up.",
-            "• Soil moisture moves from a zone of low SMT to a zone of high SMT, from wetter to a drier portion of the soil.",
-            "Soil moisture-release curve",
-            "• A graph showing the relationship between moisture content and moisture tension of the soil, and the characteristic of the soil itself.",
-            "Calculations of Moisture Content (MC)",
-            "i. Gravimetric: MC by weight (MCw)",
-            "• the weight (or mass) of water per unit weight of soil in which it is contained",
-            "• In equation, %MCw = [(FW − ODW) / ODW] × 100, where: %MCw = percent moisture content of the soil by weight, FW = fresh weight of the soil, g, ODW = oven-dried weight of soil, g",
-            "• easily determined by oven drying the soil at 105–110°C for at least 15 hours to a constant weight",
-            "ii. Volumetric: MC by volume (MCv)",
-            "• the volume of water per unit of bulk volume including soil solids plus pore spaces of the soil",
-            "• the conversion from MCw to MCv using the Bulk density of the soil (g/cm³): %MCv = %MCw × B.D.",
-            "iii. Soil water Depth",
-            "• Hsw = MCv × Ht, where Ht = total depth of soil",
-            "Availability of water at various moisture conditions",
-            "i. Water at saturation: All pore spaces are completely filled with water (maximum water holding capacity). Occurs after a heavy rain and persists for only a short period of time. SMT = 0; the water in the soil is loosely held by the particles and it easily drips with the action of gravity.",
-            "ii. Water at Field Capacity (FC): An estimate of the upper limit of the available moisture range. SMT = 1/3 bar; occurs when excess water has drained from the large pores after a period of saturation and only the water at the smaller pores is left.",
-            "iii. Water at Permanent Wilting Point (PWP): an estimate of the lower limit of the available moisture range. SMT = 15 bar; the point where the plant begins to wilt permanently because it can no longer draw up the very little moisture due to very high moisture tension.",
-            "iv. Hygroscopic (water) coefficient: the water film at the immediate surface of the soil particle; not available for plant use; held at a very high SMT of 31 atm.",
-            "v. Available Water (AW): Computed by getting the difference between FC and PWP, i.e. AW = FC − PWP.",
-            "vi. Gravitational water: also called drainage water; the water which soon drains out of the macropores; the difference between the water at saturation and the water at field capacity.",
-            "Measuring soil moisture status",
-            "i. Gypsum blocks: small cubes of gypsum connected to wires and buried at specified depths of the soil where water status is to be monitored. The electrical resistance in a porous material like gypsum changes with the changes in moisture content. The block is calibrated so the electrical resistance is converted into moisture content (applicable from 1 to 15 atm SMT). It equilibrates with the moisture content in the soil when the block is embedded in the soil. The gypsum block becomes wetter or drier as the water also does.",
-            "ii. Tensiometer: consists of a long tube filled with water and with a porous cup buried in the soil and a mercury gauge above the ground. Water in the tensiometer equilibrates with that in the soil so that it moves in and out of the cup in response to changes in soil moisture content. The changes are read in the attached gauge.",
-            "Water movement",
-            "i. Upward: Capillary movement of soil water — Capillary: movement of liquid through small channels. The forces involved are adhesion of water on the walls of channels, and cohesion which is the mutual attraction of water molecules with each other. The smaller the soil pores, the higher is the capillary rise of underground water. Capillary pores in soil are not continuous but are broken by large pores.",
-            "ii. Downward: Infiltration and Percolation — governed by gravitational forces. Infiltration: the downward entry of water via the soil surface. Percolation: the downward movement of water through the soil; the water moves at a greater depth in the soil profile.",
-            "Soil Consistency",
-            "• the physical condition of the soil manifesting cohesion and adhesion forces acting within the soil at various moisture contents",
-            "• the workability of the soil at specific moisture contents",
-            "• A soil behaves differently at different soil moisture content. It is hard when it is dry, friable when it is moist, sticky and plastic when it is wet, and viscous (flows like liquid) when super saturated.",
-            "• Soil Moisture Consistency Limits or Atterberg Limits can be determined in the laboratory.",
-            "• The manifestations of soil consistency are:",
-            "  ○ Liquid consistency: the soil is easily puddled which is attained at paddy rice culture. Puddling destroys aggregation.",
-            "  ○ Plastic consistency: the soil is plastic and sticky. It can be good for pottery.",
-            "  ○ Friable consistency: Soil best for cultivation since it is soft, friable, mellow and soil structure is rejuvenated.",
-            "  ○ Harsh/hard consistency: the soil is hard and requires high energy to pull the plow, resulting to cloddy seed bed.",
-            "Soil color",
-            "• can be a useful indicator of the soil's identity and therefore its implicit properties",
-            "• Dark-colored soils are generally more fertile since the dark coloring is usually due to abundant humus content or parent materials (containing base-rich ferromagnesian minerals).",
-            "• In general, reddish soils are very old soils which are acidic and low in basic cations.",
-            "• Red yellowish color in subsoils indicates good drainage.",
-            "• Dark bluish or grayish coloration (mottling) indicates poor drainage.",
-            "Soil color determination",
-            "• Munsell Color Chart: the standard color comparison chart used",
-            "  ○ Hue: the dominant spectral color",
-            "  ○ Value: darkness or lightness of color",
-            "  ○ Chroma: gradation of purity of color or the intensity or brightness of a color",
-            "• Example: 7.5 YR 4/6 BROWN → Hue = 7.5 YR, Value = 4, Chroma = 6",
-            "• Soil color of most soils is centered on the Brown color, the most dominant soil color of the lower soil horizon e.g. Brown, Reddish Brown, Yellowish Brown, Dark Brown"
+            "1. Energy Status and Soil Moisture Tension (SMT)",
+            "Water is held in soil pores by adhesion (attraction to solid surfaces) and cohesion (attraction between water molecules). Soil moisture tension (SMT) is the force (expressed in bars, kPa, or atm; 1 atm ≈ 1.013 bar ≈ 101.3 kPa) required to pull water away from the soil matrix. Wet soils have low SMT (near 0 bar); drying empties large pores first, raising SMT steeply in fine micropores. Water always moves from higher water potential (wetter, lower SMT) to lower water potential (drier, higher SMT).",
+            "A moisture-release (characteristic) curve plots water content against tension; sandy soils drop steeply after saturation, while clayey soils retain more water at any given tension.",
+            "2. Moisture Content Calculations (Worked Examples)",
+            "• Gravimetric Moisture Content (%MCw) = [(FW − ODW) / ODW] × 100, where FW = moist/fresh weight and ODW = oven-dry weight (dried at 105–110°C until constant weight, typically 24 hours). Example: FW = 60 g, ODW = 50 g → %MCw = (10 / 50) × 100 = 20%.",
+            "• Volumetric Moisture Content (%MCv) = %MCw × (BD / ρw), where ρw ≈ 1.0 g/cm³. If %MCw = 20% and BD = 1.3 g/cm³, %MCv = 26%.",
+            "• Equivalent Depth of Water (Hsw) = (MCv / 100) × Soil Depth. For 30 cm depth at 26% MCv: Hsw = 0.26 × 30 cm = 7.8 cm (78 mm) of water.",
+            "3. Soil Moisture Constants and Plant Availability",
+            "• Saturation (0 bar): Every pore is filled with water (maximum water-holding capacity); short-lived before drainage begins.",
+            "• Field Capacity / FC (~1/3 bar or −33 kPa): Water remaining after rapid downward drainage from macropores stops (typically 2–3 days post-rain/irrigation). Represents the upper limit of plant-available water.",
+            "• Permanent Wilting Point / PWP (15 bars or −1,500 kPa): Point where plants wilt irreversibly and fail to recover even in a dark humid chamber. Represents the lower limit of plant-available water.",
+            "• Hygroscopic Coefficient (~31 bars): Thin molecular film tightly adsorbed on particles; unavailable to plants.",
+            "• Gravitational (Free/Drainage) Water = Saturation − FC (drains through macropores). Available Water (AW) = FC − PWP. Example: FC = 32%, PWP = 14% → AW = 18%.",
+            "4. Measuring Soil Moisture & Water Movement",
+            "• Field Sensors: Tensiometers (water-filled tube with porous ceramic tip and vacuum gauge; accurate in the wet range, 0 to ~0.85 bar). Gypsum (electrical resistance) blocks (calibrated resistance between electrodes; useful from ~1 to 15 bars). Gravimetric oven-drying remains the direct reference standard.",
+            "• Movement: Infiltration (entry of water into soil surface); Percolation (downward flow through the profile under gravity); Capillarity (upward/lateral movement through narrow pores driven by adhesion and cohesion—higher rise in finer pores, though slower).",
+            "5. Soil Consistency (Atterberg Limits)",
+            "Consistency expresses cohesion/adhesion resistance to deformation at varying wetness: Hard/harsh when dry (heavy draft, clods); Friable when moist (ideal for upland tillage—breaks cleanly without smearing); Plastic/sticky when wet (molds into shapes, smears easily); Liquid/viscous when supersaturated (puddling condition in lowland rice).",
+            "6. Soil Color and the Munsell Notation",
+            "Soil color indicates organic matter, mineral oxides, and drainage history. Dark/black soils generally indicate high humus; red/yellow subsoils signal oxidized iron (well-drained, often older tropical soils); gray/blue-green mottling (gleying) signals reduced iron under poor drainage/waterlogging.",
+            "Munsell notation follows Hue Value/Chroma (e.g., 7.5YR 4/6): Hue = dominant spectral color (red/yellow mix), Value = lightness/darkness (0 black to 10 white), Chroma = purity or saturation."
           ],
           "quiz": [
             {
-              "q": "The percent water remaining in soil 2 to 3 days after it had been saturated and free drainage has practically ceased.",
+              "q": "A soil sample weighs 125 g moist and 100 g after oven-drying at 105°C. If its bulk density is 1.2 g/cm³, what are its gravimetric (%MCw) and volumetric (%MCv) moisture contents?",
               "choices": [
-                "Hygroscopic water",
+                "20% and 24%",
+                "25% and 30%",
+                "25% and 20.8%",
+                "12.5% and 15%"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which moisture constant marks the upper limit of plant-available soil water, typically measured at 1/3 bar (33 kPa)?",
+              "choices": [
+                "Saturation point",
+                "Field capacity",
                 "Permanent wilting point",
-                "Plant available water",
-                "Field capacity"
+                "Hygroscopic coefficient"
               ],
-              "answer": 3,
-              "source": "Soil Science Q40"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Available water capacity is calculated as:",
+              "q": "Why does a tensiometer stop functioning reliably in very dry soil above roughly 0.85 bar tension?",
               "choices": [
-                "Saturation minus PWP",
-                "Saturation minus hygroscopic coefficient",
-                "Field capacity minus permanent wilting point",
-                "Field capacity minus hygroscopic coefficient"
+                "The gypsum block dissolves completely",
+                "Air enters the ceramic cup and breaks the water column",
+                "Capillary water freezes inside the gauge",
+                "Salt crusts short-circuit the electrical probe"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "In Munsell notation '10YR 5/3', the numeral '3' denotes:",
+              "choices": [
+                "Hue",
+                "Value",
+                "Chroma",
+                "Depth in centimeters"
               ],
               "answer": 2,
-              "source": "Soil Science Q103"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "If the field capacity of the soil is 35% and the permanent wilting point is 25%, the available water is:",
+              "q": "Grayish-blue mottling in a clayey subsoil horizon is most commonly a diagnostic indicator of:",
               "choices": [
-                "10%",
-                "15%",
-                "20%",
-                "25%"
+                "Accumulation of free calcium carbonate",
+                "Poor internal drainage and anaerobic reduction of iron",
+                "High wind-blown quartz sand",
+                "Recent lime application"
               ],
-              "answer": 0,
-              "source": "Soil Science Q110"
-            },
-            {
-              "q": "Calculate the gravimetric moisture content if FW = 25 g and ODW = 20 g.",
-              "choices": [
-                "10%",
-                "15%",
-                "20%",
-                "25%"
-              ],
-              "answer": 3,
-              "source": "Soil Science Q92"
-            },
-            {
-              "q": "In the soil color notation 4 YR 3/6, the hue is:",
-              "choices": [
-                "4 Y",
-                "3",
-                "4 YR",
-                "6"
-              ],
-              "answer": 2,
-              "source": "Soil Science Q186"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -946,158 +518,83 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-4-1",
           "title": "IV.1 Soil Colloids, Electrical Charges, Ion Exchange, CEC, %BS & ESP",
           "notes": [
-            "IV. CHEMICAL PROPERTIES OF SOILS (printed as 'III. CHEMICAL PROPERTIES OF SOILS' in body text)",
-            "Chemical nature of soil constituents",
-            "Soil is considered to have 3 phases:",
-            "1. Solid: organic and inorganic materials; serves as a skeletal framework of soils",
-            "2. Liquid: the soil solution which carries the dissolved nutrients",
-            "3. Gas: soil air; composed mainly of N₂, O₂ and CO₂",
-            "Soil colloids",
-            "• very small particles of matter (0.2 micron to 1 micron)",
-            "• the seat of various chemical reactions in soils",
-            "• with high surface area per unit amount (specific surface area)",
-            "• chemically reactive because of the electrical charges (positive and negative) on their surface",
-            "• classified into 2 general groups: organic colloids and the inorganic/mineral/clay colloids",
-            "Organic colloids",
-            "• constituted by organic complexes occurring in colloidal form",
-            "• represented by humus: a complex, high molecular weight organic product of the biological decomposition of organic residues in the soil",
-            "• Humus is relatively stable to further biological action",
-            "• The main source of negative charges in humus is the dissociation of H⁺ from carboxylic and phenolic functional groups at high pH.",
-            "• Humus enables the soil to have greater ability to adsorb and exchange ions.",
-            "The Basic structure of aluminum silicate clays",
-            "• a tetrahedron which has a silicon atom at the center surrounded by four oxygen atoms at the corners (silica sheet / silica tetrahedron)",
-            "• a continuous network of these octahedron has aluminum, magnesium and other cations at the center surrounded by hydroxyls at the six corners (octahedral sheet / alumina octahedron). A layer of these octahedron make up the aluminum sheet.",
-            "Inorganic colloids (categories based on structure and chemical composition)",
-            "i. Crystalline Silicate clays",
-            "• composed of sheet-structured aluminosilicates of various types depending on the ratio of silica sheet to alumina sheet in the crystal structure",
-            "• Examples are:",
-            "  ○ 1:1 non expanding type (kaolinite and halloysite)",
-            "  ○ 2:1 expanding type or smectites (montmorillonite); most chemically reactive due to very high specific surface area",
-            "  ○ 2:1 limited expansion type (vermiculite)",
-            "  ○ 2:1 non expanding type (Illite)",
-            "  ○ 2:2 type (chlorite)",
-            "• Soils dominated by montmorillonite expand when wet and shrink when dry producing large cracks on the surface",
-            "ii. Amorphous (non-crystalline) silicate clays",
-            "• represented by allophane and imogolite (printed allophone)",
-            "• In the Philippines, they are usually associated with relatively young soils derived from volcanic ash and characteristically containing high organic matter.",
-            "iii. Amorphous Non-silicate clays",
-            "• occur as amorphous hydrous oxides of Iron and Aluminum",
-            "• Examples are: Hematite, Goethite, Limonite, Boehmite, Gibbsite",
-            "Electrical charges of silicate clays",
-            "i. Negative charges",
-            "• arise mainly from exposed hydroxyl groups at the broken edges of crystals",
-            "• arise when the H⁺ of the hydroxyl dissociates especially at high pH or alkaline environment (pH dependent charges, mostly occurring in 1:1 clay types)",
-            "• arise from isomorphous (same size) substitutions of ions in the silica or octahedral sheets (mostly occurring in 2:1 clay types)",
-            "• can be demonstrated by the positively charged organic dye, gentian violet which loses its color indicating its adsorption by the soil",
-            "• enables the soil to store nutrients, specifically the positively charged ions (cations)",
-            "• The cations are adsorbed (attracted on surfaces of colloids) and kept from being washed away by water passing through the soil solum.",
-            "• Agriculture important soils are net-negatively charged.",
-            "ii. Positive charges",
-            "• arise from the protonation or addition of H⁺ to OH⁻ groups on the edge of minerals such as sesquioxides, allophane and kaolinite",
-            "• arise from the exchange of OH⁻ groups for other anions",
-            "• can be demonstrated by the negatively charged organic dye eosin red which does not lose its color when it reacts with the soil",
-            "Ion exchange",
-            "• a reversible process by which ions are exchanged between solid and liquid phases and between solid phases if in close contact with each other; occurs due to the presence of electrical charges in the soil",
-            "• Two Types of Ion Exchange:",
-            "  ○ Cation Exchange: the attraction of cations (positively charged ions) on the surface of colloids and exchanged for ions in the soil solution (NH₄⁺, Ca²⁺, Mg²⁺, Na⁺, H⁺, K⁺)",
-            "  ○ Anion Exchange: the attraction of anions (negatively charged ions) on the surface of colloids and exchanged for ions in the soil solution (NO₃⁻, PO₄³⁻, SO₄²⁻)",
-            "Concept of milliequivalent and cmol",
-            "• wt of 1 me = atomic weight / (valence × 1000)",
-            "• wt of 1 me of K⁺ = 39 / (1 × 1000) = 0.039 g/me",
-            "• wt of 1 me of Ca²⁺ = 40 / (2 × 1000) = 0.02 g/me",
-            "• Sample calculations: Calculate weight (g) of Ca²⁺ needed to replace 1 g of H⁺",
-            "  1 me Ca²⁺ will replace 1 me H⁺; 1 me Ca²⁺ = 0.02 g; 1 me H⁺ = 0.001 g",
-            "  Using ratio and proportion: 0.02 g / 0.001 g = x (Ca²⁺) / 1 g H⁺ → x = 20 g Ca²⁺",
-            "• Using the concept of cmol: 1 cmol = 1/100th of a mole; 1 cmol Ca²⁺ = 0.40 g; 1 cmol H⁺ = 0.01 g; ½ cmol Ca²⁺ will replace 1 cmol H⁺ → 0.02 g / 0.001 g = x (Ca²⁺) / 1 g H⁺ → x = 20 g Ca²⁺",
-            "Cation Exchange Capacity (CEC)",
-            "• the ability of the soil to adsorb and exchange cations with those in the surrounding soil solution as well as with the plant roots",
-            "• the sum of all adsorbed cations per unit amount of soil",
-            "• commonly expressed as milliequivalent per 100 g of soil (me/100g) or cmol/kg soil",
-            "• reversible, instantaneous, and stoichiometric process",
-            "• typical values range from 10 me/100 g to 30 me/100 g",
-            "• increases with increasing amount of clay and organic matter",
-            "• Cations are adsorbed on surfaces of colloids at varying levels depending on their valence, ionic size, hydration size, and concentration of cations:",
-            "  ○ The greater the valence, the stronger the adsorption i.e. Ca²⁺ is more strongly adsorbed than K⁺",
-            "  ○ The smaller the ionic size, the higher the ability of the cation to closely approach the colloidal surface",
-            "  ○ The smaller the hydration size of the cation, the stronger is its adsorption capacity",
-            "  ○ The greater the concentration of a particular cation in the solution surrounding the colloids, the more strongly adsorbed is that cation",
-            "• Generally, the adsorption strength is in the order: (Al³⁺, H⁺) > Ca²⁺ > Mg²⁺ > K⁺ > Na⁺",
-            "• In strongly leached soils, the more strongly adsorbed cations will be left in the soil.",
-            "Simple CEC calculation",
-            "• Simply add up the me's of all the cations adsorbed",
-            "• Example: A soil analysis showed that it contains the following cations. Compute for the CEC.",
-            "  Ca²⁺: 10.0 me/100g | Mg²⁺: 6.0 | K⁺: 0.5 | Na⁺: 1.5 | H⁺: 5.0",
-            "  CEC = 10.0 + 6.0 + 0.5 + 1.5 + 5.0 = 23 me/100 g",
-            "Percent Base Saturation (% BS)",
-            "• the degree by which the exchange sites in the colloids are occupied by basic cations",
-            "• The basic cations are Ca²⁺, Mg²⁺, K⁺, Na⁺, NH₄⁺, etc.",
-            "• The acidic cations are H⁺ and Al³⁺ (Aluminum is acidic because it yields H⁺ upon hydrolysis.)",
-            "• %BS is calculated by taking the ratio of the bases with the CEC",
-            "• Sample calculation: A soil analysis showed that it contains the following cations. Compute for the % BS.",
-            "  Ca²⁺: 10.0 | Mg²⁺: 6.0 | K⁺: 0.5 | Na⁺: 1.5 | H⁺: 5.0 | Al³⁺: 4.0 me/100g soil",
-            "  Solution: %BS = {me of bases / CEC} × 100 = {(10.0 + 6.0 + 0.5 + 1.5) / 27.0} × 100 = 66.7%",
-            "Exchangeable Sodium Percentage (ESP)",
-            "• the degree by which the exchange sites of colloids are occupied by sodium ions",
-            "• computed by taking the ratio of the me of Na⁺ and that of the CEC",
-            "• Sample calculation: In previous example, CEC = 27 me/100g soil while Na⁺ = 1.5 me/100g soil → ESP = (me Na⁺ / CEC) × 100 = (1.5 / 27) × 100 = 5.6%",
-            "• The soil becomes highly dispersed with high ESP values (>15%).",
-            "• High ESP is undesirable because it leads to poor aeration and drainage or permeability to water."
+            "1. Three-Phase System and Soil Colloids",
+            "Soil chemical activity takes place among the solid (mineral + organic), liquid (soil solution), and gas (soil air) phases. Soil colloids (<1 µm or 0.001 mm effective diameter) possess immense specific surface area and surface electrical charges, making them the hub of nutrient storage and exchange.",
+            "• Organic Colloids (Humus): High-molecular-weight, amorphous, relatively stable end-products of decomposition. Humus carries the highest CEC of any soil colloid (often 150–300 cmolc/kg), generated by pH-dependent dissociation of H⁺ from carboxyl (-COOH) and phenolic (-OH) functional groups.",
+            "• Inorganic Colloids — Crystalline Silicate Clays: Built from stacked silica tetrahedral sheets (Si⁴⁺ surrounded by 4 O²⁻) and alumina octahedral sheets (Al³⁺/Mg²⁺ surrounded by 6 OH⁻/O²⁻):",
+            "  - 1:1 Non-Expanding (Kaolinite, Halloysite): One silica + one alumina sheet held tightly by hydrogen bonding; low surface area, low CEC (~3–15 cmolc/kg), minimal shrink-swell (good for foundations).",
+            "  - 2:1 Expanding Smectites (Montmorillonite): One alumina sheet sandwiched between two silica sheets; water and cations enter interlayers causing strong swelling/cracking; very high CEC (~80–120 cmolc/kg).",
+            "  - 2:1 Limited Expanding (Vermiculite): High isomorphous substitution in tetrahedral sheets; can fix K⁺/NH₄⁺; very high CEC (~100–150 cmolc/kg).",
+            "  - 2:1 Non-Expanding (Illite / Hydrous Mica): Interlayers locked by tightly held K⁺ ions; moderate CEC (~20–40 cmolc/kg).",
+            "  - 2:1:1 / 2:2 Non-Expanding (Chlorite): Brucite/Mg-hydroxide sheet occupies the interlayer.",
+            "• Amorphous Silicate Clays (Allophane, Imogolite): Non-crystalline clays typical of young volcanic ash soils (Andisols) with very high pH-dependent charge and strong phosphate fixation.",
+            "• Non-Silicate Oxide Clays (Fe/Al Hydrous Oxides): Hematite, goethite, limonite, gibbsite, boehmite; abundant in highly weathered tropical soils; very low CEC, capable of positive charge at low pH (anion retention).",
+            "2. Origin of Electrical Charges",
+            "• Permanent (Constant) Charge: Mainly negative; arises from isomorphous substitution (a lower-valence ion such as Mg²⁺ replaces Al³⁺, or Al³⁺ replaces Si⁴⁺ during crystal formation). Predominant in 2:1 clays.",
+            "• pH-Dependent (Variable) Charge: Negative charge grows as pH rises (H⁺ dissociates from broken clay edges and humus -COOH/-OH). Positive charge develops at low pH as H⁺ protonates -OH groups on sesquioxides, allophane, and kaolinite edges.",
+            "3. Ion Exchange, CEC, %BS, and ESP (with Worked Calculations)",
+            "Ion exchange between colloid surfaces and soil solution is rapid, reversible, stoichiometric (charge-for-charge), and governed by the lyotropic series (adsorption strength): Al³⁺ > H⁺ > Ca²⁺ > Mg²⁺ > K⁺ ≈ NH₄⁺ > Na⁺ (higher valence, smaller hydrated radius, and higher concentration favor stronger adsorption).",
+            "• Units & Equivalent Weight: CEC is expressed in me/100 g or equivalently cmolc/kg (1 me/100 g = 1 cmolc/kg). 1 me weight (g) = atomic weight / (valence × 1,000). Example: Ca²⁺ (AW=40, v=2) = 0.020 g/me; H⁺ (AW=1, v=1) = 0.001 g/me → 20 g Ca²⁺ replaces 1 g H⁺.",
+            "• Worked CEC, %BS, and ESP Example: Exchangeable cations (cmolc/kg): Ca²⁺ = 10.0, Mg²⁺ = 6.0, K⁺ = 0.5, Na⁺ = 1.5, H⁺ = 5.0, Al³⁺ = 4.0.",
+            "  - CEC = 10.0 + 6.0 + 0.5 + 1.5 + 5.0 + 4.0 = 27.0 cmolc/kg.",
+            "  - Basic Cations (Ca²⁺, Mg²⁺, K⁺, Na⁺) = 18.0 cmolc/kg → % Base Saturation (%BS) = (18.0 / 27.0) × 100 = 66.7%.",
+            "  - Exchangeable Sodium Percentage (ESP) = (Na⁺ / CEC) × 100 = (1.5 / 27.0) × 100 = 5.6%. (ESP >15% indicates a sodic, dispersed soil with poor drainage.)"
           ],
           "quiz": [
             {
-              "q": "The size of this soil particle is less than 1 µm.",
+              "q": "Which crystalline clay mineral exhibits the strongest shrink–swell behavior upon wetting and drying because water enters between its 2:1 layers?",
               "choices": [
-                "Soil colloids",
-                "Silt",
-                "Sand",
-                "Organic matter"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q3"
-            },
-            {
-              "q": "It belongs to the 1:1 non-expanding type of silicate clay mineral.",
-              "choices": [
-                "Vermiculite",
-                "Illite",
                 "Kaolinite",
-                "Montmorillonite"
+                "Illite",
+                "Montmorillonite (Smectite)",
+                "Gibbsite"
               ],
               "answer": 2,
-              "source": "Soil Science Q39"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "An example of a 2:1 expanding type of silicate mineral.",
+              "q": "Permanent negative charge inside 2:1 silicate clays arises primarily from:",
               "choices": [
-                "Halloysite",
-                "Kaolinite",
-                "Illite",
-                "Montmorillonite"
-              ],
-              "answer": 3,
-              "source": "Soil Science Q45"
-            },
-            {
-              "q": "The source of permanent negative charge of clays.",
-              "choices": [
-                "Anion exchange",
-                "Cation exchange",
+                "Dissociation of carboxyl groups",
                 "Isomorphous substitution",
-                "Protonation"
+                "Protonation of broken OH⁻ edges",
+                "Addition of gypsum"
               ],
-              "answer": 2,
-              "source": "Soil Science Q57"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Compute the % base saturation of a soil with CEC = 100 me/100 g and 20 me/100 g basic cations.",
+              "q": "A soil holds Ca²⁺ = 8.0, Mg²⁺ = 4.0, K⁺ = 1.0, Na⁺ = 3.0, and H⁺ + Al³⁺ = 4.0 cmolc/kg. What are its % Base Saturation and ESP?",
               "choices": [
-                "20%",
-                "25%",
-                "75%",
-                "68%"
+                "%BS = 80%, ESP = 15%",
+                "%BS = 65%, ESP = 15%",
+                "%BS = 80%, ESP = 20%",
+                "%BS = 75%, ESP = 10%"
               ],
               "answer": 0,
-              "source": "Soil Science Q72"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "How many grams of exchangeable Ca²⁺ (atomic weight 40, valence 2) are required to replace 1 gram of H⁺ (atomic weight 1, valence 1) on soil colloids?",
+              "choices": [
+                "1 g",
+                "10 g",
+                "20 g",
+                "40 g"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Arrange these soil colloids from LOWEST to HIGHEST typical cation exchange capacity (CEC):",
+              "choices": [
+                "Humus < Montmorillonite < Kaolinite",
+                "Fe/Al oxides < Kaolinite < Illite < Montmorillonite < Humus",
+                "Montmorillonite < Kaolinite < Humus",
+                "Kaolinite < Fe/Al oxides < Humus < Illite"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -1105,157 +602,85 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-4-2",
           "title": "IV.2 Soil pH, Acidity/Alkalinity, Liming, Buffering & Problem Soils",
           "notes": [
-            "Soil pH",
-            "• the degree of acidity or alkalinity (basicity) of the soil",
-            "• also referred to as soil reaction",
-            "• determined by the relative abundance of H⁺ and OH⁻ ions",
-            "• can also be expressed as pH = −log[H⁺] or the negative logarithm of hydrogen ion concentration",
-            "• The lower the pH value, the higher is the H⁺ concentration and the lower is the OH⁻ concentration.",
-            "• can be determined easily and quickly either using the pH meter or organic dyes",
-            "• an indicator of soil fertility problem",
-            "Soil pH and nutrient availability",
-            "• The most favourable pH for growing most agricultural plants is between pH 6 and pH 7 because at this range the availability of the nutrients and activities of beneficial microorganisms are at maximum.",
-            "• The range of pH in the Philippines is from pH 5.5 to pH 6.5.",
-            "• When the pH is too low (< 5.0, strongly acidic):",
-            "  ○ nutrients particularly Ca, Mg, K, P, Mo, N become less available to plants",
-            "  ○ N release may also be hindered when the symbiotic nitrogen fixation and nitrification are inhibited",
-            "  ○ Fe, Al, and Mn become more soluble to the point of toxicity",
-            "  ○ P becomes complexed into insoluble forms with Fe and Al",
-            "  ○ P can also be precipitated as insoluble manganese phosphate compounds when the soil is rich in manganese oxides",
-            "• Soils also become acidic when the bases are leached out and replaced by H⁺ ions e.g. old soils in the humid tropics",
-            "• Soil acidity may also develop from the decomposition of organic matter due to the formation of organic acids like fulvic acid, humic acid and carbonic acid.",
-            "• When pH is too high (>8.0, strongly alkaline):",
-            "  ○ same nutrients become unavailable",
-            "  ○ Most micronutrients (except Mo) become unavailable at high pH",
-            "  ○ Iron deficiency commonly develops",
-            "  ○ P becomes complexed with calcium as precipitates of calcium hydroxyapatite or calcium phosphate dehydrate",
-            "  ○ K also competes with the now abundant Ca for plant absorption",
-            "• (Fig 2. Relationships existing in mineral soils between pH and the availability of plant nutrients. The pH value with wider bands indicates that the nutrients are most available for plant use.)",
-            "Sources of Acidity",
-            "i. H⁺ and Al³⁺ ions (Hydrolysis of Al³⁺ indirectly contributes to soil acidity)",
-            "ii. Carbonic acid (H₂CO₃) dissociation: CO₂ + H₂O = H₂CO₃ = 2 H⁺ + CO₃²⁻",
-            "iii. Organic Acids from OM decomposition: Fulvic, humic and other inorganic acids are formed during organic matter decomposition. Production of CO₂ during organic matter decomposition is responsible for the lowering of pH of calcareous soils in submerged soils.",
-            "iv. Mineral weathering",
-            "v. Acid rain",
-            "vi. Heavy cropping removes (crop removal) basic cations and replaced by H⁺ ions from roots",
-            "vii. Long-term use of acidifying fertilizers (NH₄⁺ containing fertilizers) due to nitrification process (conversion of NH₄⁺ to NO₃⁻ and release of H⁺ in the soil)",
-            "Pools of acidity",
-            "i. Active acidity: acidity due to H⁺ ions in soil solution; measured when pH is determined in the usual method of mixing equal amounts of soil and water; should be in equilibrium with reserve acidity",
-            "ii. Reserve acidity: acidity due to H⁺ and Al³⁺ ions adsorbed on colloid surfaces; also measured (in addition to active acidity) when KCl is mixed with the soil instead of water in the pH determination",
-            "Sources of Alkalinity",
-            "i. Base-forming cations: As the basic cations such as Ca, Mg, K and Na saturates the soil's exchange complex, the H⁺ ion concentrations in the soil solution will decrease and the concentration of OH⁻ increases. Alkaline reactions result from the hydrolysis of colloids saturated with basic cations.",
-            "ii. Carbonates (CO₃²⁻) and bicarbonates (HCO₃⁻)",
-            "Increasing the pH (Liming)",
-            "• involves the application of lime — any Ca or Mg bearing compound added to the soil to neutralize the H⁺ ions",
-            "• Lime reacts with carbonic acid to form bicarbonates which will dissociate with Ca replacing H⁺ in the exchange sites",
-            "• Liming application: small amounts split and incorporated into the soil; usually applied in large amounts (tons/hectare) ahead of planting to allow ample time to react with the soil",
-            "• its effectivity depends on the lime's fineness (particle size) and relative neutralizing value (RNV) or also calculated as the calcium carbonate equivalent (CCE)",
-            "• RNV: the strength of the lime in correcting soil acidity with reference to calcium carbonate; computed from the ratio of the molecular weight of calcium carbonate and that of the liming material: RNV = (mol wt CaCO₃ / mol wt of the liming material) × 100",
-            "• Lime requirement: the amount of liming material needed to raise the pH of one hectare soil (2 × 10⁶ kg) up to a desired level under field condition",
-            "• Too much liming can be harmful with the reduced availability of Fe, Mn, Cu, Zn, P, and B, and antagonism between Ca, K, and Mg.",
-            "Common liming materials — these are the oxides, hydroxides and carbonates of lime",
-            "1. Limestone: made up chiefly of the minerals calcite CaCO₃ with RNV of 100%, or dolomite CaMg(CO₃)₂ with RNV of 109%; Limestone deposits are crushed to specified particle size with average purity of 94%",
-            "2. Burned lime or quick lime CaO or MgO: made by igniting calcium or magnesium carbonates; about 95% pure; hygroscopic, tends to absorb water from the air; cakes readily even when sealed in bags; CaO RNV of 179%",
-            "3. Slaked lime: hydroxide of lime made by reacting CaO or MgO with water; about 95% purity; Ca(OH)₂ RNV of 136%",
-            "• An RNV of 179% (CaO) means that every kg of CaO is equivalent in neutralizing ability to 1.79 kg (printed 1.78 kg) of CaCO₃.",
-            "• The greater the purity, the greater the neutralizing ability of the lime",
-            "• Calcium sulfate CaSO₄ also contains calcium, but it has sulfate which can form sulfuric acid.",
-            "• Gypsum is not a liming material, as it has very slight effect on pH, but can provide Ca as a nutrient or exchange with Na.",
-            "Lowering the pH (acidification)",
-            "• more difficult than raising the pH",
-            "• usually involves addition of large amounts of organic matter into the soil, or by adding ferrous sulfate or sulfur mineral [to transform into sulfuric acid]",
-            "Buffering capacity",
-            "• the resistance of the soil to drastic changes in pH",
-            "• The pH of the soil hardly changes because when the H⁺ ions in the soil solution are leached out, these are replenished by the H⁺ ions in the exchange complex (concept of active and reserve acidity); the replenishment is reversible making liming a continuous practice in order to maintain the desired pH",
-            "• The higher the buffering capacity of the soil, the higher the amount of liming needed to neutralize the acidity.",
-            "• The higher the CEC, the higher the buffering capacity.",
-            "• More lime is needed to raise the pH of acidic clay soils than acidic sandy soils.",
-            "Acid sulfate soils",
-            "• also found to occur in the Philippines",
-            "• The acidity is due to the oxidation of sulfur compounds in soils that are rich in sulfur, or are derived from sulfur-bearing minerals",
-            "• There is formation of sulfuric acid. pH value can be as low as 4.0",
-            "• Soil organisms of genus Thiobacillus also facilitate the oxidation of sulfur compounds to sulfate",
-            "Saline soils",
-            "• soils with toxic amount of soluble salt content",
-            "• soils with electrical conductivity (EC) greater than 4 mmhos/cm",
-            "• occurs in arid areas where evaporation of water reaching the area allows concentration of salts e.g. near sea coasts with sea water intrusion",
-            "• can be reclaimed by repeatedly flooding with fresh water",
-            "• diversion canals must be constructed to prevent entry of salt water",
-            "Sodic soils",
-            "• soils with excessive amount of soluble sodium (Na content more than 15% of the CEC)",
-            "• highly dispersed and poorly drained",
-            "• can be reclaimed by replacing Na⁺ in the exchange sites of colloids with Ca²⁺ (sources can be gypsum), and then washing out the Na⁺; e.g. application of gypsum",
-            "Upland soils",
-            "• also referred to as dryland soils",
-            "• grown to crops like corn, vegetables, fruit trees, etc.",
-            "• aerobic most of the time",
-            "• the nutrients present in the soil exist in their oxidized state i.e. NO₃⁻, H₂PO₄⁻, SO₄²⁻, Fe³⁺, Mn⁴⁺, CO₂",
-            "• soil color is brown, yellowish brown, or reddish brown",
-            "• organic matter decomposes with CO₂ as a major product",
-            "Lowland soils",
-            "• also referred to as paddy soils",
-            "• grown to rice, and other crops requiring water or puddling",
-            "• anaerobic most of the time because of continuous submergence",
-            "• There is a thin oxidized layer above the water surface.",
-            "• The nutrients exist in reduced state NH₄⁺, H₂S, Mn²⁺, Fe²⁺, CH₄",
-            "• soil color is dark gray or bluish gray",
-            "• organic matter decomposes with the following major products: CH₄ (methane), H₂S (hydrogen sulfide), organic acids, alcohols, and ketones"
+            "1. Soil pH and Nutrient Availability",
+            "Soil pH (soil reaction) is the negative base-10 logarithm of hydrogen-ion activity in the soil solution: pH = −log₁₀[H⁺]. Each 1-unit drop represents a 10-fold rise in acidity. Most agronomic crops thrive at pH 6.0–7.0 (Philippine agricultural soils commonly range pH 5.5–6.5), where macronutrients and beneficial microbes are most active.",
+            "• Strongly Acidic (<5.0–5.5): Al³⁺, Fe, and Mn become soluble to toxic levels; P precipitates as insoluble Fe/Al-phosphates; Ca, Mg, K, Mo, and nitrification/N₂-fixation decline.",
+            "• Strongly Alkaline (>8.0): P precipitates as Ca-phosphates (hydroxyapatite); micronutrients Fe, Zn, Mn, Cu, and B drop sharply in availability (Mo rises); high Ca competes with K uptake.",
+            "2. Sources and Pools of Acidity & Alkalinity",
+            "• Sources of Acidity: Adsorbed H⁺ and hydrolyzing Al³⁺; CO₂ dissolving to carbonic acid (H₂CO₃); organic acids (fulvic/humic) from OM decay; acid rain; crop removal of basic cations replaced by root-excreted H⁺; long-term use of NH₄⁺-based fertilizers (nitrification releases 2 H⁺ per NH₄⁺ oxidized).",
+            "• Active vs. Reserve Acidity: Active acidity = H⁺ free in soil solution (measured in soil:water slurry, governs immediate root environment). Reserve (Exchangeable) acidity = H⁺ and Al³⁺ held on colloid surfaces (released upon extraction with KCl or buffered solution; far larger than active acidity and dictates how much lime is needed).",
+            "• Buffering Capacity: Resistance of soil pH to sudden change. Increases directly with CEC (higher clay and OM). Therefore, an acidic clay requires much more lime than an acidic sand at the same initial pH.",
+            "• Sources of Alkalinity: High saturation of basic cations (Ca²⁺, Mg²⁺, K⁺, Na⁺) plus carbonates (CO₃²⁻) and bicarbonates (HCO₃⁻).",
+            "3. Liming Materials and Neutralizing Power",
+            "Lime is any Ca- or Mg-carbonate, oxide, or hydroxide applied to neutralize H⁺ acidity (applied weeks ahead of planting and incorporated). Effectiveness depends on purity, fineness (smaller mesh reacts faster), and Relative Neutralizing Value / Calcium Carbonate Equivalent (RNV/CCE) = (MW CaCO₃ / MW liming material) × 100 (adjusted by purity):",
+            "• Calcitic Limestone (CaCO₃): RNV = 100% (standard baseline).",
+            "• Dolomitic Limestone (CaMg(CO₃)₂): RNV ≈ 109% (also supplies Mg).",
+            "• Slaked/Hydrated Lime (Ca(OH)₂): RNV ≈ 136%.",
+            "• Burned/Quick Lime (CaO): RNV ≈ 179% (fast-acting, caustic, hygroscopic).",
+            "• Note: Gypsum (CaSO₄·2H₂O) is NOT a liming material because it does not raise acid-soil pH; however, it supplies Ca and S and reclaims sodic soils by displacing Na⁺.",
+            "Acidification (lowering pH) is harder and typically uses elemental sulfur (microbially oxidized by Thiobacillus to H₂SO₄), ferrous sulfate, or abundant acidic organic amendments.",
+            "4. Problem Soils & Upland vs. Lowland Chemistry",
+            "• Acid Sulfate Soils: Very low pH (<4.0) from oxidation of sulfide minerals (pyrite) via Thiobacillus forming sulfuric acid upon drainage.",
+            "• Saline Soils: Excessive soluble neutral salts; ECe > 4 dS/m (mmhos/cm), ESP < 15%, pH < 8.5. Reclaimed by leaching with low-salt water and good drainage.",
+            "• Sodic Soils: High exchangeable sodium; ESP > 15%, ECe < 4 dS/m, pH typically > 8.5. Dispersed, slick, poorly drained. Reclaimed by applying gypsum (Ca²⁺ replaces Na⁺) followed by leaching.",
+            "• Saline-Sodic Soils: ECe > 4 dS/m AND ESP > 15%.",
+            "• Upland (Aerobic) vs. Lowland (Submerged/Anaerobic): Upland soils are brown/red, holding oxidized ions (NO₃⁻, SO₄²⁻, Fe³⁺, Mn⁴⁺) and emitting CO₂ from OM decay. Flooded paddy soils turn bluish-gray (except a thin oxidized surface film), contain reduced ions (NH₄⁺, Fe²⁺, Mn²⁺, H₂S), emit CH₄ (methane), and buffer pH toward neutrality (acid soils rise, alkaline soils fall)."
           ],
           "quiz": [
             {
-              "q": "The measure of alkalinity or basicity of the soil.",
+              "q": "A soil at pH 4.0 has how many times higher H⁺ ion concentration than a soil at pH 6.0?",
               "choices": [
-                "Acid saturation",
-                "Base saturation",
-                "CEC",
-                "pH"
-              ],
-              "answer": 3,
-              "source": "Soil Science Q170"
-            },
-            {
-              "q": "Soil acidity which refers to the H⁺ ion in the soil solution.",
-              "choices": [
-                "Buffering capacity",
-                "Reserve acidity",
-                "Active acidity",
-                "Base saturation"
+                "2 times",
+                "20 times",
+                "100 times",
+                "1,000 times"
               ],
               "answer": 2,
-              "source": "Soil Science Q366"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "What is CaCO₃ equivalent of 100% pure CaO?",
+              "q": "Why does gypsum (CaSO₄·2H₂O) fail to serve as a liming material on strongly acidic upland soils?",
               "choices": [
-                "100",
-                "135",
-                "95",
-                "179"
+                "It dissolves too slowly to release calcium",
+                "It contains sulfate rather than a carbonate, oxide, or hydroxide base that neutralizes H⁺",
+                "It precipitates iron toxicity immediately",
+                "It raises soil pH above 9.0 within days"
               ],
-              "answer": 3,
-              "source": "Soil Science Q368"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The lime produced by hydrating calcium oxide is:",
+              "q": "Which soil property primarily controls the lime requirement needed to shift an acidic soil from pH 4.8 to pH 6.2?",
               "choices": [
-                "CaCO₃",
-                "CaO",
-                "CaMg(CO₃)₂",
-                "Ca(OH)₂"
+                "Soil color value",
+                "Active acidity alone",
+                "Buffering capacity (closely linked to CEC)",
+                "Particle density"
               ],
-              "answer": 3,
-              "source": "Soil Science Q216"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "High-pH soil which has relatively low soluble salts but high in exchangeable sodium.",
+              "q": "A coastal soil shows ECe = 2.0 dS/m, ESP = 22%, and pH 9.1 with dispersed puddles. How is it classified and reclaimed?",
               "choices": [
-                "Acidic",
-                "Saline",
-                "Saline-sodic",
-                "Sodic"
+                "Saline; flood with seawater",
+                "Sodic; apply gypsum (CaSO₄) and leach out displaced Na⁺",
+                "Acid sulfate; apply calcitic lime",
+                "Normal neutral loam; apply urea"
               ],
-              "answer": 3,
-              "source": "Soil Science Q386"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "When an acidic upland soil (pH 4.8) is continuously submerged for lowland rice cultivation, its soil pH typically:",
+              "choices": [
+                "Drops below 3.0",
+                "Increases toward neutrality (~6.5–7.0)",
+                "Remains completely unchanged",
+                "Rises above 10.5"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -1271,129 +696,77 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-5-1",
           "title": "V.1 Soil Organisms & Soil Organic Matter (SOM)",
           "notes": [
-            "V. SOIL ORGANISMS AND ORGANIC MATTER (printed as 'IV. SOIL ORGANISMS AND ORGANIC MATTER' in body text)",
-            "Soil organisms",
-            "• composed of large and small plants and animals",
-            "• The larger organisms (insects, worms, moles, etc.) prepare the organic materials for further degradation by breaking them into smaller pieces",
-            "• The smaller organisms (bacteria, fungi, actinomycetes, algae, nematodes, protozoa) cause biochemical changes in the organic materials",
-            "• Roles: Responsible for biochemical changes; Agents in the decomposition of plant and animal residues; Improve soil structure through aggregation",
-            "Earthworm",
-            "• eat detritus, soil organic matter and microorganisms found on these materials",
-            "• also facilitates aeration and drainage through the channels they create",
-            "• probably the most significant macroorganisms (printed microorganisms) in humid temperate region soils",
-            "• 7000 species worldwide; Lumbricus terrestris and Allolobophora caliginosa are the most common",
-            "• more numerous in fertile and alkaline soils than in infertile and acid soils",
-            "• Epigeic: live in the litter layer, Ex. Compost worm - Eisenia foetida",
-            "• Endogeic: live in the top 10–30 cm of soil, Ex. Pale-pink-red worm - Allolobophora caliginosa",
-            "• Anecic: live in vertical burrow up to 1 meter, Ex. the introduced Night Crawler - Lumbricus terrestris",
-            "Protozoa",
-            "• Single-celled animals (20–50 microns in diameter); Aerobic",
-            "• Ingest food through oral openings; ingest other soil organisms particularly bacteria and help release the immobilized nutrients in the bacteria",
-            "• Reproduction: Binary fission; budding",
-            "• Population: 10³–10⁵ cells/g soil | Biomass: ≈100 kg/HFS",
-            "(CFU: colony forming unit; HFS: hectare furrow slice)",
-            "Bacteria",
-            "• probably the most important in terms of their effect on soil properties",
-            "• involved in various nitrogen transformation, sulfur oxidation and reduction, and other chemical processes",
-            "• Morphological Grouping: Cocci (spherical), Rods (short, long, curved), Spiral (vibrio)",
-            "• Nutritional Grouping: Heterotrophic (OM as source of carbon and energy); Autotrophic — Photosynthetic (Energy from sunlight; C from CO₂) & Chemosynthetic (Energy from oxidation of inorganic compound; C from CO₂)",
-            "• Grouping based on oxygen requirement: aerobic, anaerobic, facultative",
-            "• Grouping based on temperature for optimum activity: mesophilic, thermophilic, psychrophilic",
-            "• Population: 10⁶–10⁹ CFU/g soil | Biomass: ≈2,000 kg/HFS",
-            "Fungi",
-            "• most adaptable and versatile soil organism; some species can thrive in extreme acidity and alkalinity",
-            "• able to decompose the resistant organic compounds such as lignin, cellulose, and gums",
-            "• Mycorrhizae: an association between fungi and plant roots which help plants in solubilization of P and its absorption",
-            "• Complex morphology (multicellular; highly branched); Heterotrophic; Aerobic; Acid-loving (efficient OM decomposers under acidic conditions)",
-            "• Population: 10⁴–10⁵ CFU/g soil | Biomass: ≈8,000 kg/HFS",
-            "Actinomycetes",
-            "• attack and simplify complex organic compounds such as cellulose, chitin, and phospholipids",
-            "• Branched mycelial structures; Intermediate between bacteria and fungi; Very fine hyphae (< 1 micron diameter)",
-            "• Heterotrophic; Aerobic (some microaerophilic)",
-            "• Major Antibiotic Producer: Streptomycin, Erythromycin",
-            "• Acid Sensitive (Critical pH = 5.5)",
-            "• Population: 10⁵–10⁶ CFU/g soil | Biomass: ≈4,000 kg/HFS",
-            "Algae",
-            "• chlorophyll bearing organisms which thrive mostly in soil surfaces",
-            "• includes blue-green algae, green algae, and diatoms",
-            "• Principally thrives in aquatic environment, loves moist habitat; Both single celled and multicellular species are present in the soil",
-            "• Aerobic; Photoautotrophs; Blue-Green Algae are capable of N₂ fixation; Excellent host for bacteria due to oxygenating capacity",
-            "• Population: 10³–10⁵ CFU/g soil | Biomass: ≈250 kg/HFS",
-            "Soil Organic Matter (SOM)",
-            "• refers to the totality of all carbon-containing compounds in the soil derived from either plants or animals",
-            "• Organic constituents of plants: Cellulose (15–60%), Hemicellulose (10–30%), Lignin (5–30%), Water-soluble fractions: amino sugars, amino acids (5–30%), Proteins, Fats, oils and waxes",
-            "• accumulation is affected by temperature, soil moisture, vegetation, soil texture, and cropping system",
-            "• SOM is higher in areas of higher effective moisture regime.",
-            "• Sandy soils accumulate less organic matter than clayey soils.",
-            "• More accumulation of organic matter in grassland than in forested land due to faster turnover of vegetative matter and shorter life cycle of grass than of trees",
-            "• Cultivated soils contain an average of 2 to 3% organic matter.",
-            "• Organic matter declines when the soil is cultivated because of the enhanced oxidation and microbial activity brought about by the loosening of the soil.",
-            "Effects of organic matter to soil properties",
-            "i. Physical: enhances soil aggregation and aggregate stability; reduces plasticity, cohesion and stickiness of clayey soils; increases soil water retention, infiltration rate, water holding capacity and aeration; darkens soil; reduces bulk density and compaction",
-            "ii. Chemical: increases CEC of soils; increases soil buffering capacity; increases nutrient availability through solubilization of minerals by organic acids and by chelation of metal ions; reduces Al toxicity by binding the Al ions in non-toxic complexes; increases soil native supply of N, P, S, etc; adsorbs pollutants such as Pb, Cd and Cu; inactivates toxin and pesticides",
-            "iii. Biological: provides C and energy to soil organisms and thus increases their diversity and activity; enhances microbial functions such as N fixation, decomposition, and nutrient transformations",
-            "SOM decomposition",
-            "• Organic materials such as crop residues, animal manures and other carbonaceous and nitrogenous compounds are decomposed by the heterotrophic microflora in the soil.",
-            "• Decomposition is the enzymatic oxidation by soil organisms under aerobic condition with CO₂, heat or energy and water as the major products.",
-            "• In the process, soil organisms derive carbon and energy for their use; essential nutrients like N, P and S are released for plant absorption.",
-            "• Anaerobic soil organisms act upon organic materials under flooded conditions or in poorly drained soils; toxic gases and organic acids produced may kill newly transplanted rice seedlings.",
-            "• Microbial Activity Related to SOM decomposition: Fungi: unaffected by pH level; Bacteria and Actinomycetes: inhibited at pH 5.5"
+            "1. Key Groups of Soil Organisms and Their Roles",
+            "Soil macroorganisms shred raw litter and open physical channels, while microorganisms execute the biochemical transformations that recycle nutrients:",
+            "• Earthworms (Macrofauna): Mix residues, enhance macroporosity/drainage, and produce nutrient-rich castings. Grouped ecologically as Epigeic (surface litter feeders, e.g., Eisenia fetida — compost worm), Endogeic (horizontal burrowers in top 10–30 cm mineral soil, e.g., Allolobophora caliginosa), and Anecic (deep vertical burrowers pulling litter underground, e.g., Lumbricus terrestris).",
+            "• Bacteria (Most Numerous: ~10⁶–10⁹ CFU/g soil): Single-celled prokaryotes in spherical (cocci), rod (bacilli), or spiral (spirilla) forms. Classified by nutrition (heterotrophic vs. photo-/chemoautotrophic), O₂ need (aerobic, anaerobic, facultative), and optimal temperature (psychrophiles, mesophiles, thermophiles). Drive N fixation, nitrification, denitrification, and S oxidation.",
+            "• Fungi (Largest Microbial Biomass in Many Soils: ~10⁴–10⁵ propagules/g): Multicellular, filamentous heterotrophs (molds, yeasts, mushrooms). Most tolerant of acidic soils (dominant decomposers below pH 5.5) and best at degrading resistant lignin and cellulose. Form mutualistic mycorrhizae that expand P and Zn uptake.",
+            "• Actinomycetes (~10⁵–10⁶ CFU/g): Filamentous bacteria intermediate between bacteria and fungi (fine hyphae <1 µm). Break down resistant cellulose, chitin, and phospholipids; produce earthy geosmin scent and antibiotics (streptomycin, erythromycin). Sensitive to acidity (activity drops sharply below pH 5.5).",
+            "• Algae (~10³–10⁵ cells/g): Surface-dwelling photoautotrophs (green algae, diatoms, and N₂-fixing cyanobacteria/blue-green algae such as Anabaena, Nostoc, Tolypothrix vital in lowland rice paddies).",
+            "• Protozoa (~10³–10⁵ cells/g): Single-celled aerobic consumers that graze on bacteria, accelerating N mineralization and recycling immobilized microbial nutrients.",
+            "2. Soil Organic Matter (SOM) Composition and Dynamics",
+            "SOM encompasses all carbon-based residues from plants, animals, and microbes at every stage of decay. Plant tissue constituents break down at different rates: sugars/starches and simple proteins fastest → hemicellulose → cellulose → fats/waxes → lignin slowest. Cultivated Philippine upland topsoils typically hold ~2–3% OM; intensive tillage accelerates oxidation and lowers OM over time.",
+            "Factors elevating SOM accumulation: cooler temperatures (slower decay), adequate moisture without excess aeration, finer clay texture (protects humus), grassland vegetation (dense fine-root turnover), and reduced tillage/residue retention.",
+            "3. Multifaceted Benefits of SOM",
+            "• Physical: Glues micro- and macroaggregates, improves aeration/infiltration/water retention, lowers bulk density and compaction, reduces plasticity/stickiness of clays, and darkens soil surface.",
+            "• Chemical: Adds major CEC and pH buffering, chelates micronutrients (Fe, Zn, Cu) keeping them available, binds toxic Al³⁺, stores native N/P/S, and adsorbs heavy metals and pesticide residues.",
+            "• Biological: Fuels heterotrophic microbial energy and carbon demand, boosting biodiversity, N₂ fixation, and nutrient mineralization."
           ],
           "quiz": [
             {
-              "q": "Which of the following soil microorganisms is the most numerous in soils?",
+              "q": "Which group of soil microorganisms generally has the highest numerical population count per gram of fertile agricultural soil?",
               "choices": [
+                "Earthworms",
+                "Protozoa",
                 "Bacteria",
-                "Fungi",
-                "Virus",
-                "Actinomycetes"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q173"
-            },
-            {
-              "q": "A group of microorganisms which can produce antibiotic compounds that kill other microorganisms.",
-              "choices": [
-                "Bacteria",
-                "Nematodes",
-                "Actinomycetes",
-                "Protozoa"
+                "Algae"
               ],
               "answer": 2,
-              "source": "Soil Science Q302"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The group of soil microorganisms which have the ability to photosynthesize.",
+              "q": "Below pH 5.0, organic matter decomposition is carried out most effectively by which microbial group?",
               "choices": [
-                "Algae",
-                "Fungi",
-                "Nematodes",
-                "Protozoa"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q282"
-            },
-            {
-              "q": "The most efficient organic matter decomposers under acidic soil conditions are the:",
-              "choices": [
-                "Bacteria",
                 "Actinomycetes",
                 "Fungi",
-                "Protozoa"
-              ],
-              "answer": 2,
-              "source": "Soil Science Q615"
-            },
-            {
-              "q": "The non-crystalline organic colloidal fraction of the soil.",
-              "choices": [
-                "Organic material",
-                "Humus",
-                "Clay",
-                "Silt"
+                "Nitrosomonas bacteria",
+                "Azotobacter"
               ],
               "answer": 1,
-              "source": "Soil Science Q15"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which ecological type of earthworm lives mainly inside surface organic litter piles and is widely used in vermicomposting (e.g., Eisenia fetida)?",
+              "choices": [
+                "Epigeic",
+                "Endogeic",
+                "Anecic",
+                "Benthic"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Actinomycetes are notable in soil ecology because they resemble fungi morphologically, degrade chitin, are acid-sensitive, and are famous producers of:",
+              "choices": [
+                "Cellulase exclusively",
+                "Antibiotics such as streptomycin",
+                "Atmospheric nitrogen gas",
+                "Chlorophyll pigments"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which component of fresh plant residues is most resistant to rapid microbial decomposition?",
+              "choices": [
+                "Simple sugars",
+                "Amino acids",
+                "Starch",
+                "Lignin"
+              ],
+              "answer": 3,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -1401,116 +774,80 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-5-2",
           "title": "V.2 C/N Ratio, Microbial Transformations of N, P, S, Fe & Composting",
           "notes": [
-            "Carbon/Nitrogen ratio",
-            "• The carbon nitrogen ratio of organic materials is a convenient tool for predicting the rate of decomposition and regulating the quantity of mineral nitrogen available to plant.",
-            "• The higher the C/N ratio (usually >30), the slower is the rate of organic matter decomposition because the nitrogen is immobilized by microorganisms.",
-            "• Soil microbes use whatever N is available, approximately 30:1 C/N.",
-            "• 20/1 is the optimum C/N ratio of organic materials for faster decomposition; When the C/N ratio narrows (<20) mineralization predominates and NO₃⁻ levels increase.",
-            "• Nitrogen-rich materials such as legumes or blood meal are metabolized very rapidly, and the microflora responds little to supplemental nitrogen while the addition of ammonium or nitrate to straw or other nitrogen-deficient substrates greatly enhances decomposition.",
-            "• C/N ratio of organic material is determined by analysis of the total C and N",
-            "Microbial transformations of N",
-            "i. Mineralization: conversion of organic N to inorganic N; renders N available for plant use",
-            "ii. Immobilization: conversion of inorganic N to organic N; renders N unavailable for plant use; happens when available N is used by soil microorganisms and assimilated into their bodies",
-            "iii. Nitrification: the biological formation of NO₃⁻ or NO₂⁻ from compounds containing reduced nitrogen. The most common initial substrate is NH₄⁺ and the final product is NO₃⁻.",
-            "• Two separate and distinct steps: 1st is initial oxidation of ammonium to nitrite, 2nd is the further oxidation of nitrite to nitrate.",
-            "• The production of NO₃⁻ is related to soil and solution pH values: Optimum pH values may vary from 6.6 to 8.0; Rate decreases below pH 6.0 and becomes negligible below pH 4.5",
-            "• Microorganisms responsible: Nitrosomonas (chemoautotrophic, gram-negative, non spore forming, ellipsoidal or short rods, responsible for the oxidation of NH₄⁺ to NO₂⁻); Nitrobacter (chemoautotrophic, gram-negative, non-spore forming, short rods, further oxidizes nitrite to nitrate).",
-            "• Nitrate can be lost through denitrification and in leaching particularly in sandy soils, under heavy rainfall, or where excessive irrigation. Excess NO₃⁻ leached from soil often ends up in ground water, lakes, and streams lead to water pollution such as eutrophication or the excess growth of plant and algae, and the health problem in infants and animals methemoglobinemia.",
-            "iv. Denitrification: biochemical reduction of nitrate-N to gaseous N by facultative anaerobic soil organisms",
-            "• Denitrificans reduce the NO₃⁻ to nitrite then to gaseous nitrogen forms, nitrous oxide (N₂O/NO) and elemental Nitrogen (N₂) that are commonly lost to the atmosphere",
-            "• Denitrification is anaerobic (printed 'all aerobic' in manual) where nitrate is used as the electron acceptor in the absence of O₂.",
-            "• The microorganisms involved: Pseudomonas, Achromobacter, Bacillus and Micrococcus",
-            "• a major avenue of loss of N in paddy soils and contributes to the low efficiency of applied nitrogen fertilizer; NO₃⁻ in the thin aerobic surface of paddy soils is leached down to the reduced subsoil",
-            "v. Ammonification: The process of ammonification is the result of the breakdown of organic matter such as dead animals and plants or waste materials like excrement. This breakdown is accomplished by microorganisms which utilize dead organic material for energy and produce ammonia and related compounds as a byproduct of their metabolisms.",
-            "vi. Symbiotic Biological N fixation: renders N available to plants; occurs in legumes in the presence of rhizobia which are aerobic, gram-negative, non-spore-forming rods which are typically motile with simple nutritional requirement. Rhizobia enter and irritate the root hair causing the formation of root nodules. The bacteria in root nodules trap atmospheric N which is transformed to NH₃ which will combine to organic compounds to form amino acids and proteins. In return, the plant supplies the carbohydrates and energy for bacteria's metabolism. When the legumes are plowed into the soil, the fixed N is added into the soil.",
-            "vii. Non symbiotic N fixation: conversion of atmospheric N amounting to 20 to 100 kg N/ha per year by microorganisms without an associated plant host",
-            "• organisms include bacteria (Azotobacter, Beijerinckia and Clostridium pasteurianum), blue-green algae and some fungi species",
-            "• Azotobacters are strict aerobes, mesophiles with an optimum temperature of 30°C, gram-negative, large cocci.",
-            "• Members of genus Clostridium are anaerobes, gram-positive rods, which are found in soils with pH 5.0 and are still capable of growth at pH 9.0. Clostridia proliferate when organic matter is added, and they often are numerous around plant roots.",
-            "• Blue green algae (BGA) are believed to help maintain fertility of lowland rice paddies. Common BGA in the Philippines are Anabaena variabilis, Gloeotrichia natans, Nostoc commune, Nostoc carneum, Hapalosiphon sp., Anabaenopsis spp. and Tolypothrix sp.",
-            "Inorganic P solubilization",
-            "• Genera of bacteria capable of solubilizing Calcium phosphates: Pseudomonas, Mycobacterium, Bacillus, Micrococcus",
-            "• Genera of fungi capable of solubilizing Calcium phosphates: Penicillium, Fusarium, Aspergillus",
-            "• Microbiological means by which inorganic P is solubilized: Production of organic acids; Nitric acid or sulfuric acid production; Flooding resulting in the reduction of Fe in insoluble ferric phosphates; Mycorrhizal association (related to organic production); Two general types:",
-            "  ○ Ectotrophic: fungus forms a mantle around root exteriors; hyphae enter into spaces between plant cells; examples (pine, eucalyptus)",
-            "  ○ Endomycorrhiza: fungus penetrates the cells of the plants; examples (orchids, coffee, fruit trees, rice and corn)",
-            "Microbial transformation of sulfur",
-            "• The major sulfur in soil is in the organic fraction with low concentration of sulphate, the form available for plants.",
-            "• Decomposition of organic S compound: Microbial assimilation or immobilization of S and their incorporation into microbial cells; Oxidation of inorganic compounds such as sulfides, thiosulfates and elemental S; Reduction of SO₄²⁻ and other anions to sulfides.",
-            "• In anaerobic conditions, sulfate availability may be limited in the soil. Sulfate-reducing bacteria, predominantly of the genus Desulfovibrio and Desulfotomaculum use sulfate as the hydrogen acceptor in their energy-yielding metabolism, reducing sulfate to sulfide.",
-            "• In aerated environments, the combined sulfur is ultimately metabolized to sulfate. Members of the genus Thiobacillus are capable of oxidizing elemental sulfur to sulfate. They are gram-negative, non-sporulating rods which are predominantly aerobes. The oxidation of elemental sulfur leads to the formation of enormous amounts of sulfuric acid which decreases soil pH.",
-            "Iron Precipitation by soil bacteria",
-            "• brought about by a group of bacteria sometimes termed as the iron bacteria",
-            "• These transformations can be (a) Ferrous Oxidation from Fe²⁺ to Fe³⁺, (b) Iron Reduction, and (c) Iron precipitation from organic salt.",
-            "Composts and composting",
-            "• Composting: process of creating humus-like organic materials by piling, mixing, and storing of organic materials under conditions favourable for aerobic decomposition",
-            "• Compost: finished product of composting and used as soil conditioner or slow-release fertilizer",
-            "• After composting, the C/N ratio of organic materials is reduced to about 14–20:1",
-            "• Pathogenic organisms are destroyed during thermophilic stage (50–75°C) but heavy metals (inorganic contaminants) are not destroyed.",
-            "Cellulose decomposition",
-            "• Cellulose: one of the most abundant organic matter in nature",
-            "• Strongly cellulolytic fungi are represented by species of the genera Aspergillus, Chaetomium, Curvularia, Fusarium, Memnoniella, Phoma, Thielavia and Trichoderma.",
-            "• A bacterial genus that contains representatives digesting cellulose includes Bacillus, Cellulomonas, Clostridium, Corynebacterium, Cytophaga, Polyangium, Sporocytophaga and Vibrio:",
-            "  ○ Bacillus: aerobic, spore-forming, gram-positive rods",
-            "  ○ Cellulomonas: short gram-negative rods that produce yellow, water-insoluble pigments",
-            "  ○ Clostridium: anaerobic, non-motile, gram-negative rod, which does not ferment carbohydrates other than cellulose; produces a yellow pigment",
-            "  ○ Cytophaga: aerobic, long, flexuous rod with pointed ends; abundant in soils receiving straw or manure"
+            "1. Carbon-to-Nitrogen (C/N) Ratio",
+            "The C/N ratio predicts whether microbes will release (mineralize) or lock up (immobilize) plant-available N during residue decay:",
+            "• C/N < 20:1 (e.g., legumes, fresh manure, blood meal): Excess N relative to microbial demand → rapid decay and net N mineralization (releasing NH₄⁺/NO₃⁻).",
+            "• C/N = 20:1 to 30:1: Near equilibrium between mineralization and immobilization.",
+            "• C/N > 30:1 (e.g., rice straw ~60–80:1, sawdust >200:1): Microbes scavenge mineral soil N to build cell protein → temporary N deficiency (net immobilization) unless supplemental N is added.",
+            "2. Key Microbial Transformations of Nitrogen",
+            "• Ammonification / Mineralization: Heterotrophic microbes convert organic N (proteins/amino acids) → NH₄⁺ (plant-available).",
+            "• Immobilization: Soil microbes assimilate inorganic NH₄⁺/NO₃⁻ into organic cell proteins (temporarily unavailable).",
+            "• Nitrification (Aerobic, two-step chemoautotrophic oxidation; optimum pH ~6.6–8.0, drops below pH 6.0): Step 1: NH₄⁺ → NO₂⁻ by Nitrosomonas (releases H⁺); Step 2: NO₂⁻ → NO₃⁻ by Nitrobacter. Excess leached NO₃⁻ can trigger eutrophication in surface waters and methemoglobinemia ('blue baby syndrome') in groundwater.",
+            "• Denitrification (Anaerobic reduction — occurs when O₂ is absent, such as submerged paddy subsoils): Facultative anaerobes (Pseudomonas, Bacillus, Paracoccus, Micrococcus) reduce NO₃⁻ → NO₂⁻ → NO → N₂O → N₂ gas lost to the atmosphere.",
+            "• Symbiotic Biological N₂ Fixation: Rhizobium/Bradyrhizobium (aerobic rods) infect legume root hairs, forming nodules where the O₂-sensitive enzyme nitrogenase reduces N₂ → NH₃; leghemoglobin regulates O₂ inside nodules.",
+            "• Non-Symbiotic / Free-Living N₂ Fixation: Azotobacter (aerobic), Beijerinckia (acid-tolerant aerobe), Clostridium pasteurianum (anaerobic), and cyanobacteria/BGA (Anabaena, Nostoc, Tolypothrix in paddies) fixing ~20–100 kg N/ha/yr.",
+            "3. Phosphorus, Sulfur, and Iron Transformations",
+            "• Inorganic P Solubilization: Bacteria (Pseudomonas, Bacillus, Mycobacterium) and fungi (Penicillium, Aspergillus, Fusarium) secrete organic acids that dissolve Ca-phosphates; flooding reduces ferric (Fe³⁺) phosphates releasing P; mycorrhizae (ectomycorrhizae forming a mantle on forest trees vs. endomycorrhizae/arbuscular penetrating root cells of corn, rice, fruit trees, coffee, orchids) dramatically expand P uptake.",
+            "• Sulfur Transformations: Aerobic Thiobacillus oxidizes elemental S → SO₄²⁻ (sulfuric acid, lowering pH). Anaerobic Desulfovibrio and Desulfotomaculum reduce SO₄²⁻ → H₂S (rotten-egg gas toxic to rice roots).",
+            "• Iron Transformations: Iron bacteria oxidize Fe²⁺ → Fe³⁺ (precipitating insoluble oxides) or reduce Fe³⁺ → Fe²⁺ under waterlogging.",
+            "4. Composting and Cellulose Decomposers",
+            "Composting is controlled aerobic decomposition transforming organic wastes into dark, stable humus-like material with a narrowed C/N ratio (~14–20:1). The thermophilic phase (50–75°C) kills pathogens and weed seeds, though heavy metals cannot be destroyed biologically. Key cellulolytic fungi include Trichoderma, Aspergillus, Chaetomium, Fusarium; key bacteria include Bacillus, Cellulomonas, Cytophaga, and Clostridium."
           ],
           "quiz": [
             {
-              "q": "The biochemical oxidation of ammonium to nitrate, predominantly by autotrophic bacteria.",
+              "q": "A crop residue contains 60% organic carbon and 2% total nitrogen. What is its C/N ratio, and what effect will incorporating it have initially?",
               "choices": [
-                "Denitrification",
-                "Ammonium fixation",
-                "Nitrification",
-                "Immobilization"
-              ],
-              "answer": 2,
-              "source": "Soil Science Q29"
-            },
-            {
-              "q": "The microorganism responsible for the conversion of ammonium to nitrite.",
-              "choices": [
-                "Nitrosomonas",
-                "Azotobacter",
-                "Mycorrhizae",
-                "Nitrobacter"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q114"
-            },
-            {
-              "q": "The microorganism responsible for the conversion of nitrite to nitrate.",
-              "choices": [
-                "Nitrobacter",
-                "Azotobacter",
-                "Mycorrhizae",
-                "Nitrosomonas"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q129"
-            },
-            {
-              "q": "Temporary unavailability of nitrogen in the soil because it is being used up by microorganisms to build their tissues.",
-              "choices": [
-                "Ammonification",
-                "Immobilization",
-                "Mineralization",
-                "Nitrification"
+                "12:1; immediate mineralization",
+                "30:1; slight equilibrium or start of immobilization",
+                "120:1; severe nitrogen starvation",
+                "3:1; rapid ammonia volatilization"
               ],
               "answer": 1,
-              "source": "Soil Science Q130"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The composting process using earthworm is known as:",
+              "q": "Which bacterium specifically oxidizes nitrite (NO₂⁻) into nitrate (NO₃⁻) during the second step of nitrification?",
               "choices": [
-                "Green manuring",
-                "Deworming",
-                "Vermicomposting",
-                "Windrow composting"
+                "Nitrosomonas",
+                "Nitrobacter",
+                "Desulfovibrio",
+                "Thiobacillus"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Under waterlogged anaerobic conditions, which gaseous loss pathway converts nitrate (NO₃⁻) into N₂ and N₂O gas?",
+              "choices": [
+                "Ammonia volatilization",
+                "Denitrification",
+                "Nitrification",
+                "Leaching"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which oxygen-binding pink pigment inside legume root nodules shields nitrogenase from excess free oxygen?",
+              "choices": [
+                "Chlorophyll",
+                "Xanthophyll",
+                "Leghemoglobin",
+                "Hemocyanin"
               ],
               "answer": 2,
-              "source": "Soil Science Q324"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "During aerobic composting, why is reaching the thermophilic stage (50–75°C) important?",
+              "choices": [
+                "It eliminates heavy metal contaminants",
+                "It destroys plant pathogens and viable weed seeds",
+                "It prevents all carbon dioxide loss",
+                "It stops microbial activity permanently"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -1526,134 +863,80 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-6-1",
           "title": "VI.1 Soil Fertility vs. Productivity, 17 Essential Elements, Uptake & Yield Laws",
           "notes": [
-            "VI. PRINCIPLES AND MANAGEMENT OF SOIL FERTILITY (printed as 'V. PRINCIPLES AND MANAGEMENT OF SOIL FERTILITY' in body text)",
-            "Soil fertility",
-            "• the capability of the soil to supply the nutrients in the right amounts and proportions to meet the nutrient requirement of the crop, as affected by soil properties and condition",
-            "• only among the many factors that makes the soil productive",
-            "• A fertile soil is not necessarily a productive soil.",
-            "Soil productivity",
-            "• the ability of the soil to support or produce a desired quantity of plant yield",
-            "• A productive soil is necessarily fertile.",
-            "Plant Nutrition",
-            "• the supply and absorption of chemical elements or compounds required by the plant",
-            "• Roots absorb mineral nutrients as ions in soil water. Ions can be readily available to roots or could be 'tied up' by other elements or the soil itself. Many factors influence nutrient uptake for plants.",
-            "Nutrients: chemical elements or compounds required by plants for normal growth",
-            "Metabolic processes: are mechanisms by which elements are converted to cellular materials or as sources of energy, or to drive reactions",
-            "The 17 Essential Elements (Note: manual lists 18 including Co)",
-            "1. Carbon (C): major component of plant's organic compounds",
-            "2. Hydrogen (H): major component of plant's organic compounds",
-            "3. Oxygen (O): major component of plant's organic compounds",
-            "4. Nitrogen (N): Constituent of amino acids, proteins and nucleic acids (DNA, RNA); Integral part of chlorophyll molecule; Associated with high photosynthetic activity, vigorous vegetative growth, dark green color of leaves and succulence of tissues",
-            "5. Phosphorus (P): Energy storage and transfer through ATP–ADP conversion; Structural component of nucleic acids, coenzymes, nucleotides, phosphoproteins, phospholipids and sugar phosphates; As constituent of ATP, P is involved in metabolic processes such as photosynthesis, respiration, synthesis of proteins, phospholipids, nucleic acids, lipids, cellulose, hemicellulose, lignin, pectin etc; Important in seed formation and development of reproductive parts of plants; Associated with increased root growth, early maturity particularly grain development",
-            "6. Potassium (K): Enzyme activator; Regulates osmotic pressure in roots; Maintains turgor pressure of guard cells and regulates opening of stomata, thus controlling photosynthesis and transpiration; Needed in ATP synthesis which is used in translocation of sugars from leaves, N uptake and protein synthesis; Strengthens straw of grain crops and prolongs the life of the flag leaf; Increases pest and disease resistance",
-            "7. Calcium (Ca): Enhances NO₃-N uptake and regulates cation uptake; Essential for cell elongation and division; Calcium pectate in cell wall",
-            "8. Magnesium (Mg): Constituent of chlorophyll molecule; Structural component in ribosome which are associated with protein synthesis; Associated with energy transfer reactions from ATP in metabolic processes like photosynthesis, glycolysis, TCA cycle, and respiration",
-            "9. Sulfur (S): Needed in synthesis of sulfur-containing amino acids, such as cystine, cysteine and methionine; Needed in synthesis of coenzyme A, biotin, thiamin (or vitamin B1) and glutathione; Required for synthesis of chlorophyll; Occurs in volatile compounds responsible for the characteristic taste and smell of mustard and onion; Enhances oil formation in flax and soybeans; Improves quality of forage by narrowing N/S ratio",
-            "10. Iron (Fe): Chlorophyll synthesis and in enzymes for electron transfer",
-            "11. Copper (Cu): Catalyst for respiration, enzyme constituent",
-            "12. Zinc (Zn): In enzyme systems that regulate various metabolic activities",
-            "13. Manganese (Mn): Controls several oxidation-reduction systems, formation of O₂ in photosynthesis",
-            "14. Boron (B): believed important in sugar translocation and carbohydrate metabolism",
-            "15. Molybdenum (Mo): In nitrogenase needed for nitrogen fixation",
-            "16. Chlorine (Cl): Activates system for production of O₂ in photosynthesis",
-            "17. Nickel (Ni): Component of enzymes urease and hydrogenase; involved in the mobilization of nitrogenous compounds",
-            "18. Cobalt (Co): Essential for symbiotic nitrogen fixation",
-            "Criteria of Essentiality",
-            "i. Perform vital functions in plant metabolism i.e. plants cannot complete their life cycle in its absence or deficiency",
-            "ii. Needed as integral part of plant structures and/or participates in one or more metabolic processes in the plant",
-            "iii. No other element can substitute for that element if it is absent or deficient. The deficiency can only be corrected by the addition of that element",
-            "Macronutrients: absorbed by plants in large amounts",
-            "1. C = CO₂ | 2. H = H₂O, H₂ | 3. O = O₂ | 4. N = NH₄⁺, NO₃⁻ | 5. P = H₂PO₄⁻, HPO₄²⁻, PO₄³⁻ | 6. K = K⁺ | 7. Ca = Ca²⁺ | 8. Mg = Mg²⁺ | 9. S = SO₄²⁻",
-            "Micronutrients: needed by the plants in relatively low amounts",
-            "1. Fe = Fe²⁺, Fe³⁺ | 2. Mn = Mn²⁺ | 3. Cu = Cu²⁺ | 4. Zn = Zn²⁺ | 5. Mo = MoO₄²⁻ | 6. B = H₃BO₃, H₂BO₃⁻ | 7. Cl = Cl⁻ | 8. Ni = Ni²⁺, Ni³⁺ | 9. Co = Co²⁺",
-            "Mobile nutrients: the deficiency can be seen on older leaves — 1. N, 2. P, 3. K, 4. Mg, 5. Zn",
-            "Immobile nutrients: the deficiency can be seen on younger leaves — 1. Cu, 2. Mn, 3. B (Bo), 4. S, 5. Ca, 6. Fe",
-            "Mechanisms of nutrient movement",
-            "i. Mass flow: nutrients are carried by mass movement of water as water is absorbed by the roots; the amount of nutrients absorbed depends on the amount of water and the rate of water flow to the roots and the concentration of nutrients in the water; believed to be the major avenue by which Ca, Mg, Zn, Cu, B, and Fe are absorbed; low amount of nutrients are absorbed when absorption and transpiration of water by the plants is low; explains why certain crops e.g. sugarcane, root crops, oil crops, etc. absorb more K than other cations",
-            "ii. Diffusion: the movement of ions from a zone of high concentration to a zone of low concentration; follows Fick's Law; most nutrients particularly P and K are supplied to plant by diffusion",
-            "iii. Contact exchange (interception): the direct exchange of ions between the roots and soil colloids as roots come in contact with the colloid",
-            "Carrier theory of nutrient uptake",
-            "• proposes that ions enter an outer space in the roots by diffusion",
-            "• a carrier energized by plant metabolism picks up the ion and carries it to the inner space of the roots",
-            "• after depositing the ion in the inner space, the carrier is ready to repeat the process",
-            "• the 1st stage of diffusion is called passive uptake; the 2nd stage is called active uptake which requires energy",
-            "Difference between Passive and Active Uptake",
-            "i. Passive Uptake: Uptake is by diffusion and ion exchange, hence controlled by concentration and electrical gradient; non-selective process and not requiring energy from metabolic reactions in the cell; occurs outside the Casparian strip and plasmalemma as a barrier to diffusion and ion exchange",
-            "ii. Active Uptake: transport of ions into the inner cells requiring energy due to the higher concentration of ions beyond the plasmalemma and into the cytoplasm which is against an electrochemical gradient; the process is selective in that specific ions are transported by specific carriers",
-            "Nitrogen uptake: taken up as NO₃⁻ and/or NH₄⁺ but the nitrate is often the predominant form. NH₄⁺ is easily oxidized by bacteria in aerobic soil to NO₃⁻ as soon as NH₄⁺ appears. NO₃⁻ uptake occurs against an electrochemical gradient or actively absorbed (energy requiring). NO₃⁻ and NH₄⁺ uptake differ with pH of medium: NH₄⁺ uptake is optimum at neutral pH and decreases as pH decreases; NO₃⁻ uptake increases with decreasing pH and decreases with increasing pH probably due to competition with OH⁻. NH₃ is toxic to plant roots; it can penetrate cell membranes. The fertilizer Urea which is converted to NH₄⁺ by urease in soil can be taken directly by plants, though at slower rate than NO₃⁻.",
-            "Phosphorus uptake: The active uptake is pH-dependent i.e. higher P uptake at low pH (4.0) than at high pH (8.7). P is readily translocated up and down plant and quickly assimilated into organic compounds.",
-            "Potassium uptake: actively taken up in high rate by plant tissues even to the point of luxury consumption. K is the only essential nutrient cation which can be transported against an electrochemical gradient into plant cell. K in plant is very mobile with main transport direction towards the meristematic tissues. K uptake is high when plant is sufficiently supplied with N, with bulk of K uptake during the vegetative stage (in cereals, from tillering to ear emergence). K uptake and retention in plants are competitively affected by H⁺, Ca²⁺, Mg²⁺ and Na⁺. Plants with enough amount of K have lower transpiration rate and require relatively lower amounts of water (more drought resistant) due to the lowering of the osmotic potential of cell sap, and the regulation of stomatal opening by the guard cells with the presence of K.",
-            "Calcium uptake: i. absorption is passive; ii. Ca is largely immobile in the plant. Once deposited, it is not moved from older to younger leaves, but the preferential direction is the shoot apex (actively growing parts); iii. Ca content is higher in dicotyledons than in monocotyledons and also higher in legumes than in other species.",
-            "Magnesium uptake: i. Taken up in lower amount than Calcium; ii. Competitive relationships: NH₄⁺, K, Ca, Mn; iii. Mg moves similarly as Ca in plant, except that Mg (unlike Ca) is mobile in the phloem; passive uptake in the transpiration stream.",
-            "Sulfur uptake: i. Active uptake; absorbed as SO₄²⁻; ii. Translocation is mainly upward (acropetal); iii. Plants use atmospheric S as SO₂/S₂ by absorption through the stomata; iv. S is also an important component of mustard oil.",
-            "Yield response to increasing nutrient supply",
-            "• the growth curve is described as a Sigmoid curve",
-            "• the development of plants is initially rapid, exponential or quadratic [with increasing level of nutrients], then slows down and finally levels off",
-            "• crop yield increases as nutrient supply increases but the increment progressively becomes smaller for each succeeding increase in nutrient supply until further addition reduces yield",
-            "• beyond the maximum yield is the zone of luxury consumption of nutrients",
-            "Liebig's Law of Minimum: Plant growth is limited by that nutrient present below the minimum requirement. 'By the deficiency or absence of one necessary constituent all others being present, the soil is rendered barren for all those crops to the life of which that one constituent is indispensable.'",
-            "Mitscherlich's equation: DY/DX = (A − Y)C, where DY = increase in yield, DX = increase in input, A = maximum possible yield, Y = actual yield, c = constant depending on the nature of x. If plants were supplied with adequate amounts of all nutrients except one, the growth is proportional to the amount of this limiting element which was added to the soil. Plant growth increases as more of the element is added but not in direct proportion to the amount of the growth factor added. The total increase in growth becomes less as increments of the growth factor increase.",
-            "Growth Factors",
-            "i. Temperature: temperature range for agricultural crops: 15°C–40°C; has effects on photosynthesis, respiration, cell wall permeability, absorption of water and nutrients, transpiration, enzyme activity, protein coagulation; optimum temperature is lower for photosynthesis than for respiration; increasing temperatures (0°C–60°C) increase absorption of water, nutrients and activity of soil organisms",
-            "ii. Moisture supply: water is needed to manufacture carbohydrates, maintain hydration of protoplasm, and for translocation of carbohydrates and nutrients; low moisture level impairs nutrient absorption thru its effect on mass flow, diffusion and root interception; excess water impairs nutrient absorption due to respiration caused by lack of O₂",
-            "iii. Solar Energy: most plants grow best in full sunlight; Some are shade tolerant (e.g. black pepper, cacao); high density planting causes shading; less shading in plants with more erect leaves",
-            "iv. Soil Properties: physical (texture, structure, bulk density, porosity, water holding capacity, hydraulic conductivity); chemical (pH, CEC, base saturation, salinity, toxic elements); biological (OM content and kind and amount of microbial population)"
+            "1. Soil Fertility vs. Soil Productivity",
+            "• Soil Fertility: The soil's inherent capacity to supply essential plant nutrients in sufficient amounts and proper balance (one factor among many).",
+            "• Soil Productivity: The broader capacity of a soil to yield crops economically under defined management—integrating fertility with drainage, depth, climate, pest control, and cultivar potential. Rule: A productive soil is always fertile, whereas a fertile soil is not necessarily productive (e.g., fertile soil in a drought or flooded basin).",
+            "2. The 17 Essential Elements & Arnon–Stout Criteria",
+            "An element is essential if: (1) a plant cannot complete its life cycle without it; (2) no other element can replace its specific function; and (3) it plays a direct role in plant metabolism or structure.",
+            "• Non-Mineral Macronutrients (from air/water): C (CO₂), H (H₂O), O (O₂/CO₂/H₂O).",
+            "• Primary Macronutrients: N (NO₃⁻, NH₄⁺ — proteins, chlorophyll, vegetative growth); P (H₂PO₄⁻, HPO₄²⁻ — ATP energy transfer, DNA/RNA, roots, flowering/seed set); K (K⁺ — enzyme activation, stomatal osmoregulation, sugar translocation, stalk strength, drought/disease resistance).",
+            "• Secondary Macronutrients: Ca (Ca²⁺ — cell wall calcium pectate, division); Mg (Mg²⁺ — central atom of chlorophyll, ATP activation, ribosomes); S (SO₄²⁻ — amino acids methionine/cysteine, vitamins biotin/thiamine, pungency in onion/garlic/mustard).",
+            "• Micronutrients (8): Fe (Fe²⁺/Fe³⁺ — chlorophyll synthesis, cytochromes); Mn (Mn²⁺ — O₂ evolution in PSII); Cu (Cu²⁺ — oxidases, lignin); Zn (Zn²⁺ — auxin synthesis, carbonic anhydrase); B (H₃BO₃ — sugar transport, pollen viability); Mo (MoO₄²⁻ — nitrogenase, nitrate reductase); Cl (Cl⁻ — PSII photolysis); Ni (Ni²⁺ — urease enzyme). (Cobalt is beneficial/essential specifically for symbiotic N₂-fixing bacteria.)",
+            "• Mobility in Plants (Where Deficiency Appears First): Mobile nutrients (N, P, K, Mg) show symptoms first on OLDER/lower leaves; immobile nutrients (Ca, Fe, B, Cu, Mn, S) show symptoms first on YOUNGER/upper leaves or growing tips. (Zn is intermediate/low mobility in several crops.)",
+            "3. Nutrient Transport to Roots & Active vs. Passive Uptake",
+            "• Mass Flow: Dissolved ions ride the convective stream of water drawn by transpiration (major pathway for NO₃⁻, Ca²⁺, Mg²⁺, SO₄²⁻).",
+            "• Diffusion: Movement down a concentration gradient (high → low) obeying Fick's Law (primary pathway for less-mobile P and K).",
+            "• Root Interception (Contact Exchange): Direct ion swap as expanding root surfaces touch soil colloids.",
+            "• Passive Uptake (apoplastic): Down electrochemical/concentration gradients; requires no ATP energy; non-selective. Active Uptake (across plasmalemma/symplastic): Against concentration gradients via specific carrier proteins; requires metabolic energy (ATP) and O₂ respiration (e.g., NO₃⁻, H₂PO₄⁻, K⁺).",
+            "4. Laws Governing Yield Response",
+            "• Liebig's Law of the Minimum ('Broken Barrel' analogy): Total yield is limited by the single essential growth factor in lowest relative supply—adding abundant other nutrients cannot lift yield above that limiting stave.",
+            "• Mitscherlich's Law of Diminishing Returns: DY/DX = (A − Y)·c, where A = maximum yield, Y = actual yield, c = efficiency constant. Each successive unit of a limiting nutrient produces a progressively smaller increment of extra yield (curvilinear response), eventually reaching luxury consumption or toxicity."
           ],
           "quiz": [
             {
-              "q": "This macronutrient is not a component of any organic molecule in the plant; its function is more catalytic.",
+              "q": "Which statement accurately distinguishes soil fertility from soil productivity?",
               "choices": [
-                "Nitrogen",
-                "Phosphorus",
-                "Potassium",
-                "Calcium"
+                "Every fertile soil is automatically productive regardless of rainfall",
+                "A productive soil must be fertile, whereas a fertile soil may still be unproductive due to poor drainage or drought",
+                "Fertility measures only physical texture while productivity measures chemical pH",
+                "They are completely interchangeable terms"
               ],
-              "answer": 2,
-              "source": "Soil Science Q7"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Needed in chlorophyll synthesis and usually deficient in alkaline soil.",
+              "q": "Chlorosis or necrosis appearing first on the YOUNGEST emerging leaves indicates deficiency of which type of nutrient?",
               "choices": [
-                "Iron",
-                "Zinc",
+                "Highly mobile macronutrient such as N or K",
+                "Immobile nutrient such as Ca, Fe, or B",
+                "Excess carbon dioxide",
+                "Soil water at field capacity"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which essential micronutrient is specifically required as a structural component of the enzyme urease?",
+              "choices": [
                 "Molybdenum",
-                "Boron"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q10"
-            },
-            {
-              "q": "A soil that is fertile is:",
-              "choices": [
-                "Not productive",
-                "Always productive",
-                "Not necessarily productive",
-                "None of the above"
+                "Boron",
+                "Nickel",
+                "Chlorine"
               ],
               "answer": 2,
-              "source": "Soil Science Q264"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "One of the following is immobile in plants:",
-              "choices": [
-                "Nitrogen",
-                "Potassium",
-                "Calcium",
-                "Sulfur"
-              ],
-              "answer": 2,
-              "source": "Soil Science Q121"
-            },
-            {
-              "q": "The mechanism of nutrient absorption whereby dissolved nutrients go with the convective flow of water from the soil to the plant root.",
+              "q": "Which mechanism accounts for the majority of phosphorus (P) movement from the soil solution toward absorbing root surfaces?",
               "choices": [
                 "Mass flow",
-                "Contact exchange",
                 "Diffusion",
-                "Root interception"
+                "Capillary rise alone",
+                "Volatilization"
               ],
-              "answer": 0,
-              "source": "Soil Science Q344"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "According to Mitscherlich's equation, adding equal increments of a limiting fertilizer produces:",
+              "choices": [
+                "Identical linear yield increases indefinitely",
+                "Progressively smaller yield increments as actual yield approaches the maximum",
+                "Immediate yield decline after the very first kilogram",
+                "Zero yield response until all other nutrients are exhausted"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -1661,147 +944,76 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-6-2",
           "title": "VI.2 Soil Fertility Evaluation, Fertilizers & Computations",
           "notes": [
-            "Soil Fertility Evaluation",
-            "i. Quantitative methods: Soil analysis, Plant tissue analysis, Fertilizer Field Trials, Pot experiments",
-            "ii. Qualitative methods: Nutrient deficiency symptoms",
-            "Soil Analysis",
-            "• Quick and precise methods of evaluating soil fertility status",
-            "• Principle: the amount of nutrient extracted by chemical reagents at any one time is the amount available throughout the growth period of the crop",
-            "• consists of taking soil samples properly, subjecting soil samples to chemical analysis, and interpretation of results",
-            "• In making interpretations, the following are considered: Kind of crops grown during the preceding 3–5 years; The crop intended to grow; The kind and amount of fertilizer used; When was the soil last limed; The slope and extent of erosion",
-            "• Main objective is to collect a small amount of soil sample weighing about 0.5 kg that will represent the soil in a large area",
-            "Soil sampling",
-            "• Accuracy of soil testing and the fertilizer recommendation depends largely on proper soil sampling",
-            "• Rooting habit of plants must be considered: Shallow rooted crops: samples should be collected from the surface layer (20–30 cm); Deep rooted crops: soil samples must be collected up to the subsoil",
-            "• Steps in proper soil sampling: Make a map of the farm showing the sampling areas; Collect spot soil samples from each sampling area; Take composite sample",
-            "Plant Analysis",
-            "• The nutrient content in the plant tissue is related to the available nutrient supply of the soil.",
-            "• chemical laboratory analysis of the plant tissue is related to the available nutrient status of the soil on which the plant is grown",
-            "• fertilizer recommendations using this method become more reliable when correlated with the results of fertilizer field trials",
-            "Fertilizer Field Trials",
-            "• assesses the effect of fertilizers and their interactions with all existing factors of crop growth and development in any given location usually in a farmer's field",
-            "• The resulting fertilizer recommendations are generally more realistic",
-            "Pot Experiment",
-            "• comparison of several fertilizer treatments including a control using small amount of soil in pots to have a better control of environmental factors; short duration under an artificial condition; preliminary in nature",
-            "Nutrient Deficiency Symptoms",
-            "• Requires skillful observation because the occurrence may be due to: insufficient amount and supply of soil nutrients; unavailability of forms of the nutrients present; no proper balance among different nutrient levels",
-            "Fertilizer",
-            "• any substance that is applied to the soil or to the plant in solid, liquid, or gaseous form to supply one or more of the essential nutrient elements required for the nutrition and growth of plants",
-            "• classified broadly into two: organic and inorganic/chemical fertilizers",
-            "Rationale for Fertilization",
-            "• the amount of available nutrients in the soil is not enough to meet crop management for high yield",
-            "• The nutrient in the soil is not present in readily available form.",
-            "• Nutrient depletion or loss is continuous",
-            "• There is an increase in crop production and farm income",
-            "Organic fertilizers",
-            "• any fertilizer product of plant and/or animal origin e.g. animal manures, green manures, compost that has undergone decomposition through biological, chemical and/or any other process as long as the original materials are no longer recognizable, soil-like in texture and free from plant or animal pathogens",
-            "• Pure organic fertilizer: no chemical has been added to the finished product to increase nutrient content.",
-            "• Fortified or enriched: has been enriched with microbial inoculants, hormones or chemical additives to increase nutrient content.",
-            "• Examples of plant residues: Rice straw is one of the most abundant crop residues in the country and is usually used with animal manure in compost making; Corn stover can be composted but needs to be chopped further for faster decomposition; Ipil-ipil (Leucaena leucocephala) leaves with their high nitrogen content can also be used as green manure; Kakawate (Gliricidia sepium) leaves have more than 4% nitrogen content and can be applied to the soil directly as N fertilizer.",
-            "Inorganic fertilizers",
-            "• synthesized or are processed from mineral deposits",
-            "• any fertilizer product whose properties are determined primarily by its content of mineral matter or synthetic chemical compounds",
-            "• contain one or more combination of the three primary elements, N, P, or K",
-            "• Single nutrient fertilizers: fertilizers that supply one primary nutrient; also called straight fertilizers; Examples: urea, ammonium sulfate",
-            "• Multinutrient fertilizers: fertilizers containing two or three primary nutrients; also known as complex, compound and mixed fertilizers; Example: Ammonium phosphate (16-20-0)",
-            "• Complete fertilizer: contains the 3 primary nutrients which are historically known to be deficient in most soils",
-            "Conventional units of expressing fertilizer nutrients",
-            "• Stated in either pure form or oxide form; Nitrogen is expressed as pure element N; P and K are in oxides, P₂O₅ and K₂O",
-            "• The nutrient content in fertilizers is written in %N, %P₂O₅ and %K₂O in that order.",
-            "Common Nitrogen fertilizers",
-            "• Urea (45-0-0): highest N content among the solid N-fertilizers (NH₂)₂CO; Hygroscopic and 100% soluble",
-            "• Anhydrous ammonia: with 82% N has the highest amount of N among all fertilizers; contained in pressure tanks and is usually custom-applied by injecting into the soil; Ammonia gas is basic, pungent and colorless",
-            "• Ammonium sulfate (20-0-0): hygroscopic and nearly 100% soluble; contains sulfur (~24%), recommended for S-deficient soils",
-            "Common P fertilizers",
-            "• Ordinary superphosphate (OSP): contains 20% P₂O₅; Pelleted as grayish granules and has a faint acid odor; About 85% of the P is water soluble and it contains traces of other nutrient elements",
-            "• Triple superphosphate (TSP): monocalcium phosphate monohydrate",
-            "Common K fertilizers",
-            "• Muriate of potash or potassium chloride (KCl): highly soluble and contains traces of other elements",
-            "Fertilizer computations and recommendations",
-            "i. Fertilizer grade: weight percentage of the nutrients contained in a fertilizer; Guaranteed minimum analysis of the plant nutrient in terms of % total N, % available Phosphoric acid (%P₂O₅) and % soluble potash (%K₂O)",
-            "ii. Fertilizer ratio: relative proportion of each of the primary nutrients N, P₂O₅ and K₂O in a fertilizer material; Example: 14-14-14 => 1:1:1",
-            "iii. General formula: Weight of fertilizer = weight of nutrient / nutrient content",
-            "Sample problem A: The fertilizer recommendation is 90-0-0. How many kg/ha Ammonium sulfate, AS (20-0-0) must be applied to meet the recommendation?",
-            "• Solution: Kg AS/ha = 90 / 0.20 = 450",
-            "• If we are going to use urea (45-0-0) instead of AS: Kg urea/ha = 90 / 0.45 = 200",
-            "• How many bags AS or urea are needed? Bags AS/ha = 450 kg / 50 kg/bag = 9; Bags urea/ha = 200 kg / 50 kg/bag = 4",
-            "Sample problem B: The fertilizer recommendation is 90-30-0. Available fertilizers: Ammonium sulfate (20-0-0), Ammonium phosphate (16-20-0).",
-            "• Solution: Solving first for P, Kg AP/ha = 30 / 0.20 = 150. 150 kg AP contains 30 kg P₂O₅ and 24 kg N (150 × 0.16 = 24 kg N). The remainder N will come from AS: 90 − 24 = 66 kg N. Kg AS/ha = 66 / 0.20 = 330.",
-            "Methods of fertilizer application",
-            "• Broadcast: when the fertilizer is spread evenly on the soil surface; suitable for rice crop since they are closely planted",
-            "• Band placement: may be applied on the row below the seed level or slightly on the side of the seeds along the row; usually done for crops like corn, sorghum, tobacco, and fruit trees",
-            "• Foliar application: made when quick action of nutrients is desired or when certain micronutrients are needed to be supplied with the crop; usually employed in plantations such as pineapple or banana",
-            "• In-the-row: fertilizer is applied along the bottom of furrow",
-            "• Ring: fertilizer is applied around the base of the plant or tree",
-            "• Hole: fertilizer is dropped in holes around the tree",
-            "• Spot: fertilizer is dropped in small amount on the side of each hill or plant",
-            "• Basal: first application of fertilizer applied at planting time",
-            "• Topdress: application sometime after plants have emerged",
-            "• Fertigation: application of fertilizer dissolved in irrigation water",
-            "Considerations in choosing method of fertilizer application: Relative mobility of nutrients in the soil; Type of crop and its rooting pattern; Soil texture; Season of the year; Kind of fertilizer",
-            "Time of fertilizer application",
-            "• depends on climate, soil, nutrient and crop",
-            "• In sandy soils, N is necessarily split as well as K",
-            "• For heavy clays, all of N is sometimes placed at planting.",
-            "• P and K are usually applied at planting as they are less mobile, less subject to leaching and less soluble",
-            "• P is also needed at young age to accelerate root development",
-            "• In alkaline soils, ammonium fertilizer is necessarily deep placed to minimize volatilization of ammonia"
+            "1. Evaluating Soil Fertility",
+            "• Quantitative Methods: (1) Soil testing (rapid chemical extraction of a representative ~0.5 kg composite sample collected from zigzag spots at 20–30 cm depth for shallow crops or deeper for trees; paired with 3–5 yr crop/lime/fertilizer history); (2) Plant tissue analysis (measures nutrient status inside leaves/petioles); (3) Field fertilizer trials (most realistic site-specific recommendation); (4) Pot experiments (preliminary screening under controlled conditions).",
+            "• Qualitative Method: Visual deficiency symptoms (useful diagnostic clue, though hidden hunger occurs before symptoms appear and stress/disease can mimic deficiencies).",
+            "2. Organic vs. Inorganic Fertilizers & Common Materials",
+            "• Organic Fertilizers: Decomposed plant/animal residues (compost, animal manures, green manures such as Leucaena leucocephala / ipil-ipil and Gliricidia sepium / kakawate, rice straw, vermicast). Low nutrient analysis, slow release, high application volume, improve physical structure/CEC. Fortified organic fertilizers contain added microbial inoculants or mineral nutrients.",
+            "• Inorganic Fertilizers: Concentrated synthetic or mined salts. Straight (single primary nutrient: Urea 46-0-0 or 45-0-0, Ammonium sulfate 21-0-0 / 20-0-0 + 24% S, Anhydrous ammonia 82-0-0 [gas], Ordinary superphosphate 0-20-0, Triple superphosphate 0-46-0, Muriate of potash/KCl 0-0-60). Multinutrient/compound/mixed (Ammonium phosphate 16-20-0, DAP 18-46-0, Complete 14-14-14).",
+            "3. Fertilizer Grade, Ratio & Step-by-Step Computation",
+            "• Fertilizer Grade: Guaranteed minimum % total N, % available P₂O₅, and % water-soluble K₂O (in that exact order). Note elemental conversions: P = P₂O₅ × 0.436; K = K₂O × 0.830.",
+            "• Core Formula: Weight of Fertilizer = Weight of Nutrient Required ÷ (Percent Nutrient in Grade / 100).",
+            "• Worked Problem 1 (Single Source): Recommendation = 90–0–0 kg/ha. Using Urea (45-0-0): 90 ÷ 0.45 = 200 kg/ha (4 bags of 50 kg). Using Ammonium Sulfate (20-0-0): 90 ÷ 0.20 = 450 kg/ha (9 bags).",
+            "• Worked Problem 2 (Combined Sources): Recommendation = 90–30–0 kg/ha using Ammonium Phosphate (16-20-0) + Ammonium Sulfate (20-0-0). Step 1 — Meet P first: 30 ÷ 0.20 = 150 kg AP/ha. Step 2 — N supplied by 150 kg AP: 150 × 0.16 = 24 kg N. Step 3 — Remaining N needed: 90 − 24 = 66 kg N. Step 4 — AS needed: 66 ÷ 0.20 = 330 kg AS/ha.",
+            "4. Methods and Timing of Application",
+            "• Broadcast (even surface spread — flooded rice, pastures); Band placement (strip 2–5 cm beside/below seed — corn, vegetables); In-the-row / Basal (at planting — especially immobile P and K); Topdressing (over growing crop — split N); Sidedressing (along rows); Ring/Hole/Spot (orchards/trees); Foliar spray (rapid correction of micronutrients like Zn/Fe/B); Fertigation (dissolved in drip/sprinkler water).",
+            "• Timing: Split N (and K on sandy soils) to curb leaching and volatilization; apply P and K basally at planting; incorporate or deep-place ammonium/urea fertilizers on alkaline soils to prevent ammonia (NH₃) volatilization."
           ],
           "quiz": [
             {
-              "q": "An 18-46-0 fertilizer material contains:",
+              "q": "A bag labeled '16-20-0' holds 50 kg of fertilizer. How many kilograms of actual N and P₂O₅ are inside one bag?",
               "choices": [
-                "18% N and 46% P",
-                "18% N and 46% K",
-                "18% N and 46% K₂O",
-                "18% N and 46% P₂O₅"
+                "16 kg N and 20 kg P₂O₅",
+                "8 kg N and 10 kg P₂O₅",
+                "8 kg N and 20 kg P₂O₅",
+                "10 kg N and 8 kg P₂O₅"
               ],
-              "answer": 3,
-              "source": "Soil Science Q378"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The guaranteed minimum amount of nutrients in a fertilizer material is referred to as:",
+              "q": "Which commercial nitrogen fertilizer carries the highest percentage of elemental nitrogen (82% N) and must be injected under pressure into soil?",
               "choices": [
-                "Fertilizer mixture",
-                "Fertilizer recommendation",
-                "Fertilizer formula",
-                "Fertilizer grade"
-              ],
-              "answer": 3,
-              "source": "Soil Science Q379"
-            },
-            {
-              "q": "The fertilizer with the highest percent N:",
-              "choices": [
+                "Urea",
                 "Ammonium sulfate",
                 "Anhydrous ammonia",
-                "Urea",
-                "Ammonium nitrate"
+                "Potassium nitrate"
               ],
-              "answer": 1,
-              "source": "Soil Science Q416"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A 50 kg Urea (46-0-0) contains how many kilograms of nitrogen?",
+              "q": "A recommendation calls for 120-40-0 kg/ha using 16-20-0 (Ammophos) and 46-0-0 (Urea). Approximately how much Ammophos is needed first to meet the P₂O₅ target?",
               "choices": [
-                "23",
-                "46",
-                "2.3",
-                "4.6"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q597"
-            },
-            {
-              "q": "The trade name of potassium chloride fertilizer.",
-              "choices": [
-                "Ammophos",
-                "Muriate of potash",
-                "Solophos",
-                "Sulfate of potash"
+                "100 kg/ha",
+                "200 kg/ha",
+                "250 kg/ha",
+                "400 kg/ha"
               ],
               "answer": 1,
-              "source": "Soil Science Q521"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Why is urea or ammonium sulfate best incorporated into alkaline soils rather than left broadcast on the dry surface?",
+              "choices": [
+                "To avoid rapid phosphorus fixation",
+                "To prevent gaseous ammonia (NH₃) volatilization losses",
+                "To prevent instant conversion into calcium carbonate",
+                "To slow down seed germination"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which method applies dissolved micronutrients directly onto leaves for rapid correction of trace-element deficiencies?",
+              "choices": [
+                "Basal broadcast",
+                "Ring application",
+                "Foliar application",
+                "Deep band injection"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -1817,108 +1029,80 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-7-1",
           "title": "VII.1 Soil Erosion (Mechanisms, Types, Forms, Factors) & USLE",
           "notes": [
-            "VII. SOIL CONSERVATION AND MANAGEMENT (printed as 'VI. SOIL CONSERVATION AND MANAGEMENT' in body text)",
-            "Soil erosion",
-            "• the detachment and subsequent transport of soil materials (including rock fragments) by an agent (water, wind, or gravity) to an area of deposition",
-            "• an undesirable process in agriculture mainly because of the losses: soil + nutrient + water + water holding capacity",
-            "• Water is the most important agent of erosion in humid tropical areas and recognized as the major cause of land degradation in the Philippines",
-            "Mechanism of soil erosion",
-            "i. Detachment/dispersion: process by which raindrops splash soil sediments from the soil surface into the run-off; requires energy that is supplied by the kinetic energy of raindrops",
-            "ii. Entrainment: transport of suspended soil particles from upslope to downhill direction whether in rills, between rills and in sheet flow",
-            "iii. Deposition: process by which sediment settles out under the action of gravity; a selective process depending on particle size, being rapid for sand and slow for clay",
-            "Two General types of soil erosion",
-            "i. Geologic erosion: soil erosion at natural rate; group of natural processes (including weathering, dissolution, abrasion, corrosion, and transportation) by which material is worn away from the earth's surface; the process of smoothing down the hills and mountains, etc. Soil loss in natural vegetation = 1 mm/yr, but fairly matched with the rate of soil formation = 1 mm/yr.",
-            "ii. Accelerated erosion: the removal of the topsoil faster than the rate of soil formation; approximated to be 10 mm/yr; usually associated with human activities",
-            "Forms of soil erosion",
-            "i. Raindrop erosion: soil particles are detached due to the impact of raindrops and splashed at a longer distance in the downslope than in the upslope direction",
-            "ii. Sheet erosion: the uniform removal of thin layer or 'sheet' of soil from the land surface by rainfall and surface runoff; the most widespread and probably the most damaging form of soil erosion; recognized by the soil deposition at the bottom of a slope, or by the presence of light colored subsoil appearing on the surface, or stones left on pedestals",
-            "iii. Channel erosion: occurs where surface water has concentrated, so that a large mass of water supplies the energy both for detaching and transporting the soil; can exist as rill, gully, or stream erosion",
-            "  ○ Rill Erosion: an erosion process in which numerous small channels of only several centimeters in depth are formed; usually the result of water washing down between rows of cultivated crops that is planted up and down the hill or in implement marks and other slights and irregularities of the soil surface",
-            "  ○ Gully Erosion: also known as advanced rill erosion due to the increasing size of rills eventually leading to a gully or a channel too large for crossing by farm equipment or to be smoothed out by ordinary tillage tools",
-            "  ○ Stream Erosion: the carrying off of the soil material on the sides and on the bed of a permanent or intermittent stream",
-            "Factors affecting soil erosion",
-            "i. Climate: Rainfall is the climatic element that mainly affects erosion in humid tropics. Rainfall intensity (not rainfall amount) is positively correlated to soil erosion if all other factors are held constant. Rainfall erosivity: the potential ability of the rain to cause erosion. Downpours of high intensity and comparatively short duration invariably cause maximum runoff of lands subject to erosion.",
-            "ii. Relief/slope: slope steepness and slope length affect splash erosion and runoff behaviour by imparting velocity. In longer slopes, the runoff water accumulates speed as it nears the bottom end of the slope. A long steep slope causes the most severe soil erosion. Land slopes cannot be directly changed but can be modified on their effect on runoff by the use of traverse channels or terraces.",
-            "iii. Vegetation: intercepts rainfall by absorbing the energy of raindrops, thus reducing runoff; retards erosion by decreased runoff velocity; physically restrains the soil movement; improves aggregation and porosity of soil by roots and plant residue; increases biological activity in the soil; its transpiration through the body tissues decreases soil moisture, resulting in increased storage capacity.",
-            "iv. Soil properties: Soil erodibility — the soil's vulnerability or proneness to erosion which is influenced by infiltration capacity and structural stability of the soil. High clay content induces surface runoff and increases transportability but decreases detachability.",
-            "v. Human activities: include management practices and choice of cropping system. Farm practices contributing to soil erosion: shortening of fallow periods (more cropping period due to increase demand in food); Kaingin system of farming / swidden agriculture / slash and burn; Monoculture system (planting of only one crop may have heavy demands for a particular nutrient); Overgrazing; Plowing along the slope of the land; Logging; Other practices such as road construction, area development for housing and resettlement.",
-            "On-site effects of soil erosion — effects of erosion from the farm where it occurs:",
-            "• Loss of soil and particle selectivity: fine soil particles along with the nutrients are selectively removed; the fraction of the coarse primary soil particles increases in the eroded area",
-            "• Surface sealing and hardening: soil particles are washed into the surface pores, forming a seal up to 1 cm thick which restricts water infiltration and increases water runoff; upon drying, the seal becomes a crust (a dense surface layer of soil particles) which impedes seedling emergence",
-            "• Loss of nutrients/decreased fertility: selective removal of base-forming elements (K, Ca, Mg); nutrients attached to soil sediments are lost; dissolved nutrients are also lost in runoff; added nutrients (fertilizers) are also washed away",
-            "• Decreased soil depth: degrades soil as a medium for plant growth; rooting depth is reduced; thin topsoil, often mixed with the subsoil which is generally more acidic and less fertile",
-            "Off-site effects of soil erosion — effects of soil erosion downstream where soil sediments are deposited; usually a consequence of the on-site effects:",
-            "• Siltation of irrigation dams, canals, paddy fields, etc.",
-            "• Reduce life span of reservoirs",
-            "• Destruction of crops and animals downstream; buried crops adjacent bottomlands",
-            "• Destruction of infrastructure like bridges, roads and buildings",
-            "• Sediment deposits raise the level of riverbeds reducing its capacity to hold water and increases the chances of overflowing; hazard to navigation",
-            "Estimation of Soil erosion: (USLE) Universal Soil Loss Equation",
-            "• Developed to estimate the rate of soil erosion under various conditions",
-            "• It can be a guide for selecting the most appropriate system and management practices that limit soil loss through erosion",
-            "• A = 0.224 × R × K × L × S × C × P, where: A = predicted rate of soil loss in tons/ha/year; R = rainfall erosivity index; K = soil erodibility factor; L = slope length factor; S = slope gradient factor; C = cropping system and management factor; P = erosion control practice factor",
-            "• R factor: reflects climate (rainfall intensity and erosivity) as a factor of soil erosion; found in long term records of rainfall specific to each county or state; determined by the total kinetic energy and the maximum 30-minute intensity of rain for a given time interval of a given rainstorm",
-            "• K factor: reflects the fact that different soils erode at different rates; the measure of rate of erosion per unit quantity of erosion for a specific soil determined using the standard erosion plot; can be estimated using data of texture, organic matter, structure and permeability",
-            "• L factor: result of correlation studies of slope length and erosion using standard plots",
-            "• S factor: shows the correlation of erosion to percent slope and slope gradient",
-            "• C factor: the crop management factor and is the ratio of soil loss compared to fallow (bare, exposed) soil",
-            "• P factor: the erosion control factor expressed as a ratio of the soil loss with practices. If a farmer plows up and down the slope of a hill, P = 1. When plowing is done following the contours of the hill, P is reduced."
+            "1. Concept and Three Mechanisms of Erosion",
+            "Soil erosion is the detachment and transport of soil particles by water, wind, or gravity to a site of deposition. In the humid tropics like the Philippines, water erosion is the dominant driver of upland land degradation.",
+            "• Detachment: Raindrops strike bare soil with kinetic energy, shattering aggregates into loose particles.",
+            "• Entrainment (Transportation): Overland runoff carries suspended particles downslope.",
+            "• Deposition: As flow velocity drops on flatter ground, heavier sand drops out first while fine silt and clay stay suspended longer.",
+            "2. General Types & Forms of Water Erosion",
+            "• Geologic (Natural) Erosion: Very slow (~1 mm/yr or less) under native vegetation, roughly balanced by soil formation.",
+            "• Accelerated Erosion: Rapid human-triggered loss (often >10 mm/yr) caused by deforestation, overgrazing, kaingin/slash-and-burn, monocropping, shortening fallow periods, and plowing straight up-and-down slopes.",
+            "• Forms: Raindrop/Splash erosion → Sheet erosion (uniform thin layer stripped away; most widespread and deceptively destructive—evidenced by exposed subsoil/roots and stones on pedestals) → Rill erosion (small shallow channels still erasable by normal tillage) → Gully erosion (deep trenches too large for tillage equipment to cross) → Stream-bank erosion (scouring of beds and banks).",
+            "3. Key Factors & On-Site vs. Off-Site Impacts",
+            "• Climatic Erosivity (R): Rainfall intensity (mm/hr), drop size, and kinetic energy—short intense storms erode far more than gentle drizzles.",
+            "• Topography (L, S): Steep and long slopes accelerate runoff velocity exponentially.",
+            "• Vegetative Cover (C): Intercepts raindrop impact, slows runoff, binds soil with roots, boosts infiltration, and adds organic matter.",
+            "• Soil Erodibility (K): Intrinsic vulnerability based on texture, OM, structure, and permeability (silt/very fine sand with low OM erodes easily; well-aggregated clays resist detachment).",
+            "• On-Site Effects: Loss of fertile topsoil/OM/basic cations, reduced rooting depth, surface sealing (forming hard crusts upon drying that block seedlings), lower water storage. Off-Site Effects: Siltation of dams, reservoirs, canals, and paddies; shallower riverbeds increasing flooding; damaged roads/bridges and buried lowland crops.",
+            "4. Universal Soil Loss Equation (USLE)",
+            "Predicts long-term average annual sheet and rill erosion: A = R × K × L × S × C × P (when using metric/SI units, or with conversion constant 0.224 in older mixed-unit forms: A = 0.224 × R × K × L × S × C × P in tons/ha/yr).",
+            "Where: A = predicted soil loss; R = rainfall-runoff erosivity index; K = soil erodibility factor; L = slope-length factor; S = slope-steepness factor; C = cover and crop management factor (relative to bare continuous fallow = 1.0); P = conservation support practice factor (up-and-down slope = 1.0; lowered by contour plowing, strip cropping, terracing). Tolerable soil loss (T) is the maximum rate permitting sustainable long-term crop yields."
           ],
           "quiz": [
             {
-              "q": "Soil loss is estimated using the Universal Soil Loss Equation (USLE). What is the constant factor multiplied to R*K*L*S*C*P?",
+              "q": "Which sequence correctly lists the three physical mechanisms of water erosion from start to finish?",
               "choices": [
-                "0.224",
-                "0.024",
-                "1.224",
-                "None"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q251"
-            },
-            {
-              "q": "What type of erosion creates small channels that are still repairable by tillage?",
-              "choices": [
-                "Sheet",
-                "Gully",
-                "Rill",
-                "Splash"
-              ],
-              "answer": 2,
-              "source": "Soil Science Q280"
-            },
-            {
-              "q": "A type of erosion resulting from natural processes nearly equal to the rate of soil formation.",
-              "choices": [
-                "Accelerated erosion",
-                "Rill erosion",
-                "Sheet erosion",
-                "Geologic erosion"
-              ],
-              "answer": 3,
-              "source": "Soil Science Q604"
-            },
-            {
-              "q": "The soil's inherent susceptibility to erosion influenced by infiltration capacity and structural stability.",
-              "choices": [
-                "Rainfall erosivity",
-                "Soil erodibility",
-                "Rainfall intensity",
-                "Rainfall duration"
+                "Deposition → Detachment → Entrainment",
+                "Detachment → Entrainment (Transport) → Deposition",
+                "Entrainment → Weathering → Deposition",
+                "Compaction → Detachment → Crusting"
               ],
               "answer": 1,
-              "source": "Soil Science Q470"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The first step of soil erosion by water.",
+              "q": "Which form of water erosion removes a thin, fairly uniform layer of fertile topsoil and is the most widespread yet hardest to notice early?",
               "choices": [
-                "Detachment",
-                "Transportation",
-                "Deposition",
-                "Rainfall impact"
+                "Gully erosion",
+                "Stream-bank erosion",
+                "Sheet erosion",
+                "Tillage erosion"
               ],
-              "answer": 0,
-              "source": "Soil Science Q634"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "In the Universal Soil Loss Equation (USLE), which factor represents the soil's inherent susceptibility to erode based on texture, structure, OM, and permeability?",
+              "choices": [
+                "R factor",
+                "K factor",
+                "C factor",
+                "P factor"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "If a farmer switches from plowing straight up-and-down a hillside to plowing strictly along contour lines, which USLE factor decreases?",
+              "choices": [
+                "R factor",
+                "K factor",
+                "S factor",
+                "P factor"
+              ],
+              "answer": 3,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Siltation of downstream irrigation dams and premature filling of hydroelectric reservoirs are classic examples of:",
+              "choices": [
+                "On-site effects of erosion",
+                "Off-site effects of erosion",
+                "Geologic weathering",
+                "Subsoil calcification"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -1926,108 +1110,83 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-7-2",
           "title": "VII.2 Conservation Measures (Mechanical & Biological) & Tillage",
           "notes": [
-            "Tolerable soil loss (T)",
-            "• T is the maximum level of soil erosion that will permit a high level of crop productivity to be maintained economically and indefinitely",
-            "Soil and Water Conservation Measures",
-            "i. Mechanical/engineering measures",
-            "• Terracing: involves construction of broad channels or benches across the slope to break the flow of runoff water; not a practical method for shallow soils",
-            "• Grassed waterways: refers to canals or channels planted with grasses to provide outlets for disposal of unavoidable runoff water",
-            "• Pond: a depression of considerable size located below the check dam to collect runoff",
-            "• Check dam: a structure above the pond which retards runoff velocity",
-            "ii. Biological/Vegetative Measures",
-            "Mulching",
-            "• the practice of covering the soil surface with crop residues",
-            "• Mulches maintain a greater infiltration rate under prolonged erosive rainfall event by preventing the sealing off of surface soil pores",
-            "• Residue mulches are effective in reducing soil erosion because the scour forces of runoff are distributed among the mulch elements instead of acting entirely on the soil surface",
-            "Cover cropping",
-            "• involves planting of close-growing grasses and legumes to cover and protect the surface of the soil",
-            "• maintains and increases organic matter content and improves soil physical condition, suppresses weeds, and conserves water",
-            "• recommended cover crops: tropical kudzu, centrosema, calopogonium, guinea grass, para grass, napier grass, Alabang x",
-            "• may not be acceptable to small farmers because it gives no immediate income and the cover crop may compete with the main crop for water and nutrients",
-            "Strip Cropping (Pilas-tanim): refers to the growing of erosion-permitting crop and soil-conserving crop in alternate strips aligned on the contour",
-            "Crop Rotation (Ikot-tanim)",
-            "• the systematic planting of different crops in succession on the same piece of land",
-            "• general guide: grain crops such as corn and/or upland rice should be followed by legumes such as mungbean, soybean, and peanut",
-            "• allows the soil to renew the supply of nutrients which are preferentially depleted by specific crops",
-            "• advantages: rotation results in a broader distribution of labor and income; soil-building crops are distributed over all fields; rotation provides for more uniform distribution of stable manure and fertilizer to all fields; well-planned rotations provide for more continuous cover; soils are given time to recuperate from the effects of crops that may have extra-heavy demands for certain nutrients; crops vary in the feeding range of their roots, therefore provides for more complete use of the soil profile; rotation favors control of weeds, pests and diseases",
-            "Relay Cropping (usod-tanim)",
-            "• involves the planting of two or more annual crops with the second crop planted after the first crop has flowered or nearing its harvest",
-            "• the objective is to allow the second crop to make use of the residual moisture and to provide continuous ground cover to protect the soil from erosive rains throughout the year",
-            "• Example: corn and sweet potato",
-            "Multiple Cropping",
-            "• refers to a practice which increases crop productivity while providing better protection of the soil from erosion",
-            "• can be sequential cropping (growing of two or more crops a year in sequence) or intercropping and/or mixed cropping (growing of two or more crops on the same piece of land at the same time)",
-            "• Example: while sugarcane is still young, intercrop with mungbean, sorghum or corn",
-            "Alley Cropping (interhedgerow cropping)",
-            "• system where arable crops are grown in the alleys between rows of shrub/tree legumes which are pruned periodically to prevent shading and to provide green manure to the companion crops",
-            "• commonly used contour hedges are ipil-ipil, gliricidia, camachile (should be deep rooted compared to the main crop)",
-            "High density planting: practice of increasing the population of the crop per unit of land area with due regard to the effect of crop competition",
-            "Agroforestry: refers to the system of land management where woody perennials and agricultural crops are raised at the same time or sequentially",
-            "Cultural practices reinforcing soil and water conservation",
-            "i. Conservation tillage: broad term referring to the reduction of soil and water losses relative to conventional tillage; technically refers to a tillage system which leaves 30% residue cover after planting; Involves the following:",
-            "• contour cultivation: plowing, harrowing and furrowing across the slope of the land; effective in minimizing soil erosion on gentle slopes reducing soil loss up to 50%; should be used with other conservation practices on areas with steeper slopes, high rainfall and erodible soils",
-            "• minimum tillage: preparation of the seedbed with minimal soil disturbance; done with the use of herbicide or farm tools to remove weeds, followed by tillage to open only a narrow seedbed or hole where the seeds are sown; leaves the interrow areas untilled; tillage, weeding and planting are carried out simultaneously to minimize exposure time of bare soil surface to the elements of soil erosion",
-            "• mulch tillage: tillage practice that leaves a large percentage of residues (leaves, stalks, crowns, and roots) on or near surface as a protective mulch",
-            "• strip or zone tillage: preparation of seedbed by conditioning the soil along narrow strips in and adjacent to the seed rows",
-            "• subsoiling: practice of breaking up the hard pan below the plow layer to increase infiltration and to reduce runoff",
-            "• ridge-tying: the technique of connecting the ridges with cross-ties to form depressions for storing rainwater which is allowed to infiltrate later",
-            "ii. Correction of soil problems e.g. Liming"
+            "1. Mechanical / Engineering Conservation Measures",
+            "Used especially on steeper slopes or where runoff volume cannot be absorbed by vegetation alone:",
+            "• Terracing: Bench or broad-base channels built across slopes to break slope length into short level/gentle steps (unsuitable on very shallow soils over bedrock).",
+            "• Grassed Waterways: Vegetated drainage channels safely conveying excess runoff off sloping farmland without gullying.",
+            "• Check Dams & Farm Ponds: Check dams (stone, brush, or concrete barriers across gullies) slow runoff velocity and trap sediment; ponds store runoff below check dams for irrigation or livestock.",
+            "• Contour Layout Tool: Simple wooden A-frame or water-hose level locates level contour lines across hillsides.",
+            "2. Biological / Vegetative Conservation Measures",
+            "• Mulching: Covering bare soil with rice straw, leaves, or crop residues to absorb raindrop energy, keep pores open, suppress weeds, and conserve soil moisture.",
+            "• Cover Cropping: Dense low-growing legumes/grasses (Centrosema, tropical kudzu, Calopogonium, guinea grass, vetiver) protect surface soil and enrich OM (trade-off: potential competition for moisture and no immediate cash return).",
+            "• Strip Cropping: Alternating bands of row/erosion-permitting crops (e.g., corn) and close-growing soil-conserving crops (e.g., peanut, grass) along contours.",
+            "• Crop Rotation: Sequentially alternating cereals/heavy feeders with N-fixing legumes to replenish nutrients, exploit varied root depths, maintain cover, and break pest/weed cycles.",
+            "• Relay & Multiple Cropping: Planting a second crop before harvest of the first (relay) or simultaneously (intercropping) to maximize year-round canopy protection.",
+            "• Alley Cropping / Sloping Agricultural Land Technology (SALT): Annual food crops grown in contour alleys between deep-rooted, pruned legume hedgerows (ipil-ipil, kakawate/Gliricidia, Flemingia, Rensonii) that stabilize soil and supply green manure mulch.",
+            "• Agroforestry: Combining woody perennials (fruit/timber trees) with annual crops and/or livestock spatially or sequentially.",
+            "3. Conservation Tillage Practices",
+            "Technically defined as any tillage leaving at least 30% crop residue cover on the surface after planting:",
+            "• Contour Cultivation: Plowing and planting across the slope (can cut soil loss up to ~50% on gentle slopes).",
+            "• Minimum / Zero (No-Till) Tillage: Disturbs only narrow seed slots or planting holes while leaving inter-rows intact and residue-covered.",
+            "• Mulch Tillage & Strip/Zone Tillage: Keeps heavy residue at the surface while tilling narrow bands for seedbeds.",
+            "• Subsoiling: Deep chiseling to shatter compacted plowpans below the furrow slice, boosting water infiltration.",
+            "• Ridge-Tying (Tied Ridging): Adding small cross-dams between contour ridges to pond rainwater in place until it infiltrates."
           ],
           "quiz": [
             {
-              "q": "Which among these is considered as a mechanical method of soil conservation?",
+              "q": "By standard agronomic definition, conservation tillage systems must leave at least what percentage of crop residue cover on the soil surface after planting?",
               "choices": [
-                "Mulching",
-                "Pond and check dam",
-                "Strip cropping",
-                "High density planting"
+                "5%",
+                "15%",
+                "30%",
+                "85%"
               ],
-              "answer": 1,
-              "source": "Soil Science Q338"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The best method of plowing in hilly areas to prevent soil erosion is to:",
+              "q": "Which inexpensive farm instrument is widely used in Philippine uplands to trace level contour lines before planting hedgerows?",
               "choices": [
-                "Plow along contour lines",
-                "Plow up and down the hill",
-                "Plow using carabao up and down",
-                "Both a and b"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q339"
-            },
-            {
-              "q": "An instrument used to locate contour lines in a sloping area.",
-              "choices": [
-                "Haga",
-                "Level hose",
+                "Bouyoucos hydrometer",
                 "A-frame",
-                "Telescope"
-              ],
-              "answer": 2,
-              "source": "Soil Science Q605"
-            },
-            {
-              "q": "A relatively new term for planting agricultural crops along with or in sequence with woody perennials.",
-              "choices": [
-                "Multicropping",
-                "Agroforestry",
-                "Multistorey cropping",
-                "Upland farming"
+                "Tensiometer",
+                "Munsell chart"
               ],
               "answer": 1,
-              "source": "Soil Science Q725"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The following can be used as contour hedges except one:",
+              "q": "Which of the following is classified as a mechanical/engineering erosion control measure rather than a vegetative one?",
               "choices": [
-                "Camachile",
-                "Ipil-ipil",
-                "Eggplant",
-                "Kakawate"
+                "Strip cropping",
+                "Cover cropping",
+                "Check dam and pond",
+                "Relay cropping"
               ],
               "answer": 2,
-              "source": "Soil Science Q724"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Growing corn in level strips between pruned contour hedgerows of ipil-ipil or Gliricidia is known as:",
+              "choices": [
+                "Monoculture",
+                "Alley cropping (SALT)",
+                "Subsoiling",
+                "Green-field flooding"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "What is the main purpose of subsoiling a compacted upland field?",
+              "choices": [
+                "To pulverize surface aggregates into fine dust",
+                "To fracture a dense subsurface plowpan and increase water infiltration",
+                "To bury crop residues deeper than 60 cm",
+                "To apply foliar micronutrients"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -2043,128 +1202,91 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-8-1",
           "title": "VIII.1 Soil Survey, Taxonomy, Levels of Classification & Diagnostic Horizons",
           "notes": [
-            "VIII. SOIL SURVEY AND CLASSIFICATION (printed as 'VII. SOIL SURVEY AND CLASSIFICATION' in body text)",
-            "Soil survey",
-            "• an inventory of the soil resource describing the characteristics of the soils in a given area",
-            "• a Province is usually the unit of publication. Example: Soil Survey of Bohol Province",
-            "• classifies the soils according to a standard system of classification",
-            "• plots the boundaries of the soils on a map; the map uses an aerial photo as the base",
-            "• makes predictions about the behavior of soils",
-            "3 Elements of a Soil Survey",
-            "i. a map showing the geographic relationships of each soil",
-            "ii. a text describing the soils",
-            "iii. tables giving physical and chemical data and interpretations for various uses.",
-            "Map Scale: refers to how many inches on the map represents inches on the ground",
-            "• Scale of 1:24,000 says 1 inch on map = 24,000 inch on the ground",
-            "• Soil maps differ in their map scale",
-            "Orders of Soil Survey",
-            "i. First order: very intensive (detailed); experimental plots, building sites; minimum size delineation is ≤1 hectare",
-            "ii. Second order: intensive (detailed); general agriculture, urban planning; minimum size delineation is 0.6 to 4 has.",
-            "iii. Third order: extensive; rangeland, community area planning; min. size delineation is 1.6 to 16 has.",
-            "iv. Fourth order: extensive (reconnaissance); for broad land use potential and general land management; min. size delineation is 16 to 252 has.",
-            "v. Fifth order: exploratory; regional planning, national planning; min. size delineation is 252 to 4000 has.",
-            "Soil Taxonomy: refers to the system of classification developed by the USDA Soil Survey with the following basic guidelines:",
-            "i. Classify soils on basis of properties",
-            "ii. Soil properties should be readily observable and/or measurable",
-            "iii. Soil properties should either affect soil genesis or result from soil genesis",
-            "Reasons for classifying soils",
-            "• To organize knowledge about soils",
-            "• To understand relationships among different soils",
-            "• To establish groups or classes for practical purposes: predicting behavior; identifying best uses; estimating productivity; extending research results",
-            "Levels of soil classification (e.g. Fine-loamy mixed, mesic Aquic Argiudolls; Lipa series — from the town or landscape feature near where the soil was first recognized (Lipa))",
-            "i. Order: Soil-forming processes as indicated by presence or absence of major diagnostic horizons",
-            "ii. Suborder: subdivision of soil order based on moisture and temperature regime",
-            "iii. Great group: subdivision of suborder based on differences, arrangement, and degree of expression between soil horizons",
-            "iv. Subgroup: typic (central concept of the great group); intergrades or transitional forms to other orders, suborders, or great groups; extragrades or additional properties not common to great group characteristics",
-            "v. Family: Properties important for plant root growth; broad soil textural classes averaged over control section or 'solum'; mineralogical classes for dominant mineralogy of solum; soil temperature classes",
-            "vi. Series: a class of soils and the basic units used to classify soils; nearly 400 soil series in the Philippines; parent material; kind, number and arrangement of horizons in the profile; color, texture, structure, consistence and reaction of horizons; chemical and mineralogical properties of the horizons",
-            "Required knowledge in classifying soils",
-            "i. Diagnostic Horizons: distinct types of horizons that reflect nature of soil formation",
-            "ii. Mineralogy: dominant type of clay minerals",
-            "iii. Particle size distribution: proportion of coarse fragments (2 mm–74 mm size particles) in combination with fine fragments (<2 mm size particles)",
-            "iv. Temperature Regimes: mean annual soil temperature (MAT) measured at 50 cm from surface",
-            "v. Moisture Regimes: number of days when soil contains available water during the period when soil temperature at 50 cm below the surface is above 5°C",
-            "Diagnostic horizons: used for differentiating or classifying soil order level",
-            "i. Diagnostic surface horizon: the Epipedon (Gr. epi, over, upon, and pedon, soil); a horizon that forms at or near the surface and in which most of the rock structure has been destroyed; upper horizon, not necessarily the A horizon only but may include B or part of B horizon",
-            "• Mollic (L. mollis, soft): dark, soft, surface layer; thick, greater than 10 inches; high base saturation of >50%; mineral soil; soils formed under prairie vegetation",
-            "• Anthropic: like mollic but contains more than 250 ppm of citric acid soluble P₂O₅",
-            "• Umbric (L. umbra, shade): like mollic, but low base saturation",
-            "• Histic (Gr. histos, tissue): Organic soil (20–30% organic matter); saturated with water",
-            "• Ochric (Gr. ochros, pale): thin, light colored surface layers that do not fit any of the above",
-            "• Plaggen (Gr. sod, grass roots): man-made, surface horizon that is greater than 50 cm thick created by many years of addition of manure",
-            "• (Fig 3. Characteristics of selected surface horizons: Mollic → thinner/lighter color: Ochric; more organic matter: Histic; low base saturation: Umbric.)",
-            "ii. Diagnostic subsurface horizon (or the lower horizons)",
-            "• Argillic (L. argilla, white clay): illuvial horizon of clay accumulation; Bt",
-            "• Agric (L. ager, field): has an accumulation of clay and humus to the extent of 15% of the soil volume",
-            "• Natric (L. natrium, sodium): same as argillic but with >15% exchangeable sodium (Na); Btn",
-            "• Spodic (Gr. spodos, wood ash): illuvial accumulation of oxides of Al and Fe (sesquioxides) and OM; red or dark red color; only found in acid sandy soils; with high rainfall; generally found below E horizon; contains a Bhs or Bs horizon",
-            "• Oxic: very weathered layer of only Fe and Al oxides and 1:1 clay minerals; low pH and not very fertile (found in tropical soils); Bo",
-            "• Sombric: light-colored, low % base-saturation and well-drained",
-            "• Placic (Gr. plax, flat stone): a thin, black to dark reddish pan cemented by iron, iron and manganese or by iron-organic matter complex",
-            "• Duripan (L. durus, hard): subsoil cemented by silica",
-            "• Fragipan (L. fragis, brittle): subsoil that is hard when dry but brittle when moist",
-            "• Albic (L. albus, white): light colored subsoil from where clay and free iron oxides have been leached out",
-            "• Calcic: accumulation of CaCO₃ or CaMg(CO₃)₂",
-            "• Gypsic: accumulation of gypsum",
-            "• Petrocalcic: cemented by CaCO₃",
-            "• Cambic: slightly altered layer; not weathered enough to be argillic; Bw horizon designation or development of color and/or structure",
-            "• None: no diagnostic subsurface horizon present"
+            "1. Soil Survey, Elements, Map Scales & Survey Orders",
+            "A soil survey (conducted nationally in the Philippines by the Bureau of Soils and Water Management — BSWM) inventories soils across an area (typically published by province), classifies them, maps boundaries over aerial photos/base maps, and predicts performance for agriculture and engineering.",
+            "Three Core Elements: (1) Soil map showing spatial units; (2) Narrative text describing profiles and formation; (3) Interpretive tables listing physical/chemical properties and suitability ratings.",
+            "Map Scale: Ratio of map distance to ground distance (e.g., 1:5,000 is more detailed than 1:50,000 because 1 unit on the map represents a smaller distance on the ground). Five Survey Orders: 1st Order (very intensive/detailed, ≤1 ha min delineation — experiment plots, building sites); 2nd Order (detailed, ~0.6–4 ha — farms, urban planning); 3rd Order (extensive, ~1.6–16 ha — rangelands); 4th Order (reconnaissance, ~16–252 ha — broad planning); 5th Order (exploratory, ~252–4,000 ha — regional/national planning).",
+            "2. USDA Soil Taxonomy: Six Hierarchical Categories",
+            "Adopted in the Philippines; classifies soils strictly by observable, measurable properties linked to soil genesis. From broadest to most specific:",
+            "1. Order (12 orders worldwide; defined by presence/absence of major diagnostic horizons).",
+            "2. Suborder (distinguished primarily by moisture/temperature regimes and wetness).",
+            "3. Great Group (differences in kind, arrangement, and expression of horizons).",
+            "4. Subgroup (typic = central concept; intergrades = transitional to other orders; extragrades = special extra traits).",
+            "5. Family (particle-size class, dominant mineralogy, soil temperature regime important for root growth).",
+            "6. Series (basic concrete mapping/local unit—nearly 400 named series in the Philippines, typically named after the town or feature where first described, e.g., Lipa, Guimbalaon, Antipolo, Maahas).",
+            "3. Key Diagnostic Surface Horizons (Epipedons)",
+            "• Mollic: Thick (≥25 cm / ~10 in), dark, soft, high organic matter, base saturation ≥50% (grassland soils).",
+            "• Umbric: Similar to mollic in color/thickness/OM, EXCEPT base saturation <50% (more acidic/leached).",
+            "• Ochric: Thin, pale, low-OM surface layer failing to meet mollic/umbric/histic criteria.",
+            "• Histic: Organic-rich surface layer (~20–30%+ OM depending on clay), saturated with water for extended periods.",
+            "• Anthropic: Mollic-like, enriched by long human activity (>250 ppm citric-acid-soluble P₂O₅).",
+            "• Plaggen: Man-made thick (>50 cm) surface horizon created by centuries of heavy manuring (contains artifacts).",
+            "4. Key Diagnostic Subsurface Horizons (Endopedons)",
+            "• Argillic (Bt): Illuvial accumulation of translocated silicate clay.",
+            "• Natric (Btn): Argillic horizon with >15% exchangeable Na⁺ (ESP) and columnar/prismatic structure.",
+            "• Spodic (Bs/Bhs): Illuvial accumulation of amorphous Fe/Al oxides and humus in acid sandy soils (below E).",
+            "• Oxic (Bo): Intensely weathered layer of Fe/Al oxides and 1:1 kaolinite; very low CEC and fertility (old humid tropics).",
+            "• Cambic (Bw): Slightly altered B horizon showing nascent color or structure without enough clay for argillic.",
+            "• Albic (E): Bleached, light-colored eluvial horizon stripped of clay and free Fe oxides.",
+            "• Calcic / Petrocalcic: Secondary CaCO₃ accumulation (petrocalcic = cemented hard).",
+            "• Gypsic: Secondary gypsum (CaSO₄) accumulation.",
+            "• Duripan / Fragipan / Placic: Silica-cemented hardpan (duripan); brittle dense pan (fragipan); thin black/red Fe–Mn–OM pan (placic)."
           ],
           "quiz": [
             {
-              "q": "The Philippines adopts the ________ Soil Classification System.",
+              "q": "Which map scale displays the GREATEST level of soil boundary detail?",
               "choices": [
-                "USDA",
-                "FAO",
-                "ISSS",
-                "BSCS"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q23"
-            },
-            {
-              "q": "The lowest category of the US Soil Taxonomy is:",
-              "choices": [
-                "Order",
-                "Subgroup",
-                "Great group",
-                "Series"
-              ],
-              "answer": 3,
-              "source": "Soil Science Q89"
-            },
-            {
-              "q": "The highest category in US Soil Taxonomy.",
-              "choices": [
-                "Great group",
-                "Order",
-                "Suborder",
-                "Series"
-              ],
-              "answer": 1,
-              "source": "Soil Science Q113"
-            },
-            {
-              "q": "Which is a more detailed map?",
-              "choices": [
-                "1:5,000",
+                "1:100,000",
                 "1:50,000",
                 "1:15,000",
-                "1:10,000"
+                "1:5,000"
               ],
-              "answer": 0,
-              "source": "Soil Science Q184"
+              "answer": 3,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A subsurface horizon which is typically indicated by the accumulation of clay.",
+              "q": "List the six hierarchical categories of USDA Soil Taxonomy in order from broadest to most specific:",
               "choices": [
-                "Argillic horizon",
-                "Agric horizon",
-                "Cambic horizon",
-                "Oxic horizon"
+                "Series → Family → Subgroup → Great Group → Suborder → Order",
+                "Order → Suborder → Great Group → Subgroup → Family → Series",
+                "Order → Great Group → Suborder → Family → Subgroup → Series",
+                "Order → Family → Suborder → Great Group → Series → Subgroup"
               ],
-              "answer": 0,
-              "source": "Soil Science Q720"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which diagnostic surface epipedon is thick, dark, soft, rich in humus, and has a base saturation of LESS than 50%?",
+              "choices": [
+                "Mollic",
+                "Umbric",
+                "Ochric",
+                "Histic"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "What distinguishes a natric diagnostic subsurface horizon from a standard argillic horizon?",
+              "choices": [
+                "Cementation by silica",
+                "Presence of >15% exchangeable sodium (Na⁺)",
+                "Dominance of pure peat fibers",
+                "Absence of any clay accumulation"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which Philippine government agency leads national soil survey, mapping, and land-use classification?",
+              "choices": [
+                "PhilRice",
+                "Bureau of Soils and Water Management (BSWM)",
+                "Fertilizer and Pesticide Authority (FPA)",
+                "National Food Authority (NFA)"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -2172,106 +1294,96 @@ window.SOIL_SCIENCE_DATA = {
           "id": "ss-8-2",
           "title": "VIII.2 Soil Temperature & Moisture Regimes, 12 Soil Orders & 9 Land Suitability Classes",
           "notes": [
-            "Soil Temperature Regimes — measured at 50 cm from ground surface",
-            "i. Pergelic: mean annual temperature (MAT) is <0°C",
-            "ii. Cryic: MAT is 0°C–8°C",
-            "iii. Frigid: MAT is <8°C (warmer than cryic in summer)",
-            "iv. Mesic: MAT is 8°C–15°C",
-            "v. Thermic: MAT is 15°C–22°C",
-            "vi. Hyperthermic: MAT is >22°C",
-            "Prefix 'Iso' is used if mean summer (June, July, August) and winter (December, January, February) temperature differ by <5°C:",
-            "• Isofrigid: MAT is <8°C | Isomesic: MAT is 8°C–15°C | Isothermic: MAT is 15°C–22°C | Isohyperthermic: MAT is >22°C",
-            "Soil Moisture Regimes",
-            "• measured in terms of the absence or presence of water held at a tension of <15 bars in the moisture control section by a period of one year",
-            "• soil moisture control section: 10–30 cm in clayey soils; 20–60 cm in loamy soils; and 30–90 cm in sandy soils",
-            "• aquic moisture regime: soil is saturated and no dissolved oxygen (reducing regime)",
-            "• aridic and torric: soil moisture control section is dry more than half the time when soil temp. at 50 cm is >5°C; moist for <3 months only",
-            "• ustic moisture regime: dry for 3 months and continuously moist for at least 3 months",
-            "• udic moisture regime: soil is dry for <3 months only",
-            "• xeric moisture regime: soil is continuously dry 45 days after summer and continuously moist 45 days after winter (dry summer–wet winter)",
-            "The 12 Soil Orders: Each Order has a diagnostic epipedon and subsurface horizons; could be 'none'",
-            "1. Entisol (ent, recent): very young soil showing very limited profile development; characteristically have A/C or A/R profiles, exhibit only ephemeral soil development; largely confined to surface horizon; may have an Ap horizon; 12.5% of world",
-            "2. Inceptisol (ept, inception): young soil with moderate profile development; shows the beginning of horizon development; little or no illuviation; soil formed in colluvial material",
-            "3. Aridisol (id, L. aridus, dry): limited change in parent material due to dryness; Arid regions of the world (19%), <10 in of rainfall, usually contain carbonates",
-            "4. Gelisol (el, no meaning): young soils with little profile development; presence of permafrost layer; remains at temperatures below 0°C for >2 consecutive years; 8.6% of the world",
-            "5. Mollisol (oll, L. mollis, soft): soils with thick, dark, soft surface; soils of the grassland",
-            "6. Andisol (and, no meaning): soils from volcanic ash and cinders; very light, low bulk density, early-stage secondary minerals (allophane, imogolite, ferrihydrite clays), High P fixing capacity; 0.7% of the world",
-            "7. Spodosol (od, Gr. spodos, wood ash): acid sandy soils with thick E and red; Bhs, ochric and spodic; subsoil has accumulation of Fe and Al oxides, humus and amorphous clays",
-            "8. Alfisol (alf, no meaning): argillic B horizon with high base saturation; fertile forested soils with ochric and argillic",
-            "9. Ultisol (ult, L. ultimus, last): the B horizon has high amount of clay but low base saturation; soils more weathered than Alfisols",
-            "10. Oxisol (ox, Fr. oxide): highly weathered soil with B horizon containing mainly 1:1 Kaolinite clays",
-            "11. Vertisol (ert, L. verto, to turn): shows large cracks upon drying due to dominance of montmorillonite",
-            "12. Histosol (ist, Gr. histos, tissue): organic soils; peat soils, organic material — Peat: undecomposed to slightly decomposed organic matter in waterlogged areas; Muck: highly decomposed organic matter",
-            "Classification of soils into Land suitability classes",
-            "• soils are classified according to their capability for agricultural use or non-agricultural use with a primary aim of protecting the soil from erosion and degradation",
-            "• the major considerations are the following: risk of runoff and erosion; wetness or need for drainage; limitations to root development and tillage operations e.g. shallow soil, low water holding capacity, salinity, presence of stones or boulders and climatic characteristics",
-            "9 suitability classes of soils",
-            "1. Class A: good land that can be cultivated safely and extensively to most crops with ordinary good farming practices",
-            "2. Class B: good land which can be cultivated safely using easily applied conservation practices",
-            "3. Class C: moderately good land that can be used regularly for cultivated crops in good rotation but needs intensive soil conservation treatments",
-            "4. Class D: fairly good land that is best suited for pasture but which can be used for agricultural crops in good rotation provided intensive soil conservation practices are applied",
-            "5. Class L: land that is flat but is too wet or stony and therefore more suited to pasture or forestry",
-            "6. Class M: land that is too steep, eroded or shallow for cultivation of regular agricultural crops and is better left to pasture forestry",
-            "7. Class N: land that is very steep, eroded, rough, shallow or dry and is better suited to pasture forestry if handled carefully",
-            "8. Class X: level land that is wet most of the time and cannot be drained economically; best suited for ponds or recreational areas",
-            "9. Class Y: land that is too steep, eroded, barren and rugged and should be left for wildlife or parks",
-            "--End of Soil Science--"
+            "1. Soil Temperature Regimes (Mean Annual Soil Temp. at 50 cm Depth)",
+            "Pergelic (<0°C) | Cryic (0–8°C, cold summers) | Frigid (<8°C, warmer summers) | Mesic (8–15°C) | Thermic (15–22°C) | Hyperthermic (>22°C).",
+            "The prefix 'Iso-' is added when mean summer (Jun–Aug) and winter (Dec–Feb) soil temperatures differ by <5°C (or <6°C in updated keys)—typical of tropical locations like the Philippines (predominantly Isohyperthermic, >22°C; higher mountain areas Isothermic).",
+            "2. Soil Moisture Regimes (Measured in the Moisture Control Section)",
+            "Control section: 10–30 cm (clay), 20–60 cm (loam), 30–90 cm (sand).",
+            "• Aquic: Water-saturated and oxygen-depleted (reducing conditions).",
+            "• Aridic / Torric: Dry more than half the growing days; moist <90 consecutive days (deserts).",
+            "• Ustic: Intermediate—seasonal dry and wet periods (e.g., pronounced dry season in western Luzon).",
+            "• Udic: Humid—soil rarely stays dry for 90 cumulative days (evenly distributed rainfall).",
+            "• Xeric: Mediterranean climate—cool wet winters, dry warm summers (≥45 consecutive dry summer days).",
+            "3. The 12 Soil Orders (USDA Soil Taxonomy)",
+            "1. Entisol (-ent, recent): Very young, minimal horizon development (A/C or A/R; e.g., fresh river alluvium, sand dunes).",
+            "2. Inceptisol (-ept, inception): Young, weak horizon development (cambic Bw); widespread in Philippine valleys/slopes.",
+            "3. Aridisol (-id, dry): Arid regions (<250 mm rain), carbonate/salt accumulation, very little leaching.",
+            "4. Gelisol (-el, permafrost): Cold-region soils with permafrost within 1–2 m (below 0°C for ≥2 consecutive years).",
+            "5. Mollisol (-oll, soft): Thick, dark, fertile mollic epipedon, high BS (temperate grasslands/prairies).",
+            "6. Andisol (-and, volcanic): Volcanic ash/pyroclastic parent materials; low bulk density, allophane/imogolite clays, very high P fixation capacity (e.g., slopes of Mt. Mayon, Taal, Kanlaon).",
+            "7. Spodosol (-od, ash): Acidic sandy forest soils with bleached E and Fe/Al/humus spodic Bhs horizon.",
+            "8. Alfisol (-alf): Forest/subhumid soils with argillic Bt horizon and HIGH base saturation (≥35%); fertile.",
+            "9. Ultisol (-ult, ultimate/weathered): Highly weathered acidic soils with argillic Bt horizon and LOW base saturation (<35%). Most dominant soil order across Philippine uplands.",
+            "10. Oxisol (-ox, oxide): Most heavily weathered tropical soils; oxic Bo horizon dominated by Fe/Al oxides and kaolinite; very low CEC/pH.",
+            "11. Vertisol (-ert, invert): Dark shrinking–swelling clay soils (>30% montmorillonite); form deep wide cracks when dry and self-mulch/invert.",
+            "12. Histosol (-ist, tissue): Organic soils (peat = slightly decomposed; muck = well-decomposed) in waterlogged bogs/swamps.",
+            "4. Philippine Land Capability / Suitability Classes (9 Classes)",
+            "Evaluates erosion risk, wetness, root-zone depth, stoniness, and slope:",
+            "• Class A: Level, deep, fertile; safely cultivated extensively with ordinary good farming.",
+            "• Class B: Good land; slight slope/limitations requiring simple conservation practices.",
+            "• Class C: Moderately good; needs regular crop rotation and intensive conservation measures.",
+            "• Class D: Fairly good; best in pasture/perennials, usable for crops only with intensive conservation.",
+            "• Class L: Flat but too wet or stony; suited to pasture or forestry.",
+            "• Class M: Too steep/eroded/shallow for row crops; suited to pasture or forestry.",
+            "• Class N: Very steep/rough/dry; careful limited grazing or protection forestry.",
+            "• Class X: Flat, chronically wet, uneconomical to drain; suited to fishponds or recreation.",
+            "• Class Y: Extremely steep, barren, rugged; leave strictly for wildlife and watershed parks."
           ],
           "quiz": [
             {
-              "q": "A soil order characterized as shrinking and swelling dark clay soils.",
+              "q": "Which soil temperature regime describes lowland Philippine soils with a mean annual soil temperature above 22°C and minimal seasonal variation (<5°C)?",
               "choices": [
-                "Gelisols",
-                "Vertisols",
-                "Inceptisol",
-                "Entisols"
-              ],
-              "answer": 1,
-              "source": "Soil Science Q27"
-            },
-            {
-              "q": "Organic soils that exhibit or possess a histic epipedon belong to the order:",
-              "choices": [
-                "Mollisols",
-                "Histosols",
-                "Oxisols",
-                "Ultisols"
-              ],
-              "answer": 1,
-              "source": "Soil Science Q120"
-            },
-            {
-              "q": "What soil order predominates in the Philippines?",
-              "choices": [
-                "Ultisols",
-                "Vertisols",
-                "Entisols",
-                "Histosols"
-              ],
-              "answer": 0,
-              "source": "Soil Science Q144"
-            },
-            {
-              "q": "This regime has mean annual soil temperature of 15°C or higher but lower than 22°C.",
-              "choices": [
-                "Cryic",
                 "Mesic",
-                "Thermic",
-                "Hyperthermic"
+                "Cryic",
+                "Isohyperthermic",
+                "Frigid"
               ],
               "answer": 2,
-              "source": "Soil Science Q54"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The total number of soil orders classified under the Soil Taxonomy.",
+              "q": "Which soil order is formed from volcanic ash, displays low bulk density, contains allophane clays, and strongly fixes applied phosphorus?",
               "choices": [
-                "9",
-                "11",
-                "10",
-                "12"
+                "Vertisol",
+                "Andisol",
+                "Histosol",
+                "Gelisol"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which soil order features an argillic (Bt) horizon with LOW base saturation (<35%) and predominates in acidic Philippine uplands?",
+              "choices": [
+                "Alfisol",
+                "Mollisol",
+                "Ultisol",
+                "Aridisol"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "A dark clay soil rich in montmorillonite that develops deep wide cracks during the dry season belongs to:",
+              "choices": [
+                "Vertisols",
+                "Oxisols",
+                "Spodosols",
+                "Entisols"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Under Philippine land suitability classification, level land that remains wet most of the year and cannot be drained economically (best used for fishponds/recreation) is:",
+              "choices": [
+                "Class A",
+                "Class C",
+                "Class M",
+                "Class X"
               ],
               "answer": 3,
-              "source": "Soil Science Q716"
+              "source": "Original LEA Practice Item"
             }
           ]
         }
