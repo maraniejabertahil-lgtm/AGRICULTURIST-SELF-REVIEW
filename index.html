@@ -119,6 +119,177 @@
       transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
+    /* =====================================================================
+       Editorial Guide Typography (matches ph-exam-result.pages.dev guides)
+       ===================================================================== */
+    .editorial-body {
+      color: #1E293B;
+      font-size: 15.25px;
+      line-height: 1.76;
+    }
+    .editorial-body > *:first-child {
+      margin-top: 0;
+    }
+    .editorial-body h2 {
+      color: #0B253A;
+      font-size: 1.18rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      line-height: 1.35;
+      margin: 1.9rem 0 0.75rem;
+      padding-bottom: 0;
+    }
+    .editorial-body p {
+      margin: 0 0 0.95rem;
+      color: #334155;
+    }
+    .editorial-body p.editorial-lead {
+      font-weight: 600;
+      color: #0B253A;
+      margin: 1.15rem 0 0.5rem;
+    }
+    .editorial-body strong {
+      color: #0F172A;
+      font-weight: 700;
+    }
+    .editorial-ol {
+      list-style: decimal;
+      margin: 0.5rem 0 1.25rem;
+      padding-left: 1.45rem;
+    }
+    .editorial-ol li {
+      margin-bottom: 0.65rem;
+      padding-left: 0.25rem;
+      color: #334155;
+    }
+    .editorial-ol li::marker {
+      color: #0B253A;
+      font-weight: 700;
+    }
+    .editorial-ul {
+      list-style: disc;
+      margin: 0.45rem 0 1.25rem;
+      padding-left: 1.4rem;
+    }
+    .editorial-ul li {
+      margin-bottom: 0.6rem;
+      padding-left: 0.2rem;
+      color: #334155;
+    }
+    .editorial-ul li::marker {
+      color: #0B253A;
+    }
+    .editorial-sub-ul {
+      list-style: circle;
+      margin: 0.4rem 0 0.2rem;
+      padding-left: 1.25rem;
+    }
+    .editorial-sub-ul li {
+      margin-bottom: 0.35rem;
+      font-size: 0.96em;
+    }
+    .editorial-callout {
+      background: #F4F6F9;
+      border-left: 4px solid #0B2D45;
+      border-radius: 0 8px 8px 0;
+      padding: 0.95rem 1.2rem;
+      margin: 1.25rem 0;
+      color: #1E293B;
+      font-size: 14.75px;
+      line-height: 1.7;
+    }
+    .editorial-callout-accent {
+      border-left-color: #1D6FD8;
+      background: #F1F6FC;
+    }
+    .editorial-table-wrap {
+      overflow-x: auto;
+      margin: 1rem 0 1.4rem;
+      border: 1px solid #E2E8F0;
+      border-radius: 8px;
+      background: #FFFFFF;
+    }
+    .editorial-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.25px;
+      line-height: 1.62;
+    }
+    .editorial-table thead th {
+      background: #F4F6F9;
+      color: #0B253A;
+      font-weight: 700;
+      text-align: left;
+      padding: 0.72rem 0.95rem;
+      border-bottom: 1px solid #CBD5E1;
+      border-right: 1px solid #E2E8F0;
+    }
+    .editorial-table thead th:last-child {
+      border-right: none;
+    }
+    .editorial-table tbody td {
+      padding: 0.72rem 0.95rem;
+      vertical-align: top;
+      border-bottom: 1px solid #E2E8F0;
+      border-right: 1px solid #E2E8F0;
+      color: #334155;
+    }
+    .editorial-table tbody td:last-child {
+      border-right: none;
+    }
+    .editorial-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+    .editorial-table tbody tr:nth-child(even) td {
+      background: #FAFCFE;
+    }
+    .editorial-table td.col-term {
+      width: 30%;
+      min-width: 135px;
+      color: #0B253A;
+      font-weight: 600;
+    }
+    .editorial-table td.col-num {
+      width: 2.6rem;
+      text-align: center;
+      color: #64748B;
+      font-weight: 700;
+    }
+    .editorial-table td.col-val {
+      font-weight: 600;
+      color: #0B253A;
+      white-space: nowrap;
+    }
+    .editorial-reminder {
+      background: #F1F4F8;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      padding: 0.95rem 1.2rem;
+      margin-top: 1.75rem;
+      font-size: 13px;
+      line-height: 1.65;
+      color: #475569;
+    }
+    .editorial-reminder strong {
+      color: #0B253A;
+    }
+
+    @media (max-width: 640px) {
+      .editorial-body {
+        font-size: 14.75px;
+        line-height: 1.72;
+      }
+      .editorial-table td.col-term {
+        width: 36%;
+        min-width: 112px;
+      }
+      .editorial-table thead th,
+      .editorial-table tbody td {
+        padding: 0.62rem 0.72rem;
+        font-size: 13.5px;
+      }
+    }
+
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
@@ -190,7 +361,7 @@
       </p>
       <p class="text-xs text-slate-500 max-w-2xl mx-auto leading-relaxed">
         Independent self-review portal for the Philippine Licensure Examination for Agriculturists (LEA).
-        Exact book-order hierarchy with no login required &mdash; progress saves privately in your browser.
+        Structured topic sequence with no login required &mdash; progress saves privately in your browser.
       </p>
       <div class="pt-1 flex items-center justify-center gap-4 text-[11px] text-slate-400">
         <button onclick="toggleDevMode()" id="dev-mode-toggle" class="hover:text-[#1D6FD8] underline underline-offset-2 transition font-medium">
@@ -293,12 +464,12 @@
        2. SUBJECT REGISTRY (Loads any available window.*_DATA module)
        ===================================================================== */
     const SUBJECT_REGISTRY = [
-      { id: 'soil-science',    shortLabel: 'Soil Science',     title: 'Soil Science',                    file: 'data/soil-science.js',      globalVar: 'SOIL_SCIENCE_DATA',   expectedTopics: 8,  expectedItems: 750 },
-      { id: 'crop-science',    shortLabel: 'Crop Science',     title: 'Crop Science',                    file: 'data/crop-science.js',      globalVar: 'CROP_SCIENCE_DATA',   expectedTopics: 27, expectedItems: 785 },
-      { id: 'crop-protection', shortLabel: 'Crop Protection',  title: 'Crop Protection',                 file: 'data/crop-protection.js',   globalVar: 'CROP_PROTECTION_DATA',expectedTopics: 18, expectedItems: 750 },
-      { id: 'animal-science',  shortLabel: 'Animal Science',   title: 'Animal Science',                  file: 'data/animal-science.js',    globalVar: 'ANIMAL_SCIENCE_DATA', expectedTopics: 11, expectedItems: 798 },
-      { id: 'ag-econ',         shortLabel: 'Ag. Econ & Mktg',  title: 'Agricultural Economics & Marketing', file: 'data/ag-econ-marketing.js', globalVar: 'AG_ECON_DATA',      expectedTopics: 6,  expectedItems: 750 },
-      { id: 'ag-ext',          shortLabel: 'Ag. Ext & Comm',   title: 'Agricultural Extension & Communication', file: 'data/ag-extension.js', globalVar: 'AG_EXT_DATA',     expectedTopics: 32, expectedItems: 750 }
+      { id: 'soil-science',    shortLabel: 'Soil Science',     title: 'Soil Science',                         file: 'data/soil-science.js',      globalVar: 'SOIL_SCIENCE_DATA',    expectedTopics: 8,  expectedItems: 80  },
+      { id: 'crop-science',    shortLabel: 'Crop Science',     title: 'Crop Science',                         file: 'data/crop-science.js',      globalVar: 'CROP_SCIENCE_DATA',    expectedTopics: 27, expectedItems: 270 },
+      { id: 'crop-protection', shortLabel: 'Crop Protection',  title: 'Crop Protection',                      file: 'data/crop-protection.js',   globalVar: 'CROP_PROTECTION_DATA', expectedTopics: 18, expectedItems: 180 },
+      { id: 'animal-science',  shortLabel: 'Animal Science',   title: 'Animal Science',                       file: 'data/animal-science.js',    globalVar: 'ANIMAL_SCIENCE_DATA',  expectedTopics: 11, expectedItems: 110 },
+      { id: 'ag-econ',         shortLabel: 'Ag. Econ & Mktg',  title: 'Agricultural Economics & Marketing',   file: 'data/ag-econ-marketing.js', globalVar: 'AG_ECON_DATA',         expectedTopics: 6,  expectedItems: 60  },
+      { id: 'ag-ext',          shortLabel: 'Ag. Ext & Comm',   title: 'Agricultural Extension & Communication', file: 'data/ag-extension.js',    globalVar: 'AG_EXTENSION_DATA',    fallbackGlobalVars: ['AG_EXT_DATA'], expectedTopics: 32, expectedItems: 320 }
     ];
 
     function getSubjectEntry(id) {
@@ -307,8 +478,12 @@
 
     function getSubjectData(id) {
       const entry = getSubjectEntry(id);
-      const data = window[entry.globalVar];
-      return data && Array.isArray(data.topics) ? data : null;
+      const candidates = [entry.globalVar, ...(entry.fallbackGlobalVars || [])];
+      for (const name of candidates) {
+        const data = window[name];
+        if (data && Array.isArray(data.topics)) return data;
+      }
+      return null;
     }
 
     /* =====================================================================
@@ -393,7 +568,6 @@
       if (topicIdx === 0) return true;
       const prevTopic = data.topics[topicIdx - 1];
       if (!appState.passedTopics[prevTopic.id]) return false;
-      // Check if a 4-topic combined checkpoint immediately followed prevTopic
       const cp = (data.combinedCheckpoints || []).find(c => c.afterTopic === topicIdx);
       if (cp && !appState.passedCombined[cp.id]) return false;
       return true;
@@ -423,16 +597,388 @@
 
     function getSubjectProgress(entry) {
       const data = getSubjectData(entry.id);
-      if (!data) return { loaded: false, passedSubs: 0, totalSubs: 0, passedTopics: 0, totalTopics: entry.expectedTopics, pct: 0 };
+      if (!data) {
+        return { loaded: false, passedSubs: 0, totalSubs: 0, passedTopics: 0, totalTopics: entry.expectedTopics, totalItems: entry.expectedItems, pct: 0 };
+      }
       const totalSubs = data.topics.reduce((a, t) => a + (t.subtopics ? t.subtopics.length : 0), 0);
       const passedSubs = data.topics.reduce((a, t) => a + (t.subtopics ? t.subtopics.filter(s => !!appState.passedSubtopics[s.id]).length : 0), 0);
       const passedTopics = data.topics.filter(t => !!appState.passedTopics[t.id]).length;
+      const totalItems = data.topics.reduce((a, t) => a + (t.subtopics ? t.subtopics.reduce((b, s) => b + (s.quiz ? s.quiz.length : 0), 0) : 0), 0);
       const pct = totalSubs > 0 ? Math.round((passedSubs / totalSubs) * 100) : 0;
-      return { loaded: true, passedSubs, totalSubs, passedTopics, totalTopics: data.topics.length, pct };
+      return { loaded: true, passedSubs, totalSubs, passedTopics, totalTopics: data.topics.length, totalItems, pct };
     }
 
     /* =====================================================================
-       6. VIEW RENDERERS
+       6. SAFE HTML ESCAPING & EDITORIAL GUIDE FORMATTER
+       (Transforms existing plain-text data/*.js notes into polished
+        headings, paragraphs, bold lead-in lists, callout boxes, and tables
+        matching ph-exam-result.pages.dev guides — ZERO edits to data/*.js!)
+       ===================================================================== */
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function formatInlineText(raw) {
+      let s = escapeHtml(raw);
+      // Cleanly render paired **bold** if any older data file contains markdown
+      s = s.replace(/\*\*([^*]+?)\*\*/g, '<strong>$1</strong>');
+      // Bold key Philippine statutes / codes cleanly
+      s = s.replace(/\b((?:RA|PD|EO|MO)\s+\d+(?:\s+s\.\s*\d{4})?|Commonwealth Act No\.\s*\d+)\b/g, '<strong>$1</strong>');
+      // Bold inline structural cues inside sentences
+      s = s.replace(/((?:^|\s|\())(Worked (?:Example|Problem)(?:\s+\d+)?|Core Formula|Formula\s+[A-C]|Example(?:\s+\d+)?|Note|Important reminder|Rule|Caution|Limitation|Caveats?|Key|Philippine (?:Barangay )?Note|Summary):/g, '$1<strong>$2:</strong>');
+      return s;
+    }
+
+    function splitTermDetail(text) {
+      // Split on first ': ' or ' — ' that occurs OUTSIDE parentheses
+      let depth = 0;
+      let colonIdx = -1;
+      let dashIdx = -1;
+      for (let i = 0; i < text.length - 1; i++) {
+        const ch = text[i];
+        if (ch === '(') depth++;
+        else if (ch === ')') depth = Math.max(0, depth - 1);
+        else if (depth === 0) {
+          if (colonIdx === -1 && ch === ':' && text[i + 1] === ' ') {
+            colonIdx = i;
+          }
+          if (dashIdx === -1 && ch === ' ' && text[i + 1] === '—' && text[i + 2] === ' ') {
+            dashIdx = i;
+          }
+        }
+      }
+      if (colonIdx !== -1 && colonIdx >= 2 && colonIdx <= 66) {
+        return { term: text.slice(0, colonIdx).trim(), detail: text.slice(colonIdx + 2).trim(), sep: ': ' };
+      }
+      if (dashIdx !== -1 && dashIdx >= 2 && dashIdx <= 66) {
+        return { term: text.slice(0, dashIdx).trim(), detail: text.slice(dashIdx + 3).trim(), sep: ' — ' };
+      }
+      return null;
+    }
+
+    function formatItemWithLeadIn(raw) {
+      const split = splitTermDetail(raw);
+      if (split && split.term.split(/\s+/).length <= 10 && !/[.=]$/.test(split.term)) {
+        const cleanTerm = escapeHtml(split.term).replace(/\*\*([^*]+?)\*\*/g, '$1');
+        return `<strong>${cleanTerm}${escapeHtml(split.sep)}</strong>${formatInlineText(split.detail)}`;
+      }
+      return formatInlineText(raw);
+    }
+
+    function isCalloutText(text) {
+      return /^(?:Note|Important|Important reminder|Reminder|Rule|Caution|Limitation|Worked (?:Problem|Example)|Core Formula|Formula\s+[A-C]|Example\s+\d|Philippine (?:Barangay )?Note|Key Takeaway|Tip)\b[^.]*:/i.test(text);
+    }
+
+    function isPipeTableLine(line) {
+      const t = line.trim();
+      if (!t.includes(' | ')) return false;
+      const parts = t.split(' | ').map(p => p.trim()).filter(Boolean);
+      if (parts.length < 2) return false;
+      // Only convert standalone pipe rows OR bullet lines with >=3 pipe segments (so 'USDA | ISSA' prose stays in list)
+      const isBullet = /^[•\-]\s+/.test(t);
+      return !isBullet || parts.length >= 3;
+    }
+
+    function renderPipeTable(rawLine) {
+      let t = rawLine.trim().replace(/^[•\-]\s+/, '');
+      let tableHeading = '';
+      // Check for a prefix label like "Normal Bell-Curve Distribution (...): Innovators = 2.5% | ..."
+      const headSplit = splitTermDetail(t);
+      if (headSplit && !headSplit.term.includes('|') && headSplit.detail.includes(' | ')) {
+        tableHeading = headSplit.term;
+        t = headSplit.detail;
+      }
+      const segments = t.split(' | ').map(s => s.trim()).filter(Boolean);
+      // Case A: key: value or key = value pairs -> crisp 2-column table
+      const kvRows = segments.map(seg => {
+        const cleanSeg = seg.replace(/^\d+\.\s+/, '');
+        const eqIdx = cleanSeg.indexOf(' = ');
+        const colIdx = cleanSeg.indexOf(': ');
+        if (colIdx !== -1 && (eqIdx === -1 || colIdx < eqIdx)) {
+          return { k: cleanSeg.slice(0, colIdx).trim(), v: cleanSeg.slice(colIdx + 2).trim().replace(/\.$/, '') };
+        }
+        if (eqIdx !== -1) {
+          return { k: cleanSeg.slice(0, eqIdx).trim(), v: cleanSeg.slice(eqIdx + 3).trim().replace(/\.$/, '') };
+        }
+        const parenMatch = cleanSeg.match(/^([^(]+?)\s*\((.+)\)\.?$/);
+        if (parenMatch) {
+          return { k: parenMatch[1].trim(), v: parenMatch[2].trim() };
+        }
+        return { k: cleanSeg.replace(/\.$/, ''), v: '' };
+      });
+      const hasValues = kvRows.some(r => r.v.length > 0);
+      const caption = tableHeading ? `<p class="editorial-lead">${formatInlineText(tableHeading)}</p>` : '';
+      if (hasValues) {
+        return `
+          ${caption}
+          <div class="editorial-table-wrap">
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th>Item / Class</th>
+                  <th>Value / Details</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${kvRows.map(r => `
+                  <tr>
+                    <td class="col-term">${formatInlineText(r.k)}</td>
+                    <td>${formatInlineText(r.v || '—')}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+      return `
+        ${caption}
+        <div class="editorial-callout">${segments.map(seg => formatInlineText(seg)).join(' &nbsp;&middot;&nbsp; ')}</div>
+      `;
+    }
+
+    function classifyNoteLine(line, idx, lines) {
+      const t = line.trim();
+      if (!t) return 'empty';
+      if (isPipeTableLine(line)) return 'pipe';
+      if (/^\s{2,}[-○•]\s+/.test(line)) return 'subbullet';
+      if (/^[•\-]\s+/.test(t)) return 'bullet';
+
+      const mNum = t.match(/^(\d+)\.\s+(.*)$/);
+      if (mNum) {
+        const num = parseInt(mNum[1], 10);
+        const rest = mNum[2];
+        const prevNum = idx > 0 && /^\d+\.\s+/.test(lines[idx - 1].trim())
+          ? parseInt(lines[idx - 1].trim().match(/^(\d+)\./)[1], 10) : null;
+        const nextNum = idx + 1 < lines.length && /^\d+\.\s+/.test(lines[idx + 1].trim())
+          ? parseInt(lines[idx + 1].trim().match(/^(\d+)\./)[1], 10) : null;
+        const inSeq = (prevNum !== null && num === prevNum + 1) || (nextNum !== null && nextNum === num + 1);
+        const outsideParens = rest.replace(/\([^)]*\)/g, '');
+        const hasBody = outsideParens.includes(': ') || outsideParens.includes(' — ') || rest.endsWith('.') || rest.length > 92;
+        if (inSeq && hasBody) return 'ol_item';
+        if (!inSeq && !rest.endsWith('.') && rest.length < 115) return 'heading';
+        if (!rest.endsWith('.') && !outsideParens.includes(': ') && !outsideParens.includes(' — ') && rest.length < 95) return 'heading';
+        return 'ol_item';
+      }
+
+      if (isCalloutText(t)) return 'callout';
+      return 'para';
+    }
+
+    function shouldRenderBulletsAsTable(items) {
+      if (items.length < 3) return false;
+      // If any item carries nested sub-bullets or is a worked calculation callout, use a crisp bullet list instead
+      if (items.some(it => it.subs.length > 0 || isCalloutText(it.text))) return false;
+      let validPairs = 0;
+      for (const it of items) {
+        const sp = splitTermDetail(it.text);
+        if (sp && sp.term.length >= 2 && sp.term.length <= 58 && sp.term.split(/\s+/).length <= 8 && !sp.term.endsWith('.') && sp.detail.length >= 10) {
+          validPairs++;
+        }
+      }
+      return validPairs === items.length;
+    }
+
+    function renderEditorialBullets(items) {
+      if (shouldRenderBulletsAsTable(items)) {
+        const rows = items.map(it => splitTermDetail(it.text));
+        return `
+          <div class="editorial-table-wrap">
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th>Concept / Term</th>
+                  <th>Key Details</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows.map(r => `
+                  <tr>
+                    <td class="col-term">${formatInlineText(r.term)}</td>
+                    <td>${formatInlineText(r.detail)}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      // Separate any pure callout bullet (e.g., Worked Example / Core Formula) cleanly
+      const out = [];
+      let listBuf = [];
+      const flushList = () => {
+        if (!listBuf.length) return;
+        out.push(`
+          <ul class="editorial-ul">
+            ${listBuf.map(it => `
+              <li>
+                ${formatItemWithLeadIn(it.text)}
+                ${it.subs.length ? `
+                  <ul class="editorial-sub-ul">
+                    ${it.subs.map(sub => `<li>${formatItemWithLeadIn(sub)}</li>`).join('')}
+                  </ul>
+                ` : ''}
+              </li>
+            `).join('')}
+          </ul>
+        `);
+        listBuf = [];
+      };
+
+      for (const it of items) {
+        if (it.subs.length === 0 && isCalloutText(it.text)) {
+          flushList();
+          const isFormula = /^(?:Core Formula|Formula\s+[A-C]|Worked)/i.test(it.text);
+          out.push(`<div class="editorial-callout ${isFormula ? 'editorial-callout-accent' : ''}">${formatInlineText(it.text)}</div>`);
+        } else {
+          listBuf.push(it);
+        }
+      }
+      flushList();
+      return out.join('');
+    }
+
+    function renderEditorialOl(items) {
+      const parsed = items.map(line => {
+        const m = line.trim().match(/^(\d+)\.\s+(.*)$/);
+        return { num: m ? parseInt(m[1], 10) : 1, text: m ? m[2] : line.trim() };
+      });
+      const startNum = parsed[0].num;
+
+      // Turn large structured classification runs (like 12 Soil Orders) into a crisp numbered 2-col table
+      const pairMatches = parsed.map(p => splitTermDetail(p.text));
+      const allCleanPairs = parsed.length >= 4 && pairMatches.every(sp => sp && sp.term.length <= 54 && sp.detail.length >= 12);
+      const looksLikeSteps = parsed.some(p => /^(?:Measure|Fill|Spray|Open|Sign|Select|Choose|Pay|Download|Bring|Arrive)\b/i.test(p.text));
+
+      if (allCleanPairs && !looksLikeSteps) {
+        return `
+          <div class="editorial-table-wrap">
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th style="width:2.6rem;text-align:center">#</th>
+                  <th>Item / Classification</th>
+                  <th>Key Characteristics</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${parsed.map((p, idx) => `
+                  <tr>
+                    <td class="col-num">${p.num}</td>
+                    <td class="col-term">${formatInlineText(pairMatches[idx].term)}</td>
+                    <td>${formatInlineText(pairMatches[idx].detail)}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      return `
+        <ol class="editorial-ol" ${startNum > 1 ? `start="${startNum}"` : ''}>
+          ${parsed.map(p => `<li>${formatItemWithLeadIn(p.text)}</li>`).join('')}
+        </ol>
+      `;
+    }
+
+    function renderEditorialNotes(notes) {
+      if (!notes || notes.length === 0) {
+        return `<p class="text-slate-500 italic">No study notes are available for this lesson yet.</p>`;
+      }
+
+      const htmlParts = [];
+      let i = 0;
+
+      while (i < notes.length) {
+        const line = notes[i];
+        const kind = classifyNoteLine(line, i, notes);
+
+        if (kind === 'empty') {
+          i++;
+          continue;
+        }
+
+        if (kind === 'heading') {
+          const cleanHead = line.trim().replace(/^\d+\.\s+/, '');
+          htmlParts.push(`<h2>${escapeHtml(cleanHead)}</h2>`);
+          i++;
+          continue;
+        }
+
+        if (kind === 'pipe') {
+          htmlParts.push(renderPipeTable(line));
+          i++;
+          continue;
+        }
+
+        if (kind === 'callout') {
+          const t = line.trim();
+          const isFormula = /^(?:Core Formula|Formula\s+[A-C]|Worked)/i.test(t);
+          htmlParts.push(`<div class="editorial-callout ${isFormula ? 'editorial-callout-accent' : ''}">${formatInlineText(t)}</div>`);
+          i++;
+          continue;
+        }
+
+        if (kind === 'bullet') {
+          const group = [];
+          while (i < notes.length) {
+            const k = classifyNoteLine(notes[i], i, notes);
+            if (k === 'bullet') {
+              group.push({ text: notes[i].trim().replace(/^[•\-]\s+/, ''), subs: [] });
+              i++;
+            } else if (k === 'subbullet' && group.length > 0) {
+              group[group.length - 1].subs.push(notes[i].trim().replace(/^[-○•]\s+/, ''));
+              i++;
+            } else {
+              break;
+            }
+          }
+          htmlParts.push(renderEditorialBullets(group));
+          continue;
+        }
+
+        if (kind === 'ol_item') {
+          const group = [];
+          while (i < notes.length && classifyNoteLine(notes[i], i, notes) === 'ol_item') {
+            group.push(notes[i]);
+            i++;
+          }
+          htmlParts.push(renderEditorialOl(group));
+          continue;
+        }
+
+        // Regular paragraph (or short intro line ending in ':')
+        const t = line.trim();
+        if (t.endsWith(':') && t.length < 95) {
+          htmlParts.push(`<p class="editorial-lead">${formatInlineText(t)}</p>`);
+        } else {
+          // Highlight embedded formulas/worked calculations inside prose blocks lightly via callout
+          if (/^Worked\s+(?:Problem|Example)/i.test(t) || /^(?:Formula|Core Formula)\b/i.test(t)) {
+            htmlParts.push(`<div class="editorial-callout editorial-callout-accent">${formatInlineText(t)}</div>`);
+          } else {
+            htmlParts.push(`<p>${formatInlineText(t)}</p>`);
+          }
+        }
+        i++;
+      }
+
+      return htmlParts.join('');
+    }
+
+    function estimateReadMinutes(notes) {
+      const words = (notes || []).reduce((sum, n) => sum + String(n).trim().split(/\s+/).filter(Boolean).length, 0);
+      return Math.max(1, Math.round(words / 200));
+    }
+
+    /* =====================================================================
+       7. VIEW RENDERERS
        ===================================================================== */
     function render() {
       const root = document.getElementById('app-root');
@@ -526,11 +1072,11 @@
                         <span class="text-[10px] font-bold uppercase tracking-[0.12em] ${p.loaded ? 'text-[#2E7D5B]' : 'text-slate-400'}">
                           ${p.loaded ? '&#9679; MODULE LOADED' : 'PENDING DATA FILE'}
                         </span>
-                        <span class="text-[11px] font-semibold text-slate-400">${p.totalTopics} Topics &middot; ${entry.expectedItems} Items</span>
+                        <span class="text-[11px] font-semibold text-slate-400">${p.loaded ? `${p.totalTopics} Topics &middot; ${p.totalItems} Qs` : `${p.totalTopics} Topics &middot; ${entry.expectedItems} Qs`}</span>
                       </div>
                       <h3 class="text-lg font-extrabold text-[#0B253A] mt-1">${entry.title}</h3>
                       <p class="text-xs text-slate-500 mt-1">
-                        ${p.loaded ? `${p.totalSubs} lessons ready in exact book order.` : `Awaiting <code>${entry.file}</code>`}
+                        ${p.loaded ? `${p.totalSubs} editorial lessons ready in sequence.` : `Awaiting <code>${entry.file}</code>`}
                       </p>
                     </div>
                     <div class="mt-4 pt-3 border-t border-slate-100">
@@ -564,7 +1110,7 @@
           <div class="text-center max-w-2xl mx-auto">
             <h1 class="text-2xl sm:text-3xl font-black uppercase text-[#0B253A] tracking-tight">LEA Subject Modules</h1>
             <p class="text-sm text-slate-600 mt-1.5">
-              Each subject loads independently from <code>data/</code> in exact book order with 2 balanced subtopics per topic.
+              Each subject loads independently from <code>data/</code> with 2 balanced lessons per topic.
             </p>
           </div>
           ${renderSubjectPills(activeSubjectId)}
@@ -630,9 +1176,9 @@
           <!-- Subject Hero Banner -->
           <section class="hero-banner px-6 py-7 text-white flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
-              <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-sky-200">EXACT BOOK ORDER &middot; ${data.topics.length} TOPICS</span>
-              <h1 class="text-2xl sm:text-3xl font-black uppercase tracking-tight mt-1">${data.title}</h1>
-              <p class="text-sm text-slate-200/90 mt-1">${data.subtitle || 'GreenEMPIRE Licensure Examination in Agriculture Reviewer'}</p>
+              <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-sky-200">STRUCTURED OUTLINE &middot; ${data.topics.length} TOPICS</span>
+              <h1 class="text-2xl sm:text-3xl font-black uppercase tracking-tight mt-1">${escapeHtml(data.title)}</h1>
+              <p class="text-sm text-slate-200/90 mt-1">${escapeHtml(data.subtitle || 'Independent Licensure Examination for Agriculturists (LEA) Self-Review')}</p>
             </div>
             <div class="bg-white/10 border border-white/15 rounded-2xl px-5 py-3 text-center shrink-0">
               <div class="text-2xl font-black">${p.pct}%</div>
@@ -653,9 +1199,9 @@
                   <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 pb-4 border-b border-slate-100">
                     <div>
                       <span class="text-[11px] font-bold uppercase tracking-[0.12em] ${tUnlocked ? 'text-[#1D6FD8]' : 'text-slate-400'}">
-                        TOPIC ${topic.number}
+                        TOPIC ${escapeHtml(topic.number)}
                       </span>
-                      <h2 class="text-lg sm:text-xl font-extrabold text-[#0B253A] mt-0.5">${topic.title}</h2>
+                      <h2 class="text-lg sm:text-xl font-extrabold text-[#0B253A] mt-0.5">${escapeHtml(topic.title)}</h2>
                     </div>
                     <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold self-start ${
                       tPassed ? 'bg-emerald-100 text-emerald-800' :
@@ -670,14 +1216,16 @@
                     ${(topic.subtopics || []).map((sub, sIdx) => {
                       const sUnlocked = isSubtopicUnlocked(data, tIdx, sIdx);
                       const sPassed = appState.passedSubtopics[sub.id];
+                      const qCount = (sub.quiz || []).length;
+                      const passNeeded = Math.ceil(qCount * 0.8);
                       return `
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-xl border ${sPassed ? 'border-emerald-200 bg-emerald-50/40' : sUnlocked ? 'border-slate-200 bg-white' : 'border-slate-100 bg-slate-50'}">
                           <div>
                             <div class="flex flex-wrap items-center gap-2">
-                              <span class="text-sm font-bold text-[#0B253A]">${sub.title}</span>
+                              <span class="text-sm font-bold text-[#0B253A]">${escapeHtml(sub.title)}</span>
                               ${sPassed ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">&#10003; ${sPassed.score}/${sPassed.total}</span>` : ''}
                             </div>
-                            <p class="text-xs text-slate-500 mt-0.5">Read manual notes first, then ${(sub.quiz || []).length}-item quiz (pass &ge; 4/5)</p>
+                            <p class="text-xs text-slate-500 mt-0.5">Read the study guide first, then ${qCount}-item quiz (pass &ge; ${passNeeded}/${qCount})</p>
                           </div>
                           <button ${!sUnlocked ? 'disabled' : ''} onclick="navigateTo('lesson', { subjectId: '${subjectId}', topicId: '${topic.id}', subtopicId: '${sub.id}' })" class="px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap transition ${
                             sUnlocked ? 'bg-[#0B2D45] hover:bg-[#0B3550] text-white' : 'bg-slate-200 text-slate-500 cursor-not-allowed'
@@ -692,8 +1240,8 @@
                   <!-- Topic Quiz Row -->
                   <div class="mt-4 pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div>
-                      <div class="text-xs font-bold uppercase tracking-wider text-[#0B253A]">Topic ${topic.number} Mastery Quiz</div>
-                      <p class="text-xs text-slate-500">Strictly from Topic ${topic.number} questions. Pass &ge; 80% to unlock next topic.</p>
+                      <div class="text-xs font-bold uppercase tracking-wider text-[#0B253A]">Topic ${escapeHtml(topic.number)} Mastery Quiz</div>
+                      <p class="text-xs text-slate-500">Strictly from Topic ${escapeHtml(topic.number)} questions. Pass &ge; 80% to unlock next topic.</p>
                     </div>
                     <button ${!tQuizReady ? 'disabled' : ''} onclick="openAdGate('topic', '${subjectId}', '${topic.id}')" class="px-5 py-2.5 rounded-full text-xs font-bold whitespace-nowrap transition ${
                       tPassed ? 'bg-[#2E7D5B] text-white' :
@@ -715,8 +1263,8 @@
                   <div class="ph-card p-5 border-l-4 border-l-[#1D6FD8] bg-sky-50/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div>
                       <span class="text-[11px] font-bold uppercase tracking-[0.12em] text-[#1D6FD8]">4-TOPIC CHECKPOINT</span>
-                      <h3 class="text-base font-extrabold text-[#0B253A] mt-0.5">${cp.title}</h3>
-                      <p class="text-xs text-slate-600 mt-0.5">Assembled strictly from the 4 preceding topics. Pass &ge; ${passPct}% to unlock the next block.</p>
+                      <h3 class="text-base font-extrabold text-[#0B253A] mt-0.5">${escapeHtml(cp.title)}</h3>
+                      <p class="text-xs text-slate-600 mt-0.5">Assembled strictly from the preceding topic block. Pass &ge; ${passPct}% to unlock the next block.</p>
                     </div>
                     <button ${!cpReady ? 'disabled' : ''} onclick="openAdGate('combined', '${subjectId}', '${cp.id}')" class="px-5 py-2.5 rounded-full text-xs font-bold whitespace-nowrap transition ${
                       cpPassed ? 'bg-[#2E7D5B] text-white' :
@@ -745,41 +1293,57 @@
 
       const passed = appState.passedSubtopics[sub.id];
       const quizLen = (sub.quiz || []).length;
+      const passNeeded = Math.ceil(quizLen * 0.8);
+      const readMins = estimateReadMinutes(sub.notes);
 
       return `
         <div class="max-w-3xl mx-auto space-y-5 animate-fade-in">
           <button onclick="openSubject('${activeSubjectId}')" class="text-xs sm:text-sm font-semibold text-[#1D6FD8] hover:underline">
-            &larr; Back to ${data.title}
+            &larr; Back to ${escapeHtml(data.title)}
           </button>
 
-          <article class="ph-card p-6 sm:p-9">
-            <div class="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.12em] text-[#1D6FD8] mb-2">
-              <span>${data.title}</span>
+          <article class="ph-card p-6 sm:p-10">
+            <!-- Breadcrumb & Subtle Meta Row -->
+            <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] font-bold uppercase tracking-[0.12em] text-[#1D6FD8] mb-2">
+              <span>${escapeHtml(data.title)}</span>
               <span class="text-slate-300">&middot;</span>
-              <span>Topic ${topic.number}: ${topic.title}</span>
+              <span>Topic ${escapeHtml(topic.number)}: ${escapeHtml(topic.title)}</span>
             </div>
 
-            <h1 class="text-xl sm:text-2xl font-black text-[#0B253A] tracking-tight mb-5">${sub.title}</h1>
+            <h1 class="text-2xl sm:text-[1.75rem] font-black text-[#0B253A] tracking-tight leading-snug">
+              ${escapeHtml(sub.title)}
+            </h1>
 
-            <div class="space-y-3 text-sm sm:text-base leading-relaxed text-slate-700">
-              ${(sub.notes || []).map(note => `
-                <div class="flex gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-100">
-                  <span class="text-[#1D6FD8] font-black mt-0.5">&bull;</span>
-                  <p>${note}</p>
-                </div>
-              `).join('')}
+            <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500 font-medium mt-2.5 pb-5 border-b border-slate-200/80 mb-6">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 font-semibold">Study Guide</span>
+              <span>&middot;</span>
+              <span>${readMins} min read</span>
+              <span>&middot;</span>
+              <span>${quizLen}-item practice quiz</span>
+              ${passed ? `<span>&middot;</span><span class="text-[#2E7D5B] font-semibold">&#10003; Best: ${passed.score}/${passed.total} (${passed.pct}%)</span>` : ''}
             </div>
 
-            <div class="mt-8 pt-6 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <!-- Editorial Formatted Lesson Body -->
+            <div class="editorial-body">
+              ${renderEditorialNotes(sub.notes || [])}
+            </div>
+
+            <!-- Official Verification Reminder Box (matches live site style) -->
+            <div class="editorial-reminder">
+              <strong>Official Verification Reminder:</strong> PHExam Result is an independent informational self-review website. Laws, thresholds, crop statistics, and recommended varieties can change by official issuance or advisory. Always verify final details directly with <strong>prc.gov.ph</strong>, <strong>da.gov.ph</strong>, <strong>bswm.da.gov.ph</strong>, and <strong>psa.gov.ph</strong>.
+            </div>
+
+            <!-- Quiz CTA Footer -->
+            <div class="mt-7 pt-6 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
                 <div class="text-sm font-extrabold text-[#0B253A]">Finished reading? Take the quiz.</div>
                 <p class="text-xs text-slate-500 mt-0.5">
-                  ${quizLen}-item quiz &middot; Score at least <strong>4/5 (80%)</strong> to unlock the next subtopic.
-                  ${passed ? `<span class="text-[#2E7D5B] font-semibold">Best: ${passed.score}/${passed.total}</span>` : ''}
+                  ${quizLen}-item quiz &middot; Score at least <strong>${passNeeded}/${quizLen} (80%)</strong> to unlock the next subtopic.
+                  ${passed ? `<span class="text-[#2E7D5B] font-semibold"> Best: ${passed.score}/${passed.total}</span>` : ''}
                 </p>
               </div>
               <button onclick="openAdGate('subtopic', '${activeSubjectId}', '${topic.id}', '${sub.id}')" class="px-6 py-3 rounded-full bg-[#0B2D45] hover:bg-[#0B3550] text-white text-sm font-bold shadow transition whitespace-nowrap">
-                Watch Ad to Unlock 5-Item Quiz &rarr;
+                Watch Ad to Unlock ${quizLen}-Item Quiz &rarr;
               </button>
             </div>
           </article>
@@ -788,7 +1352,7 @@
     }
 
     /* =====================================================================
-       7. AD-GATE MODAL CONTROLLER
+       8. AD-GATE MODAL CONTROLLER
        ===================================================================== */
     function openAdGate(type, subjectId, targetId, subtopicId = null) {
       pendingAdGate = { type, subjectId, targetId, subtopicId };
@@ -868,7 +1432,7 @@
     }
 
     /* =====================================================================
-       8. QUIZ ENGINE (Strict Topic/Subtopic Matching — No Cross-Mixing)
+       9. QUIZ ENGINE (Strict Topic/Subtopic Matching — No Cross-Mixing)
        ===================================================================== */
     function launchQuiz({ type, subjectId, targetId, subtopicId }) {
       const data = getSubjectData(subjectId);
@@ -883,14 +1447,13 @@
         const topic = data.topics.find(t => t.id === targetId);
         const sub = topic.subtopics.find(s => s.id === subtopicId);
         title = sub.title;
-        passPct = 80; // >= 4/5
+        passPct = 80;
         questions = (sub.quiz || []).slice();
         saveKey = sub.id;
       } else if (type === 'topic') {
         const topic = data.topics.find(t => t.id === targetId);
         title = `Topic ${topic.number} Quiz: ${topic.title}`;
         passPct = 80;
-        // Use explicit topicQuiz if populated; otherwise assemble strictly from this Topic's own subtopics
         questions = (topic.topicQuiz && topic.topicQuiz.length > 0)
           ? topic.topicQuiz.slice()
           : (topic.subtopics || []).flatMap(s => s.quiz || []);
@@ -1013,12 +1576,12 @@
                   <div class="ph-card p-5 border-l-4 ${ok ? 'border-l-[#2E7D5B]' : 'border-l-rose-500'}">
                     <div class="flex items-center justify-between text-[11px] font-bold uppercase tracking-wider mb-1">
                       <span class="${ok ? 'text-[#2E7D5B]' : 'text-rose-600'}">Q${idx + 1} &middot; ${ok ? 'Correct' : 'Incorrect'}</span>
-                      <span class="text-slate-400">${item.source || ''}</span>
+                      <span class="text-slate-400">${escapeHtml(item.source || '')}</span>
                     </div>
-                    <p class="text-sm font-bold text-[#0B253A]">${item.q}</p>
+                    <p class="text-sm font-bold text-[#0B253A]">${escapeHtml(item.q)}</p>
                     <p class="text-xs text-slate-600 mt-2">
-                      <strong>Correct Answer:</strong> ${item.choices[item.answer]}
-                      ${!ok ? ` &mdash; <span class="text-rose-600">You chose: ${item.choices[answers[idx]]}</span>` : ''}
+                      <strong>Correct Answer:</strong> ${escapeHtml(item.choices[item.answer])}
+                      ${!ok ? ` &mdash; <span class="text-rose-600">You chose: ${escapeHtml(item.choices[answers[idx]])}</span>` : ''}
                     </p>
                   </div>
                 `;
@@ -1040,7 +1603,7 @@
           <div class="ph-card p-6 sm:p-8">
             <div class="mb-5">
               <div class="flex items-center justify-between text-xs font-semibold text-slate-500 mb-1.5">
-                <span class="truncate pr-2">${title}</span>
+                <span class="truncate pr-2">${escapeHtml(title)}</span>
                 <span>${currentIndex + 1} / ${total}</span>
               </div>
               <div class="ph-progress-track">
@@ -1048,9 +1611,9 @@
               </div>
             </div>
 
-            <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">${q.source || 'Reviewer Question'}</div>
+            <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">${escapeHtml(q.source || 'Reviewer Question')}</div>
             <h2 class="text-base sm:text-xl font-extrabold text-[#0B253A] leading-snug mb-5">
-              ${currentIndex + 1}. ${q.q}
+              ${currentIndex + 1}. ${escapeHtml(q.q)}
             </h2>
 
             <div class="space-y-2.5">
@@ -1067,7 +1630,7 @@
                     }">
                       ${String.fromCharCode(65 + cIdx)}
                     </span>
-                    <span>${choice}</span>
+                    <span>${escapeHtml(choice)}</span>
                   </button>
                 `;
               }).join('')}
@@ -1088,7 +1651,7 @@
     }
 
     /* =====================================================================
-       9. PROGRESS VIEW (Export / Download / Import / Reset)
+       10. PROGRESS VIEW (Export / Download / Import / Reset)
        ===================================================================== */
     function renderProgressView() {
       const jsonStr = JSON.stringify(appState);
@@ -1125,7 +1688,7 @@
           <div class="ph-card p-6 space-y-4">
             <h2 class="text-base font-extrabold text-[#0B253A]">Export &amp; Import JSON Backup</h2>
             <p class="text-xs sm:text-sm text-slate-600">Transfer your unlocked topics and quiz scores across devices.</p>
-            <textarea id="progress-json-box" rows="3" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs font-mono text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#1D6FD8]">${jsonStr}</textarea>
+            <textarea id="progress-json-box" rows="3" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs font-mono text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#1D6FD8]">${escapeHtml(jsonStr)}</textarea>
             <div class="flex flex-wrap gap-2.5">
               <button onclick="copyProgressJson()" class="px-5 py-2.5 rounded-full bg-[#0B2D45] text-white text-xs font-bold hover:bg-[#0B3550] transition">Copy JSON</button>
               <button onclick="downloadProgressJson()" class="px-5 py-2.5 rounded-full bg-[#1D6FD8] text-white text-xs font-bold hover:bg-blue-700 transition">Download .json</button>
@@ -1138,7 +1701,7 @@
     }
 
     /* =====================================================================
-       10. CLEAN GUIDES TAB
+       11. CLEAN GUIDES TAB
        ===================================================================== */
     function renderGuidesView() {
       return `
@@ -1153,8 +1716,8 @@
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#1D6FD8]">GUIDE 01</span>
               <h3 class="text-lg font-extrabold text-[#0B253A] mt-1">Learn-First &amp; Passing Rules</h3>
               <ul class="text-sm text-slate-600 mt-3 space-y-2 list-disc pl-5">
-                <li>Read each subtopic's manual notes before taking the quiz.</li>
-                <li><strong>Subtopic Quiz:</strong> 5 items &mdash; pass <strong>&ge; 4/5 (80%)</strong> to unlock the next subtopic.</li>
+                <li>Read each subtopic's study guide before taking the quiz.</li>
+                <li><strong>Subtopic Quiz:</strong> Pass <strong>&ge; 80%</strong> (4/5 on 5-item sets) to unlock the next subtopic.</li>
                 <li><strong>Topic Quiz:</strong> Pass <strong>&ge; 80%</strong> to unlock the next Topic.</li>
                 <li><strong>4-Topic Combined Checkpoint:</strong> Pass <strong>&ge; 90%</strong> to unlock the next 4-topic block.</li>
               </ul>
@@ -1188,7 +1751,7 @@
     }
 
     /* =====================================================================
-       11. UTILITIES
+       12. UTILITIES
        ===================================================================== */
     function copyProgressJson() {
       const box = document.getElementById('progress-json-box');
