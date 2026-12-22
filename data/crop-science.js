@@ -1,7 +1,7 @@
 window.CROP_SCIENCE_DATA = {
   "id": "crop-science",
   "title": "Crop Science",
-  "subtitle": "GreenEMPIRE Licensure Examination in Agriculture Reviewer",
+  "subtitle": "Original Licensure Examination for Agriculturists (LEA) Comprehensive Study Guide",
   "totalTopics": 27,
   "totalSubtopics": 54,
   "topics": [
@@ -14,66 +14,69 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-1-1",
           "title": "I.1 Concept of Agriculture, World/PH Food Situation & State of PH Agriculture",
           "notes": [
-            "Agriculture: Systematic raising of useful plants and livestock under the management of man; broad industry engaged in food/fiber production, agricultural supplies, processing, marketing, and distribution.",
-            "World land use (150 M km²): 10% arable land, 1% permanent crops, 24% meadows & pastures, 31% forest & woodland, 34% non-vegetated.",
-            "Philippine agriculture: ~32% of total land area is agricultural land; food supply increases ~2%/year (20% area expansion, 80% technological advances).",
-            "AFMA (Republic Act 8435, signed 1997): Mandated the modernization of the country's agriculture and fisheries sector."
+            "1. Meaning and Scope of Agriculture",
+            "Agriculture is the purposeful, systematic management of useful plants and domesticated animals to produce food, feed, fiber, fuel, medicines, and industrial raw materials. Beyond on-farm cultivation and husbandry, modern agriculture encompasses an interconnected agribusiness system: input supply (seeds, fertilizers, equipment, credit), primary production, postharvest handling, processing, storage, marketing, and distribution.",
+            "2. Global Land Use and Food Security Context",
+            "Roughly 150 million km² (about 14.9 billion ha) makes up Earth's total land surface. Only a modest share (~10–11%) is arable land or permanent cropland suited to cultivation, roughly 24% is permanent meadows and pastures, ~31% is forest/woodland, and about 34% is non-vegetated (ice caps, deserts, bare rock, urban/mining areas). With global population rising past 8 billion toward ~9.7 billion by 2050, per-capita arable land continues to shrink sharply, making yield intensification per hectare—rather than endless land clearing—essential to global food security.",
+            "3. Philippine Agriculture Profile and AFMA (RA 8435)",
+            "The Philippines spans approximately 30 million hectares of total land area, of which roughly one-third to nearly 47% (depending on whether grasslands/permanent crops/alienated lands are counted in different statistical series) is devoted to agriculture. Key constraints include small fragmented landholdings, weather hazards (typhoons, El Niño/La Niña), aging farmer demographics, inadequate postharvest/cold-chain facilities, and uneven access to irrigation and credit. Historically, long-term output growth (~2%/yr) has relied mainly (~80%) on technological improvements—high-yielding varieties, irrigation, nutrition, pest control, postharvest management—rather than area expansion (~20%).",
+            "Republic Act 8435, the Agriculture and Fisheries Modernization Act (AFMA) of 1997 (signed Dec. 1997; took effect Feb. 1998; principally authored by Sen. Edgardo J. Angara), provides the policy framework to transition Philippine agriculture from resource-based to technology-based production. Its five core pillars are: (1) Food security, (2) Poverty alleviation and social equity, (3) Income enhancement and profitability, (4) Global competitiveness, and (5) Environmental sustainability."
           ],
           "quiz": [
             {
-              "q": "The people regarded now as the first agriculturists are the:",
+              "q": "In global land-use estimates, approximately what fraction of Earth's total land surface consists of arable land and permanent crops combined?",
               "choices": [
-                "American Indians",
-                "South American Indians",
-                "Cushites",
-                "Africans"
+                "About 11%",
+                "About 35%",
+                "About 55%",
+                "About 75%"
               ],
-              "answer": 2,
-              "source": "Crop Science Q14"
+              "answer": 0,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "In Asia, the early civilizations have established around a diet basically consisting of:",
+              "q": "Historically, roughly what share of annual food supply growth has come from technological improvements rather than clearing new farmland?",
               "choices": [
-                "Maize and peanuts",
-                "Sorghum and beans",
-                "Wheat and barley",
-                "Rice and beans"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q5"
-            },
-            {
-              "q": "Who is the principal author of RA # 8435 otherwise known as the Agricultural and Fisheries Modernization Act (AFMA) of 1998?",
-              "choices": [
-                "William D. Dar",
-                "Robert S. Sebastian",
-                "Senen C. Bacani",
-                "Edgardo J. Angara"
+                "10%",
+                "25%",
+                "50%",
+                "80%"
               ],
               "answer": 3,
-              "source": "Crop Science Q23"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The Philippines is an agricultural country with a land area of 30 million hectares. What percentage of this total area is agricultural land?",
+              "q": "Which Philippine law signed in 1997 mandated the modernization of the agriculture and fisheries sectors and established Strategic Agriculture and Fisheries Development Zones (SAFDZs)?",
               "choices": [
-                "50% (15,000,000 ha)",
-                "47% (14,100,000 ha)",
-                "35% (10,500,000 ha)",
-                "40% (12,000,000 ha)"
+                "RA 6657 (CARL)",
+                "RA 8435 (AFMA)",
+                "RA 7308 (Seed Industry Act)",
+                "RA 7160 (Local Government Code)"
               ],
               "answer": 1,
-              "source": "Crop Science Q24"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "One of the principles of AFMA among others is:",
+              "q": "Which of the following is NOT one of the core guiding principles of the Agriculture and Fisheries Modernization Act (RA 8435)?",
               "choices": [
-                "Exploitation of natural resources",
-                "Peace and order",
+                "Food security",
                 "Poverty alleviation and social equity",
-                "Industrialization"
+                "Global competitiveness",
+                "Mandatory monopoly ownership of farmland"
               ],
-              "answer": 2,
-              "source": "Crop Science Q42"
+              "answer": 3,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which broad definition best reflects modern agriculture as an industry?",
+              "choices": [
+                "Growing only rice and corn for home use",
+                "Input supply, farming/livestock production, processing, marketing, and distribution of plant and animal products",
+                "Collecting wild forest fruits without replanting",
+                "Subsistence fishing along municipal coastlines"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -81,65 +84,73 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-1-2",
           "title": "I.2 Concept of Crop Science, Research Centers & Crop Production as Science, Art & Business",
           "notes": [
-            "Crop Science: Observation and classification of knowledge concerning economically cultivated crops. Divided into Agronomy (field crops & soils) and Horticulture (pomology, olericulture, floriculture, nursery management, landscape gardening).",
-            "National commodity research centers: PhilRice, PCA, SRA, FIDA, NTA, PRCRTC, NARC. Specialized centers: IPB, NCPC, NPGRL, PHTRC, BIOTECH.",
-            "International research centers: IRRI (Philippines), CIMMYT (Mexico), CIP (Peru), ICRISAT (India), CIAT (Colombia), ICARDA (Syria), IITA (Nigeria), ICRAF (Kenya), AVRDC (Taiwan)."
+            "1. Crop Science and Its Two Main Branches",
+            "Crop Science is the organized study of economically cultivated plants, generating testable principles governing their growth, physiology, breeding, ecology, and management to optimize yield and quality.",
+            "• Agronomy: Focuses on extensive field crops (cereals, legumes, sugar, oil, fiber, forage/pasture crops) and soil/water management.",
+            "• Horticulture: Focuses on intensive, higher-value garden/enclosure crops. Major subdivisions include Pomology (fruits and nuts), Olericulture (vegetables), Floriculture (cutflowers, flowering pot plants, foliage), Nursery Management (propagation of planting stocks), and Landscape Architecture/Gardening (aesthetic and functional plant design).",
+            "2. Crop Production as Science, Art, and Business",
+            "• Science: Applies botany, plant physiology, genetics, soil science, chemistry, physics, entomology, plant pathology, statistics, and meteorology.",
+            "• Art: Demands skilled judgment, observation, and hands-on technique (pruning, grafting, judging soil tilth or harvest timing).",
+            "• Business: Seeks profitable, sustainable returns by balancing input costs, market demand, pricing, risk, and efficiency.",
+            "3. Key Agricultural Research Centers",
+            "• Philippine National Commodity Centers: PhilRice (rice), PCA (coconut), SRA (sugar), PhilFIDA (abaca/fiber — formerly FIDA), NTA (tobacco), PRCRTC (rootcrops — VSU, Leyte), NPRCRTC (highland rootcrops — BSU, Benguet), NARC (abaca). Specialized UPLB Centers: IPB (plant breeding), NCPC (crop protection), NPGRL (genetic resources), PHTRC (postharvest horticulture), BIOTECH (molecular biology & biotechnology).",
+            "• International CGIAR & Partner Centers: IRRI (rice — Los Baños, Philippines), CIMMYT (maize & wheat — Mexico; developed triticale, wheat × rye hybrid), CIP (potato & sweetpotato — Peru), ICRISAT (semi-arid tropics — India), CIAT (tropical agriculture — Colombia), ICARDA (dry areas — Syria/Lebanon), IITA (tropical agriculture — Nigeria), ICRAF / World Agroforestry (Kenya), WorldVeg / AVRDC (vegetables — Taiwan), Bioversity International (plant genetic resources — Italy)."
           ],
           "quiz": [
             {
-              "q": "A national agency mainly involved in producing newly bred rice varieties:",
+              "q": "Which subdivision of horticulture deals specifically with the commercial cultivation of vegetable crops?",
               "choices": [
-                "IRRI",
-                "IPB",
-                "PhilRice",
-                "NSIC"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q17"
-            },
-            {
-              "q": "A cereal crop developed in CIMMYT and is a hybrid between wheat and rye:",
-              "choices": [
-                "Barley",
-                "Rice",
-                "Wheat",
-                "Triticale"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q18"
-            },
-            {
-              "q": "As a science, crop production is very much related to:",
-              "choices": [
-                "Botany, soil science, breeding and genetics",
-                "Botany, biology, zoology",
-                "Soil science, statistics, physics",
-                "Breeding and genetics, biology, animal science"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q48"
-            },
-            {
-              "q": "The study of fruit production:",
-              "choices": [
-                "Floriculture",
-                "Olericulture",
                 "Pomology",
-                "Plantation"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q565"
-            },
-            {
-              "q": "The study of growing, arranging and marketing of flowers and foliage plants:",
-              "choices": [
                 "Olericulture",
                 "Floriculture",
-                "Silviculture",
-                "Agriculture"
+                "Silviculture"
               ],
               "answer": 1,
-              "source": "Crop Science Q578"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which international agricultural research center headquartered in Mexico developed triticale (a wheat × rye hybrid) and leads maize and wheat breeding?",
+              "choices": [
+                "IRRI",
+                "CIMMYT",
+                "CIP",
+                "ICRISAT"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "In the Philippines, which specialized UPLB institute focuses specifically on prolonging shelf life, curing, grading, and reducing losses in perishable fruits and vegetables?",
+              "choices": [
+                "IPB",
+                "PHTRC",
+                "NCPC",
+                "PRCRTC"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Why is crop production described simultaneously as a science, an art, and a business?",
+              "choices": [
+                "It relies strictly on ancient folklore without profits",
+                "It applies scientific principles, relies on skillful hands-on craft, and aims to earn economic returns",
+                "It requires university degrees only for marketing",
+                "It excludes all environmental considerations"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which national Philippine research agency has primary mandate over breeding and seed systems for lowland and upland rice?",
+              "choices": [
+                "PCA",
+                "SRA",
+                "PhilRice",
+                "NTA"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -155,65 +166,73 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-2-1",
           "title": "II.1 Systems of Classification & General Classification (Habit, Life Cycle, Reproduction)",
           "notes": [
-            "Systems: Artificial (convenience), Natural (prominent morphological structures), Phylogenetic (evolutionary status).",
-            "Growth habit: Herbs (succulent, soft self-supporting stems), Vines (no self-supporting stems), Shrubs (several main branches, <5 m), Trees (single central stem).",
-            "Life cycle: Annuals (≤1 yr), Biennials (2 yrs / 2 growing seasons), Perennials (live year to year). Special types: Parasites, Epiphytes (orchids), Saprophytes."
+            "1. Why Classify Crops and Three Classification Systems",
+            "Classification brings order to thousands of plant species, standardizes communication (scientific binomials — Genus + specific epithet — stay universal across languages unlike local common names), and groups crops with shared cultural requirements.",
+            "• Artificial System: Groups plants by single convenient traits (e.g., color, habit, culinary use).",
+            "• Natural System: Groups plants by shared prominent morphological/floral anatomy (foundation of classical taxonomy established by Carl Linnaeus).",
+            "• Phylogenetic System: Groups plants by evolutionary ancestry and genetic relationships.",
+            "• Taxonomic Hierarchy: Kingdom → Division/Phylum → Class → Order → Family (-aceae, e.g., Poaceae = grasses/Gramineae, Fabaceae = legumes/Leguminosae) → Genus → Species → Cultivar/Variety (distinct cultivated population within a species).",
+            "2. General Classification by Growth Habit, Life Cycle & Reproduction",
+            "• Growth Habit: Herbs (soft, succulent, non-woody self-supporting stems, e.g., banana pseudo-stem, pechay); Vines (non-self-supporting climbing/trailing stems—herbaceous vines or woody lianas); Shrubs (woody, multiple stems from base, typically <5 m tall, e.g., hibiscus, coffee); Trees (woody, single central trunk, typically >5 m tall, e.g., mango, coconut).",
+            "• Life Cycle: Annuals (germinate, flower, set seed, die in ≤1 year, e.g., rice, corn, squash); Biennials (vegetative growth year 1, flower/seed/die year 2 or across two seasons, e.g., carrot, cabbage, onion, celery); Perennials (persist and fruit/flower repeatedly for >2 years, e.g., asparagus, mango, cacao).",
+            "• Mode of Reproduction: Sexual (meiosis + fertilization → seeds with embryos) vs. Asexual/Vegetative (clones from stems, roots, leaves, bulbs, corms, suckers, tissue culture).",
+            "• Special Ecological Types: Parasites (extract water/nutrients from living hosts, e.g., dodder/Cuscuta, mistletoe); Epiphytes (perch on trees/surfaces for physical support without parasitizing them, e.g., many orchids, bromeliads); Saprophytes (obtain nutrition from decaying organic matter)."
           ],
           "quiz": [
             {
-              "q": "The botanical classification of agricultural crops is the grouping of plants according to morphological similarities and it was founded by this scientist:",
+              "q": "In scientific botanical nomenclature founded on Linnaeus' binomial system, which modern family name is synonymous with Leguminosae?",
               "choices": [
-                "Pasteur",
-                "Leeuwenhoek",
-                "Linnaeus",
-                "Hooke"
+                "Poaceae",
+                "Fabaceae",
+                "Solanaceae",
+                "Cucurbitaceae"
               ],
-              "answer": 2,
-              "source": "Crop Science Q1"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A group of plants within a species that are distinguished by the same or similar characteristics:",
+              "q": "Orchids growing on mango tree trunks strictly for physical support while absorbing moisture from rain and humid air are classified as:",
               "choices": [
-                "Clone",
-                "Genus",
-                "Variety",
-                "Species"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q6"
-            },
-            {
-              "q": "Plants that grow on live trees or dead trunks but do not depend on them for water and nutrients:",
-              "choices": [
+                "Obligate parasites",
+                "Saprophytes",
                 "Epiphytes",
-                "Xerophytes",
-                "Terrestrial",
-                "Bryophytes"
+                "Hydrophytes"
               ],
-              "answer": 0,
-              "source": "Crop Science Q123"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Short or low self-supporting several stemmed woody plants:",
+              "q": "How is a low, woody, self-supporting perennial plant with several main stems emerging near the base and typically staying under 5 meters tall classified?",
               "choices": [
-                "Tree",
+                "Herb",
                 "Vine",
                 "Shrub",
-                "Herb"
+                "Tree"
               ],
               "answer": 2,
-              "source": "Crop Science Q597"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A plant that germinates, matures and dies in a span of one year:",
+              "q": "Cabbage and carrot naturally complete vegetative growth in their first season and flower/produce seed in their second season after a cool/dormant period. They are:",
               "choices": [
-                "Biennial",
-                "Perennial",
-                "Annual",
-                "Permanent"
+                "Annuals",
+                "Biennials",
+                "Perennials",
+                "Ephemerals"
               ],
-              "answer": 2,
-              "source": "Crop Science Q621"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "A classification system that groups crop plants strictly according to evolutionary descent and genetic relatedness is termed:",
+              "choices": [
+                "Artificial",
+                "Phylogenetic",
+                "Culinary",
+                "Commercial"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -221,64 +240,81 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-2-2",
           "title": "II.2 Classification Based on Purpose & Special Groups",
           "notes": [
-            "Based on purpose: Cereals, Legumes, Root crops, Fiber crops, Oil crops, Sugar crops, Pasture/Forage, Beverage crops, Spices/Condiments, Latex & resins, Medicinal/poison crops, Vegetables, Fruits, Ornamentals.",
-            "Special groups: Green manure (plowed under green), Cover crop (prevents erosion/weeds), Companion crop, Trap crop (attracts pests away from main crop), Catch crop (short-season after main crop failure), Soilage (cut & fed fresh), Silage (fermented & preserved)."
+            "1. Agronomic & Horticultural Classification Based on Economic Purpose",
+            "• Cereals / Grain Crops (Poaceae): Grown for edible starchy caryopsis grains (rice, corn, wheat, sorghum, barley, oats).",
+            "• Grain Legumes / Pulses (Fabaceae): Grown for protein-rich pods/seeds; fix atmospheric N₂ via Rhizobium (mungbean, cowpea, sitao, soybean, peanut, pigeon pea).",
+            "• Root and Tuber Crops: Enlarged underground storage roots (cassava, sweet potato, arrowroot — true roots) vs. underground storage stems (white/Irish potato — stem tuber; gabi/taro — corm; ube/yam — tuber).",
+            "• Fiber Crops (textiles, cordage, sacks): Abaca, cotton, ramie, kenaf, jute, sisal, maguey.",
+            "• Oil Crops: Soybean, peanut, coconut, oil palm, sunflower, castor, sesame.",
+            "• Sugar Crops: Sugarcane (Saccharum officinarum), sugar beet.",
+            "• Pasture / Forage Crops: Grasses (Napier, Para, Guinea, Star) and legumes (ipil-ipil, Centrosema, Stylosanthes) for livestock feed.",
+            "• Beverage Crops: Coffee, cacao, tea. Spices/Condiments/Essences: Black pepper, vanilla, ginger, turmeric, citronella, ylang-ylang, annatto.",
+            "• Latex and Resins: Rubber (Hevea brasiliensis), chico, pili, papaya (papain). Medicinal/Biocidal: Lagundi, sambong, ampalaya, tobacco.",
+            "• Vegetables (by edible part): Root (carrot, radish), Leafy (pechay, lettuce, spinach), Stem (asparagus, celery), Flower (cauliflower, broccoli, squash blossom, katuray), Fruit (tomato, eggplant, okra, cucurbits). Fruits: Tree/small/nut fruits used as dessert.",
+            "• Ornamentals: Cutflowers (roses, orchids, chrysanthemum), Cut-foliage (ferns, palmera), Flowering pot plants (poinsettia), Foliage plants (begonia, philodendron), Landscape shrubs/trees, Turfgrasses (Bermuda, carabao grass).",
+            "2. Special Functional Crop Groups",
+            "• Green Manure: Grown and plowed under while green/succulent (typically at flowering) to enrich soil organic matter and nitrogen (e.g., Sesbania, mungbean, cowpea).",
+            "• Cover Crop: Dense low-growing crop protecting soil from erosion, suppressing weeds, and conserving moisture (e.g., Centrosema, Calopogonium, kudzu).",
+            "• Companion Crop: Grown alongside a main crop for mutual benefit (e.g., ipil-ipil supporting black pepper; tomato intercropped with cabbage).",
+            "• Trap Crop: Deliberately planted to lure pests away from the main economic crop so pests can be destroyed on the trap crop.",
+            "• Catch (Emergency) Crop: Fast-maturing crop planted immediately after a main crop fails (e.g., typhoon loss) to salvage residual moisture/nutrients (e.g., pechay, mustard, mungbean).",
+            "• Soilage vs. Silage: Soilage = fresh green forage cut and carried directly to animals. Silage = chopped green forage preserved anaerobically by fermentation inside a silo."
           ],
           "quiz": [
             {
-              "q": "The synonym of family Leguminoceae is:",
+              "q": "Botanically, which of the following crops is an underground modified STEM (tuber) rather than a storage root?",
               "choices": [
-                "Convolvulaceae",
-                "Fabaceae",
-                "Monocotyledonae",
-                "Pedaliaceae"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q12"
-            },
-            {
-              "q": "An example of pulse crop is:",
-              "choices": [
-                "Tomato",
-                "Cowpea",
-                "Squash",
-                "Eggplant"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q25"
-            },
-            {
-              "q": "Which is not an example of root crops?",
-              "choices": [
+                "Cassava",
                 "Sweet potato",
-                "Arrow root",
-                "Potato",
-                "Cassava"
+                "Irish (white) potato",
+                "Arrowroot"
               ],
               "answer": 2,
-              "source": "Crop Science Q28"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Crops grown to reduce soil erosion, control weeds and conserve moisture:",
+              "q": "A fast-maturing crop like pechay or mustard sown right after a typhoon destroys a farmer's main rice crop to utilize leftover moisture and fertilizer is called a:",
               "choices": [
-                "Silage crops",
-                "Cover crops",
-                "Soiling crops",
-                "Catch crops"
+                "Trap crop",
+                "Catch crop",
+                "Silage crop",
+                "Nurse crop"
               ],
               "answer": 1,
-              "source": "Crop Science Q598"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Legume crops plowed under the soil at flowering stage to increase soil productivity:",
+              "q": "Legumes such as Sesbania or cowpea plowed into the soil around flowering stage strictly to add nitrogen and organic matter are:",
               "choices": [
-                "Soiling crops",
                 "Green manure crops",
-                "Cover crops",
-                "Silage crops"
+                "Cash crops",
+                "Soilage crops",
+                "Ornamentals"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Fresh Napier grass harvested daily and fed unfermented to tethered cattle in a shed is called:",
+              "choices": [
+                "Silage",
+                "Hay",
+                "Soilage (cut-and-carry)",
+                "Trap forage"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which plant belongs to the beverage crop category?",
+              "choices": [
+                "Abaca",
+                "Cacao",
+                "Black pepper",
+                "Kenaf"
               ],
               "answer": 1,
-              "source": "Crop Science Q618"
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -294,65 +330,72 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-3-1",
           "title": "III.1 Plant Cells (Cell Wall, Cytoplasm, Nucleus) & Anatomical Regions/Tissues",
           "notes": [
-            "Plant cell has 3 main components: Cell wall (middle lamella with pectin, primary wall with cellulose microfibrils, rigid secondary wall), Cytoplasm (plasmalemma, ER, Golgi apparatus, mitochondria, plastids [chloroplast, chromoplast, leucoplast], microbodies, cytoskeleton, ribosomes, vacuole), and Nucleus.",
-            "Meristematic tissues: Apical (tips), Lateral (vascular cambium, phellogen/cork cambium), Intercalary (internodes/grasses).",
-            "Permanent tissues: Epidermis, Parenchyma (most common), Collenchyma, Sclerenchyma (fibers & sclereids), Cork. Vascular: Xylem (water/minerals upward) & Phloem (food distribution)."
+            "1. Plant Cell Components (Key Differences from Animal Cells)",
+            "Plant cells possess a rigid cell wall, chloroplasts for photosynthesis, and a large central vacuole bounded by a tonoplast—features absent in animal cells (which contain centrioles/lysosomes).",
+            "• Cell Wall (3 layers): Middle lamella (pectin matrix cementing adjacent cells together), Primary wall (flexible cellulose microfibrils formed during cell growth, traversed by plasmodesmata cytoplasmic bridges), and Secondary wall (thick, rigid, often lignified, laid down after growth ends).",
+            "• Cytoplasmic Organelles: Plasmalemma (selectively permeable plasma membrane); Endoplasmic Reticulum (Rough ER — protein synthesis/secretion via attached ribosomes; Smooth ER — lipid synthesis); Golgi Apparatus / Dictyosomes (synthesize cell-wall polysaccharides and package secretions such as nectar); Mitochondria (double membrane with cristae — site of aerobic respiration / ATP generation); Plastids (Chloroplasts — photosynthesis; Chromoplasts — yellow/orange/red carotenoid pigments attracting pollinators; Leucoplasts — colorless storage: amyloplasts = starch, elaioplasts = fats/oils, proteinoplasts/aleuroplasts = proteins); Microbodies (peroxisomes in photorespiration; glyoxysomes converting seed fats → sugars during germination); Cytoskeleton (microtubules of tubulin + microfilaments of actin driving cytoplasmic streaming/cyclosis); Ribosomes (protein synthesis); Central Vacuole (turgor pressure, stores metabolites/water-soluble anthocyanins/wastes).",
+            "• Nucleus: Houses DNA chromatin; directs protein synthesis, heredity, and cell division.",
+            "2. Plant Tissues and Tissue Systems",
+            "• Meristematic Tissues (actively dividing undifferentiated cells): Apical meristems (root/shoot tips — primary growth in length); Lateral meristems (vascular cambium producing secondary xylem/phloem and cork cambium/phellogen producing periderm — girth growth in dicots/gymnosperms); Intercalary meristems (bases of nodes/leaves in monocots/grasses enabling rapid regrowth).",
+            "• Simple Permanent Tissues: Epidermis (outer protective layer with cuticle, stomata, trichomes); Parenchyma (most abundant living thin-walled cells — photosynthesis/chlorenchyma, storage, aerenchyma gas spaces in rice, healing); Collenchyma (living, unevenly thickened primary walls — flexible support in petioles/young stems); Sclerenchyma (thick lignified walls, dead at maturity — rigid support: long fibers and cuboidal stone cells/sclereids); Cork/Phellem (suberized waterproof protective cells).",
+            "• Complex Vascular Tissues: Xylem (tracheids, vessel elements, fibers, parenchyma — conducts water and dissolved minerals UPWARD; secondary xylem = wood); Phloem (sieve-tube elements, companion cells, fibers, parenchyma — translocates sugars/photoassimilates bidirectionally from sources to sinks).",
+            "• Three Tissue Systems: Dermal (epidermis/periderm), Ground (parenchyma, collenchyma, sclerenchyma — cortex & pith), and Vascular (xylem + phloem)."
           ],
           "quiz": [
             {
-              "q": "The plant cell wall is made up chiefly of:",
+              "q": "Which pectin-rich layer cements the cell walls of two adjacent plant cells together?",
               "choices": [
-                "Glycoproteins",
-                "Cellulose",
-                "Hemicellulose",
-                "Pectins"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q280"
-            },
-            {
-              "q": "Adjacent cell walls are cemented together by means of:",
-              "choices": [
-                "Cell membrane",
+                "Secondary wall",
                 "Middle lamella",
-                "Plasma membrane",
-                "Lipid membrane"
+                "Tonoplast",
+                "Plasmalemma"
               ],
               "answer": 1,
-              "source": "Crop Science Q295"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The most common type of cell and tissue in the plant body is:",
+              "q": "Which plastid type specializes in storing starch reserves inside potato tubers and cereal endosperms?",
               "choices": [
-                "Aerenchyma",
-                "Sclerenchyma",
-                "Collenchyma",
-                "Parenchyma"
+                "Chromoplast",
+                "Amyloplast",
+                "Elaioplast",
+                "Chloroplast"
               ],
-              "answer": 3,
-              "source": "Crop Science Q161"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The part of the living cell where metabolic energy, usually in the form of ATP is produced is the:",
+              "q": "Increase in trunk diameter (secondary growth) of woody dicotyledonous fruit trees is driven chiefly by cell division in the:",
               "choices": [
-                "Mitochondrion",
-                "Ribosome",
-                "Chloroplast",
-                "Nucleus"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q355"
-            },
-            {
-              "q": "The increase in the girth of the stem of dicotyledonous plants is due to the division of a meristematic tissue called:",
-              "choices": [
-                "Protoderm",
-                "Procambium",
-                "Vascular cambium",
-                "Apical meristem"
+                "Intercalary meristem",
+                "Apical meristem",
+                "Vascular cambium and cork cambium",
+                "Root cap"
               ],
               "answer": 2,
-              "source": "Crop Science Q156"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which simple living permanent tissue has unevenly thickened primary cell walls and provides flexible support in young stems and celery petioles?",
+              "choices": [
+                "Sclerenchyma",
+                "Collenchyma",
+                "Cork (phellem)",
+                "Vessel element"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which cell type is the primary sugar-conducting element in angiosperm phloem tissue?",
+              "choices": [
+                "Tracheid",
+                "Vessel member",
+                "Sieve-tube element (assisted by companion cells)",
+                "Sclereid"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -360,66 +403,72 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-3-2",
           "title": "III.2 Plant Organs (Root, Stem, Leaf, Flower, Seed, Fruits & Parthenocarpy)",
           "notes": [
-            "Root regions: Root cap, cell division, elongation, maturation (root hairs). Types: Tap, Adventitious, Fibrous, Foliar.",
-            "Stem types: Bulb, culm, offset, rhizome, runner/stolon, sucker, tendril, tiller, tuber, corm.",
-            "Seed types: Orthodox (dries to <5% MC, cold storage), Recalcitrant (50–70% MC, killed by drying/chilling), Intermediate (coffee, papaya, citrus).",
-            "Fruits: Simple, Aggregate (strawberry), Multiple (pineapple). Fleshy (berry, hesperidium, pepo, drupe, pome) & Dry (achene, caryopsis, samara, nut, legume, capsule). Parthenocarpy: fruit without fertilization (seedless)."
+            "1. Vegetative Organs: Root, Stem, and Leaf",
+            "• Root Zones (tip upward): Root cap (protects apex; site of gravity sensing) → Zone of cell division (meristem) → Zone of elongation → Zone of maturation/differentiation (bears single-celled root hairs maximizing water/ion absorption). Endodermis contains the waxy Casparian strip forcing water through plasma membranes. Systems: Taproot (dicots), Fibrous (monocots, all adventitious), Adventitious (from non-radicle organs), Foliar.",
+            "• Stem: Bears nodes and internodes (distinguishing true stems/tubers/rhizomes/corms from roots!), buds, and leaves. Modified stems: Bulb (short vertical axis + fleshy scales — onion, garlic), Corm (swollen solid vertical stem — gabi/taro, gladiolus), Rhizome (horizontal underground — ginger, banana), Tuber (swollen tip of underground stolon with 'eyes'/buds — white potato), Stolon/Runner (horizontal aboveground — strawberry, Bermuda grass), Culm (jointed hollow grass stem), Sucker, Offset, Tendril, Tiller.",
+            "• Leaf: Leaf base, petiole (stalk), lamina (blade). Venation: Reticulate/netted (dicots) vs. Parallel (monocots). Bulliform cells in monocot epidermis roll leaves under drought to curb transpiration; lenticels allow gas exchange on woody stems.",
+            "2. Reproductive Organs: Flower, Seed, and Fruit",
+            "• Flower Whorls: Calyx (sepals), Corolla (petals), Androecium (stamens — filament + anther), Gynoecium/Pistil (stigma, style, ovary containing ovules). Complete = all 4 whorls; Incomplete = missing ≥1 whorl. Perfect = both stamen and pistil (bisexual); Imperfect = unisexual (staminate or pistillate).",
+            "• Seed (ripened ovule): Seed coat (testa), hilum (attachment scar), micropyle (water-entry pore), embryo (plumule/shoot, hypocotyl, radicle/root, cotyledons), and endosperm (double fertilization in angiosperms: sperm + egg → zygote [2n]; sperm + 2 polar nuclei → endosperm [3n]).",
+            "• Seed Storage Behavior: Orthodox (dries to <5% MC, survives freezing/cool dry storage — rice, corn, beans); Recalcitrant (shed moist at 50–70% MC, killed by drying below 12–30% or chilling <10–15°C — mango, rambutan, jackfruit, cacao, lanzones); Intermediate (survives ~10–12% MC, cold-sensitive <10°C — coffee, papaya, citrus, oil palm).",
+            "• Fruit (ripened ovary) Types: Simple (one ovary: Fleshy — Berry [tomato, banana, pepper], Hesperidium [citrus, leathery rind], Pepo [squash, watermelon, hard rind], Drupe [mango, coconut — stony endocarp], Pome [apple, pear]; Dry Indehiscent — Achene [sunflower], Caryopsis [rice/corn, fused seed coat & pericarp], Samara [winged — narra], Nut [hard shell]; Dry Dehiscent — Legume/pod [bean, peanut botanically], Follicle, Capsule [okra, cotton], Silique [mustard]). Aggregate (many ovaries in ONE flower — strawberry, atis). Multiple (many flowers in an inflorescence — pineapple, jackfruit).",
+            "• Parthenocarpy: Development of seedless fruit without fertilization (Stimulative = pollination triggers growth, e.g., banana; Vegetative = no pollination needed, e.g., cucumber, navel orange, pineapple)."
           ],
           "quiz": [
             {
-              "q": "Root hairs are uncutinized epidermal appendages located at the:",
+              "q": "In which longitudinal zone of a growing root tip do epidermal cells differentiate into water-absorbing root hairs?",
               "choices": [
-                "Cell division region",
-                "Meristem region",
-                "Cell maturation region",
-                "Cell elongation region"
+                "Root cap",
+                "Zone of cell division",
+                "Zone of elongation",
+                "Zone of maturation"
               ],
-              "answer": 2,
-              "source": "Crop Science Q125"
+              "answer": 3,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A flower that bears both reproductive structures, the pistil and stamen, is called:",
+              "q": "Which botanical trait clearly confirms that a white potato tuber is a modified underground stem rather than a storage root?",
               "choices": [
-                "Complete",
-                "Perfect",
-                "Determinate",
-                "Essential flower"
+                "High starch content",
+                "Presence of nodes (eyes) and axillary buds",
+                "Growth beneath the soil surface",
+                "Brown outer skin color"
               ],
               "answer": 1,
-              "source": "Crop Science Q158"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Mangifera indica L., our national fruit, is what type of fleshy fruit?",
+              "q": "Which fruit classification accurately describes pineapple (derived from fused ovaries of many flowers along an inflorescence) and mango (fleshy mesocarp with single stony pit)?",
               "choices": [
-                "Fibrous drupe",
-                "Berry",
-                "Fleshy drupe",
-                "Pepo"
+                "Aggregate and Berry",
+                "Multiple and Drupe",
+                "Simple and Pepo",
+                "Capsule and Caryopsis"
               ],
-              "answer": 2,
-              "source": "Crop Science Q155"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Some fruits develop even without pollination and fertilization. Such phenomenon, which produces seedless fruits is called:",
+              "q": "Seeds of rambutan, jackfruit, and cacao die if dried below ~20–30% moisture or chilled below 10°C. They belong to which storage class?",
               "choices": [
+                "Orthodox",
+                "Recalcitrant",
+                "Intermediate",
+                "Dormant dry"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Formation of seedless fruits in the absence of fertilization is called:",
+              "choices": [
+                "Apomixis",
                 "Parthenocarpy",
-                "Apocarpy",
-                "Polyploidy",
-                "Apomixis"
+                "Double fertilization",
+                "Stratification"
               ],
-              "answer": 0,
-              "source": "Crop Science Q405"
-            },
-            {
-              "q": "The pineapple fruit is derived from several ovaries of several flowers, hence it is referred to as:",
-              "choices": [
-                "Aggregate fruit",
-                "Fused fruit",
-                "Multiple fruit",
-                "Simple fruit"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q543"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -435,64 +484,71 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-4-1",
           "title": "IV.1 Photosynthesis (Light/Dark Reactions & C3, C4, CAM Pathways)",
           "notes": [
-            "Photosynthesis: 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O. Occurs in chloroplasts (granum/thylakoids for light reaction producing ATP & NADPH; stroma for dark reaction).",
-            "C3 (Calvin-Benson): RuBP acceptor, first stable product 3-PGA (rice, wheat, soybean). C4 (Hatch-Slack): Kranz anatomy, PEP acceptor, first product OAA (corn, sugarcane). CAM: Stomata open at night (pineapple, cacti)."
+            "1. Overall Equation, Site & Pigments",
+            "Photosynthesis converts solar energy into chemical energy inside chloroplasts: 6CO₂ + 12H₂O (+ light, chlorophyll) → C₆H₁₂O₆ + 6O₂ + 6H₂O. Crucially, the O₂ released comes from photolysis (splitting) of H₂O—not CO₂. Chlorophyll a and b (~3:1 ratio in higher plants; Mg atom centered in a porphyrin ring) absorb strongly in blue and red wavelengths and reflect green light (lowest absorption); carotenoids serve as accessory pigments shielding chlorophyll from photo-oxidation.",
+            "2. Two Phases of Photosynthesis",
+            "• Light-Dependent (Photochemical) Phase — Thylakoid membranes (grana): Photosystems II (P680) and I (P700) split H₂O, release O₂, and generate ATP and NADPH (non-cyclic photophosphorylation produces both ATP & NADPH; cyclic around PSI produces ATP only).",
+            "• Light-Independent (Dark / Biochemical / Calvin–Benson) Phase — Stroma: Uses ATP (3 per CO₂) and NADPH (2 per CO₂) to fix CO₂ into triose sugars via RuBisCO.",
+            "3. Comparison of C₃, C₄, and CAM Carbon-Fixation Pathways",
+            "• C₃ Pathway (Calvin–Benson): One cell type (no Kranz anatomy). CO₂ acceptor: RuBP (5-C). First stable product: 3-PGA (3-C). High photorespiration; light-saturates early (~1/5 full sunlight); lower water-use efficiency (WUE). Examples: rice, wheat, soybean, potato, tomato, mango.",
+            "• C₄ Pathway (Hatch–Slack): Spatial separation between mesophyll and bundle-sheath cells (Kranz anatomy). Initial CO₂ acceptor in mesophyll: PEP (3-C, via PEP carboxylase — no O₂ affinity!). First product: OAA (4-C) → malate/aspartate → decarboxylated in bundle sheath to feed Calvin cycle. Low photorespiration, high WUE, very productive in hot/bright climates. Examples: corn/maize, sugarcane, sorghum, amaranth.",
+            "• CAM Pathway (Crassulacean Acid Metabolism): Temporal separation in the same cell. Stomata OPEN AT NIGHT (cool, low transpiration) to fix CO₂ via PEP carboxylase into malic acid stored in vacuoles; stomata CLOSE BY DAY while malic acid releases CO₂ to the Calvin cycle. Highest WUE; slowest growth. Examples: pineapple, cacti, agave, many orchids."
           ],
           "quiz": [
             {
-              "q": "The chlorophyll is commonly found in:",
+              "q": "During the light-dependent reactions of photosynthesis, the oxygen gas (O₂) released to the atmosphere originates directly from:",
               "choices": [
-                "Vascular bundles",
-                "Stomata",
-                "Mesophyll cells",
-                "Mitochondria"
+                "Carbon dioxide (CO₂)",
+                "Glucose breakdown",
+                "Photolysis (splitting) of water (H₂O)",
+                "Reduction of nitrate"
               ],
               "answer": 2,
-              "source": "Crop Science Q49"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Light absorption by the leaf is lowest in:",
+              "q": "Which wavelengths of visible light are MOST efficiently absorbed by chlorophyll pigments, and which color is absorbed the LEAST?",
               "choices": [
-                "Red",
-                "Blue",
-                "Yellow",
-                "Green"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q50"
-            },
-            {
-              "q": "The Kranz anatomy is found in the leaves of:",
-              "choices": [
-                "C3 plants",
-                "C4 plants",
-                "CAM plants",
-                "Rice plants"
+                "Absorbs green; reflects red/blue",
+                "Absorbs red & blue; reflects green",
+                "Absorbs yellow only; reflects violet",
+                "Absorbs infrared only; reflects blue"
               ],
               "answer": 1,
-              "source": "Crop Science Q73"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The products of the light reaction phase of photosynthesis are:",
+              "q": "Which distinctive anatomical feature surrounds vascular bundles in C₄ plants such as maize and sugarcane to concentrate CO₂ around RuBisCO?",
               "choices": [
-                "O₂ and ATP",
-                "CH₂O and NADPH",
-                "ATP and NADH",
-                "ATP and NADPH"
+                "Aerenchyma rings",
+                "Kranz anatomy (bundle-sheath chloroplasts)",
+                "Bulliform cells",
+                "Casparian strip"
               ],
-              "answer": 3,
-              "source": "Crop Science Q246"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Rice is classified as C3 species because its first stable product of photosynthesis is a 3-carbon acid known as:",
+              "q": "How do CAM plants such as pineapple minimize water loss in hot, dry environments?",
               "choices": [
-                "Pyruvic acid",
-                "Oxaloacetic acid",
-                "3-phosphoglyceric acid",
-                "Phosphoric acid"
+                "They keep stomata open exclusively at night to store CO₂ as malic acid and close them during the day",
+                "They abandon chlorophyll altogether",
+                "They fix nitrogen instead of carbon",
+                "They possess no leaf cuticle"
               ],
-              "answer": 2,
-              "source": "Crop Science Q250"
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "What are the two essential energy-carrying products produced by the light reaction phase and consumed by the Calvin cycle?",
+              "choices": [
+                "O₂ and starch",
+                "ATP and NADPH",
+                "Pyruvate and NADH",
+                "Malic acid and ADP"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -500,65 +556,74 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-4-2",
           "title": "IV.2 Respiration, Transpiration, Translocation & Assimilation",
           "notes": [
-            "Respiration stages: Glycolysis (cytoplasm, glucose → 2 pyruvic acid, net 2 ATP), Krebs Cycle (mitochondrial matrix, 6 NADH, 2 FADH₂, 2 ATP), Electron Transport System (inner mitochondrial membrane).",
-            "Transpiration ('necessary evil'): Cuticular (5–10%), Lenticular, Stomatal (~90%).",
-            "Translocation: Long-distance transport of sucrose from sources to sinks via phloem (symplastic) and water/solutes via xylem (apoplastic). Assimilation: utilizing photoassimilates for growth."
+            "1. Cellular Respiration",
+            "Enzymatic breakdown of organic substrates (glucose) to release usable metabolic energy (ATP): C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + Energy. Three stages:",
+            "• Glycolysis (Cytosol; anaerobic-capable): 6-C glucose → two 3-C pyruvic acids; net 2 ATP + 2 NADH.",
+            "• Krebs / Citric Acid Cycle (Mitochondrial matrix): Pyruvate converts to Acetyl-CoA (linking step) then oxidizes to CO₂; yields 2 ATP, 6 NADH, 2 FADH₂ per glucose.",
+            "• Electron Transport Chain / Oxidative Phosphorylation (Inner mitochondrial membrane / cristae): Oxidizes NADH/FADH₂ with O₂ as final electron acceptor to generate bulk ATP (~30–36 total net ATP/glucose).",
+            "• Respiratory Quotient (RQ = CO₂ evolved / O₂ consumed): RQ ≈ 1.0 for carbohydrates (glucose); RQ < 1.0 (~0.7) for fats/lipids/proteins; RQ > 1.0 under anaerobic fermentation or organic-acid oxidation.",
+            "2. Transpiration ('Necessary Evil')",
+            "Loss of water vapor from aerial plant surfaces (~539 cal/g heat of vaporization cools leaves). Types: Stomatal (~90% of total water loss), Cuticular (5–10%, through waxy epidermis), and Lenticular (bark pores/fruits). Drives ascent of xylem sap, distributes minerals, and maintains leaf cooling and turgor—yet causes drought stress when soil water runs low. Raised by high temp, low RH, wind, high light; reduced by high CO₂ (closes stomata) and ABA.",
+            "3. Translocation and Assimilation",
+            "• Xylem (Apoplastic, dead conduits): Upward unidirectional movement of water and minerals via transpiration pull (cohesion–tension theory).",
+            "• Phloem (Symplastic, living sieve tubes): Bidirectional long-distance movement of sucrose (primary translocated sugar; aided by boron) from sources (net exporters like mature leaves) to sinks (net importers like roots, young shoots, developing flowers, fruits, tubers).",
+            "• Assimilation & Partitioning: Incorporating translocated photoassimilates into structural biomass and storage reserves. Controlled by sink strength (size × activity), source-to-sink proximity, growth stage (vegetative vs. reproductive dominance), and vascular connections."
           ],
           "quiz": [
             {
-              "q": "The Krebs cycle takes place in the:",
+              "q": "In which cellular compartment does the Krebs (citric acid) cycle take place in higher plants?",
               "choices": [
-                "Chloroplast",
-                "Mitochondrion",
-                "Vacuole",
-                "Peroxisome"
+                "Chloroplast stroma",
+                "Mitochondrial matrix",
+                "Cytosol",
+                "Central vacuole"
               ],
               "answer": 1,
-              "source": "Crop Science Q254"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "In glycolysis, glucose is converted to:",
+              "q": "A measured Respiratory Quotient (RQ = CO₂ / O₂) equal to approximately 1.0 indicates that the plant tissue is aerobically respiring:",
               "choices": [
-                "Phosphoglyceric acid",
-                "Succinic acid",
-                "Pyruvic acid",
-                "Malic acid"
+                "Pure lipids/fats",
+                "Carbohydrates such as glucose",
+                "Anaerobic alcohol only",
+                "Mineral salts"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Roughly what percentage of total transpirational water loss in typical leafy crops exits through the stomatal pores?",
+              "choices": [
+                "10%",
+                "25%",
+                "50%",
+                "90%"
+              ],
+              "answer": 3,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "In what primary soluble carbohydrate form are photosynthates translocated long-distance through phloem sieve tubes from source leaves to sink fruits?",
+              "choices": [
+                "Cellulose",
+                "Starch granules",
+                "Sucrose",
+                "Lignin"
               ],
               "answer": 2,
-              "source": "Crop Science Q534"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The loss of water from the plant's leaves in the form of water vapor:",
+              "q": "Which plant tissue transports dissolved inorganic minerals upward from roots driven primarily by transpirational pull?",
               "choices": [
-                "Evaporation",
-                "Drainage",
-                "Transpiration",
-                "Seepage"
+                "Phloem",
+                "Xylem",
+                "Collenchyma",
+                "Cortex parenchyma"
               ],
-              "answer": 2,
-              "source": "Crop Science Q611"
-            },
-            {
-              "q": "Assimilates are translocated via the:",
-              "choices": [
-                "Xylem tissue",
-                "Kranz anatomy",
-                "Phloem tissue",
-                "Epidermis"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q298"
-            },
-            {
-              "q": "An RQ value equal to 1 means:",
-              "choices": [
-                "Glucose is being respired",
-                "Fats is being respired",
-                "Anaerobic respiration is taking place",
-                "Aerobic respiration is involved"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q75"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -574,65 +639,72 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-5-1",
           "title": "V.1 Growth, Differentiation, Organization, Correlation & Plant Movements",
           "notes": [
-            "Growth: Irreversible increase in size, weight, or mass. Development includes growth, differentiation, and organization.",
-            "3 steps in plant movement: Perception, Transduction, Response.",
-            "Tropic movements (directional): Phototropism (light), Gravitropism (gravity), Solar tracking. Nastic movements (non-directional): Hyponasty, Epinasty, Nyctinasty, Hydronasty, Thigmonasty, Seismonasty."
+            "1. Growth, Differentiation, Organization & Senescence",
+            "• Growth: Irreversible increase in size, volume, dry weight, or mass (distinct from temporary swelling by water imbibition).",
+            "• Differentiation: Selective gene expression transforming meristematic derivatives into specialized cell types (xylem, guard cells, fibers).",
+            "• Organization / Morphogenesis: Spatial integration of differentiated tissues into coordinated organs and whole-plant form.",
+            "• Correlation: 'Division of labor' and hormonal/nutritional signaling by which one organ regulates growth in another (e.g., apical bud suppressing lateral buds).",
+            "• Senescence: Controlled, genetically programmed deteriorative process ending the functional life of a leaf, fruit, or entire plant (chlorophyll breaks down, nutrients remobilize).",
+            "2. Plant Movements: Three Steps & Two Categories",
+            "Steps: (1) Perception (receptor detects stimulus, e.g., phytochrome, phototropin, statoliths) → (2) Transduction (biochemical/hormonal/turgor signal) → (3) Response (growth curvature or turgor movement).",
+            "• Tropic Movements (Directional — direction of stimulus dictates direction of bending): Phototropism (toward/away from light, auxin-mediated), Gravitropism/Geotropism (roots positive/down, shoots negative/up), Thigmotropism (tendril coiling on touch in cucurbits/bitter gourd), Hydrotropism (roots toward moisture), Heliotropism (solar tracking).",
+            "• Nastic Movements (Non-directional — direction fixed by organ anatomy/turgor, independent of stimulus direction): Hyponasty (upward curling), Epinasty (downward curling, often ethylene-induced), Nyctinasty ('sleep movements' of legume/prayer-plant leaflets on daily dark/light rhythms via pulvinus motor cells), Hydronasty (leaf rolling in drought via bulliform cells), Seismonasty/Thigmonasty (rapid leaflet collapse in Mimosa pudica upon shaking/touch)."
           ],
           "quiz": [
             {
-              "q": "Growth in plant usually takes place in growth points such as:",
+              "q": "Unlike temporary swelling of a dry bean seed soaked in water, true biological plant growth is defined as an:",
               "choices": [
-                "Flowers",
-                "Stems",
-                "Meristem",
-                "Branch"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q100"
-            },
-            {
-              "q": "The mechanism in which plant growth is governed by some kind of 'division of labor' among cells and different plant parts is called:",
-              "choices": [
-                "Genome",
-                "Correlation mechanism",
-                "Endogenous growth rhythm",
-                "Exogenous growth rhythm"
+                "Reversible rise in turgor pressure",
+                "Irreversible increase in size, mass, or dry weight",
+                "Annual shedding of bark",
+                "Movement of chloroplasts in green leaves"
               ],
               "answer": 1,
-              "source": "Crop Science Q101"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The growth response of plants to the direction of light is called:",
-              "choices": [
-                "Geotropism",
-                "Phototropism",
-                "Thigmotropism",
-                "Epinasty"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q128"
-            },
-            {
-              "q": "The growth response of plant to touch that is best exemplified by the coiling of tendrils in Cucurbits:",
-              "choices": [
-                "Thermotropism",
-                "Seismonasty",
-                "Thigmotropism",
-                "Thigmomorphogenesis"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q395"
-            },
-            {
-              "q": "A variation movement caused by daily rhythms of light and dark resulting from changes in the turgor of motor cells in the pulvinus:",
+              "q": "Which term describes directional coiling of squash or ampalaya tendrils around a trellis wire in response to physical contact?",
               "choices": [
                 "Nyctinasty",
-                "Thermonasty",
-                "Seismonasty",
-                "Circumnutation"
+                "Thigmotropism",
+                "Epinasty",
+                "Phototropism"
               ],
-              "answer": 0,
-              "source": "Crop Science Q412"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "The nightly folding of tamarind or makahiya (Mimosa) leaflets driven by rhythmic turgor changes in pulvinus motor cells is classified as:",
+              "choices": [
+                "Gravitropism",
+                "Nyctinasty",
+                "Phototropism",
+                "Chemotropism"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which ordered sequence correctly represents the three fundamental stages in any plant movement response?",
+              "choices": [
+                "Response → Perception → Transduction",
+                "Perception → Transduction → Response",
+                "Transduction → Response → Dormancy",
+                "Growth → Osmosis → Abscission"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "What distinguishes a nastic movement from a tropic movement?",
+              "choices": [
+                "Nastic movements occur only in aquatic plants",
+                "The direction of a nastic movement is predetermined by organ structure rather than the direction of the stimulus",
+                "Nastic movements never involve hormones or turgor",
+                "Tropic movements happen strictly at night"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -640,64 +712,69 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-5-2",
           "title": "V.2 Endogenous Rhythms & Crop Adaptation",
           "notes": [
-            "Endogenous rhythms: Annual (every year), Lunar (new moon), Circadian (every 24 hours).",
-            "Crop adaptation: Morphological (pneumatophores, aerenchyma cells in rice), Physiological (daytime stomatal closure in CAM, leaf abscission), Biochemical (proline, ABA, osmolytes under moisture stress)."
+            "1. Endogenous (Biological Clock) Rhythms",
+            "Self-sustaining internal oscillations that persist even under constant conditions: Circadian (~24-hour cycles, e.g., stomatal opening, sleep movements), Lunar (~29.5-day tidal/monthly rhythms), and Annual/Circannual (yearly dormancy/flowering cycles).",
+            "2. Indeterminate Growth & Three Modes of Crop Adaptation",
+            "Unlike most animals (determinate), plants exhibit indeterminate growth because persistent meristems continually generate new organs throughout life. Crop adaptation refers to a species' heritable or plastic ability to thrive in a given environment:",
+            "• Morphological Adaptation: Structural modifications—e.g., aerenchyma gas-channel tissues in lowland rice roots delivering O₂ into flooded mud; pneumatophores ('breathing roots') in mangroves; deep taproots or waxy cuticles/spines in desert xerophytes; bulliform cells rolling grass leaves.",
+            "• Physiological Adaptation: Functional adjustments—e.g., daytime stomatal closure in CAM bromeliads/pineapple, drought-induced leaf abscission in deciduous trees (sineguelas), adjusting light compensation points.",
+            "• Biochemical Adaptation: Protective metabolites—e.g., accumulating proline, glycine betaine, sugars (osmolytes maintaining cell turgor), antioxidants, and abscisic acid (ABA) signaling stomatal closure under moisture stress."
           ],
           "quiz": [
             {
-              "q": "The special cells that allow rice plants to adjust to varying levels of O₂ in the growth medium are called:",
+              "q": "Which specialized gas-channel tissue allows submerged lowland rice roots to transport atmospheric oxygen down through waterlogged anaerobic soil?",
               "choices": [
+                "Sclerenchyma fibers",
                 "Aerenchyma cells",
-                "Bulliform cells",
-                "Phytochrome cells",
-                "Chloroplast cells"
+                "Phellem cork",
+                "Collenchyma strands"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Accumulation of proline and other compatible osmolytes during drought to preserve cellular turgor represents which category of crop adaptation?",
+              "choices": [
+                "Morphological",
+                "Biochemical",
+                "Mechanical",
+                "Anatomical"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "An internal oscillation that repeats roughly every 24 hours—such as daily leaf elevation and stomatal rhythms—is termed a:",
+              "choices": [
+                "Lunar rhythm",
+                "Circadian rhythm",
+                "Annual rhythm",
+                "Biennial cycle"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Deciduous tropical trees such as sineguelas shedding all leaves during peak dry months to reduce water loss exemplify:",
+              "choices": [
+                "Physiological adaptation",
+                "Foliar parasitism",
+                "Circumnutation",
+                "Mutation breeding"
               ],
               "answer": 0,
-              "source": "Crop Science Q129"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "In contrast to animals, plants generally undergo indeterminate or unlimited growth primarily because:",
+              "q": "Why do plants generally retain the ability to produce new leaves, roots, and branches throughout their lifespan (indeterminate growth)?",
               "choices": [
-                "They produce substances such as hormones",
-                "They possess meristematic tissues that continually produce new cells",
-                "Their cells persist throughout life",
-                "Their cells continually enlarge"
+                "Their cells never lose chlorophyll",
+                "They retain actively dividing meristematic tissues at shoot/root apices and cambia",
+                "They lack a cell wall",
+                "They do not respire"
               ],
               "answer": 1,
-              "source": "Crop Science Q358"
-            },
-            {
-              "q": "The bending or curvature of an organ caused by differential growth when the adaxial upper side grows more rapidly than the abaxial side:",
-              "choices": [
-                "Hyponasty",
-                "Thigmonasty",
-                "Epinasty",
-                "Thermonasty"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q413"
-            },
-            {
-              "q": "The ability of a certain crop to fit or acclimatize into a given environment:",
-              "choices": [
-                "Crop characterization",
-                "Crop adaptation",
-                "Crop selection",
-                "Crop improvement"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q524"
-            },
-            {
-              "q": "The deteriorative process that ends the functional life of an organism or organ is called:",
-              "choices": [
-                "Deterioration",
-                "Senility",
-                "Senescence",
-                "Disease"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q562"
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -713,65 +790,67 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-6-1",
           "title": "VI.1 Phytohormones: Auxin, Gibberellic Acid (GA) & Cytokinin (CK)",
           "notes": [
-            "Auxin (IAA, synthesized from tryptophan): Cell elongation, apical dominance, root initiation in cuttings, tropic bending, parthenocarpy, herbicides (2,4-D).",
-            "Gibberellic Acid (GA): Stem elongation (reverses dwarfism, foolish seedling), bolting in long-day plants, seed germination (α-amylase), induces maleness.",
-            "Cytokinin (CK, e.g. zeatin): Cell division, releases lateral buds from apical dominance, delays leaf senescence."
+            "1. Nature of Plant Growth Regulators (PGRs) / Phytohormones",
+            "Endogenous organic signaling molecules active at tiny concentrations (often <2 µM), synthesized in specific sites and translocated to target tissues where they promote, inhibit, or modify physiological processes. Typically promotive at low doses and inhibitory at high doses.",
+            "• Auxin (IAA — indole-3-acetic acid; precursor: tryptophan): Synthesized in shoot apices/young leaves; moves polarly (basipetally in stems). Roles: cell elongation/acid-growth wall loosening, apical dominance (suppresses lateral buds), adventitious root initiation on cuttings, phototropism/gravitropism bending, delays leaf/fruit abscission, fruit set/parthenocarpy, synthetic auxins (2,4-D, NAA, IBA) used as rooting hormones or broadleaf herbicides.",
+            "• Gibberellins / Gibberellic Acid (GA; precursor: mevalonic acid): Moves non-polarly via phloem/xylem. Roles: dramatic stem/internode elongation (reverses genetic dwarfism; discovered via Gibberella fujikuroi 'foolish seedling'/bakanae disease in rice), bolting in long-day/rosette plants, stimulates α-amylase synthesis in germinating cereal grains, breaks seed/bud dormancy, enlarges seedless grapes, promotes maleness in cucurbits.",
+            "• Cytokinins (CK, e.g., zeatin; derived from adenine): Synthesized chiefly in root apical meristems, carried upward via xylem. Roles: promotes cell division (cytokinesis), releases lateral buds from apical dominance (antagonistic to auxin), delays leaf senescence (Richmond–Lang effect), stimulates shoot formation in tissue culture (high CK:auxin ratio → shoots; high auxin:CK → roots), promotes chloroplast maturation."
           ],
           "quiz": [
             {
-              "q": "Apical dominance is a phenomenon wherein lateral buds are dormant in the presence of terminal buds; it is effected by:",
+              "q": "From which amino acid precursor is naturally occurring indole-3-acetic acid (IAA / auxin) primarily synthesized?",
               "choices": [
-                "Ethylene",
+                "Methionine",
+                "Tryptophan",
+                "Leucine",
+                "Proline"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which phytohormone class is responsible for apical dominance, rooting of stem cuttings, and phototropic curvature?",
+              "choices": [
+                "Cytokinins",
+                "Gibberellins",
                 "Auxins",
+                "Ethylene"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Excessive stem elongation seen in rice bakanae ('foolish seedling') disease caused by Gibberella fujikuroi is triggered by:",
+              "choices": [
+                "Abscisic acid",
+                "Ethylene",
                 "Gibberellins",
                 "Cytokinins"
               ],
-              "answer": 1,
-              "source": "Crop Science Q341"
-            },
-            {
-              "q": "Geotropism is response of plants to gravity. This is an effect of growth hormone called:",
-              "choices": [
-                "Auxin",
-                "Cytokinins",
-                "Gibberellins",
-                "Ethylene"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q365"
-            },
-            {
-              "q": "The foolish seedling growth is associated with what kind of growth hormone?",
-              "choices": [
-                "Auxins",
-                "Gibberellins",
-                "Cytokinins",
-                "Ethylene"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q380"
-            },
-            {
-              "q": "Senescence is effected by ethylene but prevented by:",
-              "choices": [
-                "Auxin",
-                "Stops",
-                "Cytokinins",
-                "Prevents ripening"
-              ],
               "answer": 2,
-              "source": "Crop Science Q370"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Group of plant hormones that induces cell elongation and cell division:",
+              "q": "In plant tissue culture, combining a HIGH cytokinin-to-auxin ratio typically stimulates callus to regenerate:",
               "choices": [
-                "Gibberellins",
-                "Vitamins",
-                "Growth regulator",
-                "Trace elements"
+                "Roots only",
+                "Shoots",
+                "Dormant seeds",
+                "Dead cork cells"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which hormone counteracts leaf yellowing and delays senescence, acting oppositely to ethylene?",
+              "choices": [
+                "Cytokinin",
+                "Abscisic acid",
+                "Auxin herbicides",
+                "Jasmonate"
               ],
               "answer": 0,
-              "source": "Crop Science Q567"
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -779,64 +858,64 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-6-2",
           "title": "VI.2 Phytohormones: Ethylene & Abscisic Acid (ABA)",
           "notes": [
-            "Ethylene: Only gaseous phytohormone (synthesized from methionine). Ripening of climacteric fruits, epinasty, flowering in pineapple/mango smudging, senescence, leaf/fruit abscission, femaleness.",
-            "Abscisic Acid (ABA): Stress hormone. Enhances stomatal closure during water stress, counteracts GA on α-amylase, induces/maintains seed & bud dormancy."
+            "• Ethylene (C₂H₄ — precursor: methionine): The ONLY gaseous phytohormone, diffusing freely through air spaces and tissues. Roles: triggers ripening of climacteric fruits (banana, mango, tomato, papaya), stimulates flowering in pineapple/bromeliads and mango smudging (smoke generates ethylene), induces epinasty (downward leaf bending), promotes leaf/flower/fruit abscission and senescence, promotes femaleness in cucurbits, enhances latex flow in rubber (Ethrel/ethephon), triggers triple response in dark-grown seedlings.",
+            "• Abscisic Acid (ABA — precursor: mevalonic acid / carotenoids): The plant 'stress hormone', synthesized in mature leaves/roots under drought and transported via phloem/xylem. Roles: triggers rapid stomatal closure during water stress (K⁺ efflux from guard cells), induces and maintains seed and bud dormancy (blocks precocious viviparous germination), antagonizes GA by inhibiting α-amylase in cereal aleurone layers, promotes seed storage-protein accumulation."
           ],
           "quiz": [
             {
-              "q": "Smudging of mango trees induces flowering due to the production of this hormone:",
+              "q": "Which plant hormone uniquely exists as a gas at normal ambient temperatures and is synthesized from methionine?",
               "choices": [
-                "Cytokinin",
-                "Gibberellin",
+                "Abscisic acid",
+                "Zeatin",
                 "Ethylene",
-                "Naphthalene"
+                "Gibberellic acid"
               ],
               "answer": 2,
-              "source": "Crop Science Q19"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "This phytohormone is also referred to as ripening hormone:",
+              "q": "Traditional smudging beneath mango tree canopies and applying calcium carbide (kalburo) to pineapple induce flowering primarily through:",
               "choices": [
-                "IAA",
-                "Gibberellin",
-                "Cytokinin",
-                "Ethylene"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q127"
-            },
-            {
-              "q": "Stomatal closure is not only due to deficiency of turgor pressure but also due to the action of hormones. It is effected by:",
-              "choices": [
-                "Ethylene",
-                "Cytokinins",
-                "Gibberellins",
-                "Abscisic acid"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q361"
-            },
-            {
-              "q": "When a plant experiences water stress, it conserves water by closing the stomata. This is effected by this plant hormone:",
-              "choices": [
-                "Ethylene",
-                "Abscisic acid",
-                "Cytokinin",
-                "Auxin"
+                "Auxin leaching",
+                "Ethylene action",
+                "ABA accumulation",
+                "Cytokinin synthesis"
               ],
               "answer": 1,
-              "source": "Crop Science Q644"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Any organic substance which at low concentrations promotes, inhibits or modifies growth:",
+              "q": "During severe soil drying, which hormone signals guard cells to lose turgor and CLOSE stomata rapidly to conserve water?",
               "choices": [
-                "Hormone",
-                "Enhancer",
-                "Fertilizer",
-                "Modifier"
+                "Gibberellin",
+                "Abscisic acid (ABA)",
+                "Cytokinin",
+                "Indole-3-acetic acid"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which pair of hormones acts antagonistically in regulating seed germination and α-amylase synthesis in cereal grains?",
+              "choices": [
+                "GA promotes germination vs. ABA enforces dormancy",
+                "Ethylene promotes wood vs. CK melts cell walls",
+                "Auxin causes wilting vs. GA closes stomata",
+                "Both ABA and GA strictly prevent germination"
               ],
               "answer": 0,
-              "source": "Crop Science Q568"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which growth regulator is commonly applied commercially as ethephon (Ethrel) to stimulate latex yield in older rubber plantations?",
+              "choices": [
+                "ABA",
+                "Ethylene-releasing compound",
+                "Pure KNO₃",
+                "Glyphosate"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -852,64 +931,66 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-7-1",
           "title": "VII.1 Liebig's Law of Minimum & Blackman's Theory of Limiting Factors",
           "notes": [
-            "Liebig's Law of Minimum ('Barrel' concept): The growth factor in lowest supply sets the capacity for yield.",
-            "Blackman's Theory of Optima and Limiting Factors: When a process is conditioned as to its rapidity by separate factors, the rate is limited by the slowest factor (linear response)."
+            "1. Liebig's Law of the Minimum (Justus von Liebig)",
+            "Yield is governed not by total nutrients available, but by the single essential growth factor in lowest supply relative to crop requirement. Illustrated by the wooden barrel whose water capacity equals the height of its shortest stave—fixing that limiting nutrient raises yield only until the next shortest stave becomes limiting.",
+            "2. Blackman's Principle of Optima and Limiting Factors (F.F. Blackman, 1905)",
+            "When a physiological process (e.g., photosynthesis) is governed by several separate factors (light, CO₂, temperature, water), the rate of the process is limited by the slowest (most deficient) factor. On a Blackman graph, rate climbs linearly as the limiting factor increases, then abruptly plateaus flat as another factor takes over as limiting."
           ],
           "quiz": [
             {
-              "q": "This law states that additional farm inputs in excess of the required does not bring an increase in the amount of produce:",
+              "q": "A cornfield receives abundant nitrogen, water, and sunlight, yet yields stall because zinc is severely deficient. Which law is best illustrated?",
               "choices": [
-                "Limiting factors",
-                "Cytokinin",
-                "Optima",
-                "Ethylene"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q425"
-            },
-            {
-              "q": "The temperature at which a biological process will take place at the fastest rate is:",
-              "choices": [
-                "Cardinal temperature",
-                "Minimum temperature",
-                "Maximum temperature",
-                "Optimum temperature"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q224"
-            },
-            {
-              "q": "The photosynthetic potential of a given species is fully expressed when which environmental factors are optimum?",
-              "choices": [
-                "Solar radiation and temperature",
-                "CO₂ concentration and solar radiation",
-                "Plant moisture status and solar radiation",
-                "Solar radiation, temperature, CO₂ concentration, and plant moisture status"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q251"
-            },
-            {
-              "q": "The ratio of shoot dry weight to root dry weight is known as:",
-              "choices": [
-                "Root-shoot ratio",
-                "Shoot-root ratio",
-                "Plant biomass ratio",
-                "Harvest ratio"
+                "Blackman's abrupt plateau",
+                "Liebig's Law of the Minimum ('barrel concept')",
+                "Law of Segregation",
+                "Stokes' Law"
               ],
               "answer": 1,
-              "source": "Crop Science Q559"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The relationship between the growth rates of individual parts of an organ or organism is known as:",
+              "q": "According to Blackman's Theory of Optima and Limiting Factors, raising light intensity while CO₂ remains severely scarce causes photosynthesis to:",
               "choices": [
-                "Shoot-root ratio",
-                "Harvest index",
-                "Cylometry",
-                "Giant symmetry"
+                "Rise linearly forever",
+                "Plateau because CO₂ acts as the slowest limiting factor",
+                "Drop immediately to zero",
+                "Convert into anaerobic fermentation"
               ],
-              "answer": 0,
-              "source": "Crop Science Q518"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "At which cardinal temperature does a plant enzymatic or biological process proceed at its highest velocity?",
+              "choices": [
+                "Minimum temperature",
+                "Maximum temperature",
+                "Optimum temperature",
+                "Freezing point"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "What metric compares the dry biomass of aboveground shoots divided by the dry biomass of underground roots?",
+              "choices": [
+                "Harvest index",
+                "Shoot–root ratio",
+                "Leaf area index",
+                "Net assimilation rate"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Unlike Mitscherlich's curvilinear response, Blackman's classic limiting-factor curve assumes a response that is:",
+              "choices": [
+                "S-shaped sigmoid",
+                "Linear until an abrupt horizontal plateau",
+                "Exponential downward",
+                "Randomly oscillating"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -917,64 +998,67 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-7-2",
           "title": "VII.2 Mitscherlich Law of Diminishing Return & Growth Curves",
           "notes": [
-            "Mitscherlich Law of Diminishing Return: Plant growth increases with additional increments of a limiting factor, but not in direct proportion — the response is curvilinear (unlike Blackman's linear concept).",
-            "Grand phase of growth: Exponential/logarithmic phase where growth accelerates rapidly before declining."
+            "1. Mitscherlich's Law of Diminishing Returns",
+            "Where Blackman pictured sharp linear breaks, E.A. Mitscherlich demonstrated a curvilinear (exponentially tapering) response: when all factors except one are ample, adding equal increments of the limiting factor raises yield progressively—but each succeeding increment yields a smaller extra gain until reaching maximum potential yield (A).",
+            "2. Sigmoid Growth Curve & Growth Analysis Terms",
+            "Seasonal plant dry-weight accumulation follows an S-shaped (sigmoid) curve: (1) Lag phase (slow initial growth, establishing meristems/leaves); (2) Log / Exponential / 'Grand Phase of Growth' (rapid cell division & expansion); (3) Linear phase (steady maximum growth rate); (4) Declining/Senescent phase (maturation, slowing, aging).",
+            "• Key Growth Indices: Harvest Index (HI) = Economic yield ÷ Total biological yield; Leaf Area Index (LAI) = Total leaf area ÷ Ground area occupied; Crop Growth Rate (CGR) = Dry matter gain per unit ground area per unit time; Net Assimilation Rate (NAR / Unit Leaf Rate) = Dry matter gain per unit leaf area per unit time. Allometric growth = differential growth rates of organs shaping overall plant form. Intraplant competition = competition among organs of the same plant (e.g., fruits vs. shoots)."
           ],
           "quiz": [
             {
-              "q": "The grand phase of growth is known as:",
+              "q": "How does Mitscherlich's Law of Diminishing Return differ graphically from Blackman's limiting-factor model?",
               "choices": [
-                "Logarithmic phase",
-                "Exponential phase",
-                "Linear phase",
-                "Declining phase"
+                "Mitscherlich depicts a smooth curvilinear diminishing increment curve",
+                "Mitscherlich predicts infinite linear yield increases",
+                "Mitscherlich ignores nutrient availability",
+                "Mitscherlich graphs a straight vertical line"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "In a standard sigmoid plant growth curve, the steepest rapid acceleration in dry weight is known as the:",
+              "choices": [
+                "Lag phase",
+                "Exponential (grand) phase",
+                "Declining phase",
+                "Dormancy phase"
               ],
               "answer": 1,
-              "source": "Crop Science Q409"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The over-all shape of the plants is determined by:",
+              "q": "Which index is calculated as marketable grain yield divided by total aboveground biological dry weight?",
               "choices": [
-                "Allometric growth",
-                "Growth correlation",
-                "Apical dominance",
-                "Hormonal imbalance"
+                "Leaf area index",
+                "Harvest index",
+                "Shoot–root ratio",
+                "Specific leaf weight"
               ],
-              "answer": 0,
-              "source": "Crop Science Q429"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The pattern of assimilate partitioning in plants varies:",
+              "q": "Net Assimilation Rate (NAR) measures dry matter accumulation per unit time normalized per unit of:",
               "choices": [
-                "With stage of growth and development",
-                "With kind of fertilizer applied",
-                "Depending on the flux of solar energy",
-                "With total rainfall"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q431"
-            },
-            {
-              "q": "Net assimilation rate is sometimes referred to as:",
-              "choices": [
-                "Photosynthesis",
-                "Crop growth rate",
-                "Unit leaf rate",
-                "Specific growth rate"
+                "Ground area",
+                "Total root length",
+                "Leaf area",
+                "Irrigation volume"
               ],
               "answer": 2,
-              "source": "Crop Science Q520"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The competition among different parts of a plant for water, nutrients, light, etc. is known as:",
+              "q": "Competition between developing rice panicles and late-forming unproductive tillers on the SAME rice plant is termed:",
               "choices": [
-                "Interplant competition",
                 "Interspecific competition",
                 "Intraspecific competition",
-                "Intraplant competition"
+                "Intraplant competition",
+                "Allelopathy"
               ],
-              "answer": 3,
-              "source": "Crop Science Q227"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -990,65 +1074,74 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-8-1",
           "title": "VIII.1 Sexual Propagation, Seed Germination, Dormancy & Breaking Dormancy",
           "notes": [
-            "Sexual propagation: Seeds from fusion of gametes. Epigeal germination (cotyledons brought above ground) vs. Hypogeal (cotyledons remain below soil).",
-            "Dormancy (viable seed fails to germinate even under favorable conditions) vs. Quiescence (unfavorable conditions). Types: Ecodormancy, Paradormancy, Endodormancy.",
-            "Breaking dormancy: Scarification (physical, mechanical, chemical), Stratification (moist cold/warm layers), Vernalization (cold treatment), Embryo culture."
+            "1. Sexual Propagation & Germination Types",
+            "Reproduces plants via seeds formed through gamete fusion—economical, enables wide dispersal and genetic variation (breeding new cultivars), and excludes most systemic viruses. Germination resumes embryo growth upon water imbibition, O₂ uptake, favorable temperature, and (for photoblastic species) light.",
+            "• Epigeal (Epigenous) Germination: Hypocotyl elongates and lifts cotyledons above the soil surface (e.g., mungbean, soybean, peanut, squash, onion).",
+            "• Hypogeal (Hypogenous) Germination: Epicotyl elongates while cotyledons stay below ground (e.g., corn/maize, rice, pea, mango, coconut).",
+            "2. Seed Dormancy vs. Quiescence & Dormancy Classes",
+            "• Quiescence (Ecodormancy): Viable seed simply awaits favorable external conditions (water, O₂, suitable temp).",
+            "• True Dormancy: Viable seed fails to germinate even under optimal external conditions. Lang's terminology: Ecodormancy (external environment), Paradormancy (signals from other plant organs, e.g., apical dominance), Endodormancy (physiological/embryo factors inside the seed itself). Ecological types: Innate, Induced (secondary), Enforced.",
+            "3. Techniques to Break Seed Dormancy",
+            "• Scarification: Weakens/scratches hard impermeable seed coats so water and O₂ enter. Mechanical (sandpaper, filing, nicking), Physical (hot-water soak), Chemical (concentrated H₂SO₄ followed by thorough rinsing).",
+            "• Stratification: Places moist seeds in layered sand/peat/sawdust at cold (or alternating warm/cold) temperatures to mimic winter after-ripening and degrade inhibitors.",
+            "• Vernalization: Cold exposure required by some seeds/bulbs/biennials to trigger subsequent flowering.",
+            "• Leaching / Hormones / Embryo Culture: Running-water wash removes water-soluble inhibitors; GA₃ or KNO₃ stimulates germination; aseptic embryo culture rescues stubborn/hybrid/makapuno embryos."
           ],
           "quiz": [
             {
-              "q": "It is the inability of a mature seed to germinate due to the absence of favorable environmental factors necessary for germination:",
+              "q": "In mungbean and soybean, the hypocotyl arches and pulls both cotyledons above the soil surface. This germination pattern is:",
               "choices": [
-                "Quiescence",
-                "Imbibition",
-                "Dormancy",
-                "Physiological immaturity"
+                "Hypogeal",
+                "Epigeal",
+                "Viviparous",
+                "Apomictic"
               ],
-              "answer": 0,
-              "source": "Crop Science Q149"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A method of breaking seed dormancy by scratching or chipping the thick seed coat with knives, files, or sandpaper:",
+              "q": "A viable dry corn seed sitting on a shelf fails to sprout solely because it lacks water. This resting state is accurately called:",
+              "choices": [
+                "Endodormancy",
+                "Quiescence (ecodormancy)",
+                "Senescence",
+                "Imbibition"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Scratching, filing, or briefly treating hard-coated ipil-ipil seeds with hot water or sulfuric acid to permit water entry is:",
               "choices": [
                 "Stratification",
                 "Scarification",
-                "Leaching",
-                "Pre-chilling"
+                "Vernalization",
+                "Hardening"
               ],
               "answer": 1,
-              "source": "Crop Science Q152"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Type of germination when the cotyledon comes above the ground:",
+              "q": "Layering moist seeds inside cool sawdust or sand (e.g., 1–5°C) to break internal physiological dormancy is termed:",
               "choices": [
-                "Hypogeal",
-                "Hypho-epigeal",
-                "Epigeal",
-                "Exodermus"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q653"
-            },
-            {
-              "q": "The placement of seeds between layers of moist sand, soil or sawdust at high or low temperature to soften the seed coat:",
-              "choices": [
-                "Separation",
+                "Stratification",
                 "Scarification",
-                "Vernalization",
-                "Stratification"
+                "Etiolation",
+                "Marcotting"
               ],
-              "answer": 3,
-              "source": "Crop Science Q656"
+              "answer": 0,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The process by which seeds with inhibitory substances are subjected to low-temperature treatment prior to germination to trigger flowering later:",
+              "q": "Which plant growth regulator is commonly applied to substitute for cold or light requirements in dormant seeds?",
               "choices": [
-                "Hardening",
-                "Acclimatization",
-                "Vernalization",
-                "Scarification"
+                "Abscisic acid",
+                "Gibberellic acid (GA₃)",
+                "2,4-D herbicide",
+                "Ethylene inhibitors"
               ],
-              "answer": 2,
-              "source": "Crop Science Q220"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -1056,65 +1149,72 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-8-2",
           "title": "VIII.2 Asexual Propagation (Apomixis, Separation/Division, Cutting, Layering, Grafting, Budding, Tissue Culture)",
           "notes": [
-            "Apomixis: Viable seeds without pollination (obligate: lanzones, mangosteen; facultative: mango, citrus).",
-            "Separation (naturally detachable: bulb, bulbil, corm, offset, runner, slip, stolon, sucker) & Division (cutting modified organs).",
-            "Cutting (root, stem, leaf, leaf-bud), Layering (simple, air/marcotting, compound, mound, trench), Grafting (scion + rootstock + interstock; cleft, splice, side, bark, approach/inarching), Budding (patch, shield/T, chip), Tissue culture."
+            "1. Purpose and Natural Vegetative Methods",
+            "Asexual (vegetative/clonal) propagation multiplies genetically identical offspring (clones), bypasses long juvenile stages (faster fruiting in mango/durian/citrus), and reproduces seedless or recalcitrant cultivars.",
+            "• Apomixis: Production of viable asexual seeds from maternal ovule tissue without fertilization (Obligate: mangosteen, lanzones; Facultative: mango, citrus polyembryony).",
+            "• Separation vs. Division: Separation pulls apart naturally detachable organs (bulbs, bulbils, corms, cormels, offsets, runners, stolons, slips, suckers). Division cuts modified fleshy storage organs into sections bearing ≥1–2 buds (rhizomes, tubers, tuberous roots, crowns).",
+            "2. Artificial Vegetative Methods",
+            "• Cutting (Cuttage): Regenerating missing roots/shoots on detached pieces—stem cuttings (hardwood, semi-hardwood, softwood, herbaceous: cassava, malunggay, rose, bougainvillea), leaf cuttings (snake plant, begonia, African violet), leaf-bud cuttings (black pepper, vanilla), root cuttings (breadfruit, rimas, guava).",
+            "• Layering: Induces adventitious roots while still attached to the mother plant. Includes simple, tip, compound/serpentine, mound/stool, trench, and air layering (marcotting)—girdling bark, wrapping moist moss/coir, sealing in plastic (chico, rambutan, lychee, santol).",
+            "• Grafting (Graftage): Fuses cambial layers of scion (desired shoot/top) onto rootstock (root system, optionally with an interstock for compatibility/dwarfing). Types: Cleft, splice, whip-and-tongue (widest cambial contact), side, bark (thick overgrown stocks), saddle, approach grafting / inarching (both partners stay on own roots until united), and topworking (replacing inferior tree canopies).",
+            "• Budding: Specialized grafting using a single detached bud as scion—patch budding (thick bark), shield/T-budding (actively slipping thin bark, e.g., citrus/rose), chip budding (tightly adhering bark).",
+            "• Tissue Culture / Micropropagation: Exploits cellular totipotency (one somatic cell regenerates an entire plant) inside sterile nutrient agar. Includes shoot-tip/meristem culture (produces virus-free banana/orchid/potato clones), callus, and embryo culture (true-breeding Makapuno coconut pioneered by Dr. Emerita V. de Guzman)."
           ],
           "quiz": [
             {
-              "q": "A method of asexual propagation in which missing organs are allowed to regenerate on detached vegetative parts of the plant:",
+              "q": "In marcotting (air layering) of chico or rambutan, adventitious roots form:",
               "choices": [
-                "Marcotting",
-                "Budding",
-                "Cuttage",
-                "Grafting"
+                "Only after cutting the branch completely off the tree",
+                "While the girdled branch remains attached to the mother plant",
+                "Exclusively from a single detached leaf bud",
+                "Inside liquid nitrogen storage"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which grafting method keeps BOTH the scion branch and the potted rootstock growing on their own root systems until the graft union heals?",
+              "choices": [
+                "Cleft grafting",
+                "Bark grafting",
+                "Approach grafting (inarching)",
+                "Chip budding"
               ],
               "answer": 2,
-              "source": "Crop Science Q86"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Air layering is also known as:",
+              "q": "Which propagation technique uses a single detached axillary bud rather than a multi-bud stem piece as the scion?",
               "choices": [
-                "Marcotting",
-                "Grafting",
-                "Budding",
-                "Inarching"
+                "Topworking",
+                "Budding (e.g., shield/T or patch budding)",
+                "Mound layering",
+                "Division"
               ],
-              "answer": 0,
-              "source": "Crop Science Q623"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Inarching is also known as:",
+              "q": "The inherent biological capacity of a cultured plant cell to regenerate into a complete whole plant is termed:",
               "choices": [
-                "Grafting by approach",
-                "Marcotting",
-                "Layering",
-                "Serpentine"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q625"
-            },
-            {
-              "q": "An specialized form of grafting in which a single detached bud is used as the scion instead of the stem:",
-              "choices": [
-                "Cleft",
-                "Whip & Tongue",
-                "Saddle",
-                "Budding"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q744"
-            },
-            {
-              "q": "This is the capacity of a cell cultured in vitro to regenerate into a plant:",
-              "choices": [
-                "Potency",
-                "Micropropagation",
+                "Heterosis",
+                "Apomixis",
                 "Totipotency",
-                "Culturability"
+                "Dormancy"
               ],
               "answer": 2,
-              "source": "Crop Science Q108"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which Filipino scientist pioneered embryo culture in vitro to produce true-breeding Makapuno coconut palms?",
+              "choices": [
+                "Dr. Dioscoro Umali",
+                "Dr. Emerita V. de Guzman",
+                "Dr. Gerardo Ocfemia",
+                "Dr. Leopoldo Uichanco"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -1130,64 +1230,68 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-9-1",
           "title": "IX.1 Crop Level: Genotype, Environment & G × E Interaction",
           "notes": [
-            "Crop level equation: Y = f[G + E + (G × E)], where Y = yield, G = genotype (sets genetic ceiling), E = environment (external biotic/abiotic factors), G × E = interaction.",
-            "An ideal genotype has wide environmental adaptation; an optimum environment poses minimum constraints."
+            "1. Crop-Level Yield Equation: Y = f[G + E + (G × E)]",
+            "• Genotype (G): The variety's genetic blueprint establishing the maximum potential yield ceiling and traits such as maturity, taste, drought tolerance, and pest resistance.",
+            "• Environment (E): All external biotic and abiotic factors acting on the plant (climate, soil, pests, water, cultural management). An optimum environment minimizes constraints so yield approaches the genetic ceiling.",
+            "• G × E Interaction: Differential performance or ranking shift of genotypes across diverse environments. A high-yielding hybrid starves in poor unfertilized soil, while a low-yielding landrace cannot surpass its genetic ceiling even under luxury inputs.",
+            "2. Practical Implications",
+            "Crop producers aim to: (1) choose resilient genotypes with broad adaptation and high yield potential matched to local stress; (2) modify controllable environmental constraints (irrigation, drainage, fertility, IPM); and (3) run multi-location trials to detect G × E stability before recommending varieties."
           ],
           "quiz": [
             {
-              "q": "The G in equation Y = f[G + E + (G × E)] refers to:",
+              "q": "In the classic crop yield model Y = f[G + E + (G × E)], what determines the ultimate genetic ceiling of yield?",
               "choices": [
-                "Growth",
-                "Genotype",
-                "Gender",
-                "Geotropism"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q130"
-            },
-            {
-              "q": "An optimum environment for crop growth and development is one that:",
-              "choices": [
-                "Poses a minimum of constraints",
-                "Has a wide range for crop adaptation",
-                "Does not interact with crops",
-                "Is free from pest and diseases"
+                "G (Genotype)",
+                "E (Environment)",
+                "Fertilizer price",
+                "Market distance"
               ],
               "answer": 0,
-              "source": "Crop Science Q131"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The physical appearance of a plant with respect to a particular character:",
+              "q": "Two rice varieties reverse rankings when planted in fertile irrigated lowland versus drought-prone acidic upland. This demonstrates:",
               "choices": [
-                "Ideotype",
-                "Phenotype",
-                "Genotype",
-                "Prototype"
+                "Parthenocarpy",
+                "G × E interaction",
+                "Apical dominance",
+                "Pure randomness"
               ],
               "answer": 1,
-              "source": "Crop Science Q21"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The differential performance of genotypes in different environments is termed as:",
-              "choices": [
-                "Adaptation",
-                "Plant reaction",
-                "GE interaction",
-                "Acclimatization"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q181"
-            },
-            {
-              "q": "Phenotype is determined by:",
+              "q": "The observable physical expression of a plant trait resulting from genetics and environment combined is its:",
               "choices": [
                 "Genotype",
-                "Environment",
-                "Genotype × environment",
-                "Genotype, environment and genotype × environment"
+                "Genome",
+                "Phenotype",
+                "Ideotype"
               ],
-              "answer": 3,
-              "source": "Crop Science Q628"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "An 'optimum environment' for crop growth is best described as one that:",
+              "choices": [
+                "Has zero sunlight",
+                "Poses a minimum of constraints to growth and development",
+                "Uses only one crop variety globally",
+                "Eliminates all soil microbes"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Why can a low-yielding traditional variety NOT produce hybrid-level yields even with heavy NPK fertilization and irrigation?",
+              "choices": [
+                "Environment completely overrides genetics",
+                "Its genotype sets a lower genetic yield ceiling",
+                "Fertilizer destroys chlorophyll",
+                "Irrigation causes instant mutations"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -1195,64 +1299,69 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-9-2",
           "title": "IX.2 Systems Level: Inputs, Output, Environment & Management Implications",
           "notes": [
-            "Production system: Inputs (controllable: seeds, fertilizers, pesticides), Output (yield), Environment (uncontrollable external factors), System (component crops & activities).",
-            "Practical implications: Man has only partial control; system must fit given conditions; design emanates from farmer's needs, knowledge, and capabilities."
+            "1. Holistic Farming-Systems View",
+            "Viewing crop production at the systems level treats the farm as an integrated set of interacting enterprises and household decisions:",
+            "• Controllable Inputs: Seeds, fertilizers, pesticides, labor, machinery, scheduling, cropping patterns.",
+            "• Uncontrollable Environment: Rainfall timing, typhoons, solar radiation, temperature swings, market prices, policy shocks.",
+            "• Household Resources & Human Factors: Land (size, quality, tenure, water access), Labor (household workforce + hired hands), Capital (cash, tools, credit), and Management (planning, knowledge, goals, attitudes, beliefs).",
+            "2. Practical Implications for Farm Design",
+            "Farmers possess only partial control over their production system; technologies must fit local biophysical realities and socioeconomic capabilities; and extension/research recommendations must start from farmers' actual goals, cash constraints, and risk tolerance."
           ],
           "quiz": [
             {
-              "q": "Application of system approach concept is based on a:",
+              "q": "At the systems level of crop production, which of the following is generally an UNCONTROLLABLE environmental factor?",
               "choices": [
-                "Holistic approach",
-                "Scientific approach",
-                "Specific approach",
-                "Commodity approach"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q222"
-            },
-            {
-              "q": "A factor affecting farmer's preference which reflects what the farmer desires or what he is seeking:",
-              "choices": [
-                "Farmer's knowledge",
-                "Beliefs",
-                "Attitudes",
-                "Goals"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q715"
-            },
-            {
-              "q": "A socioeconomic factor affecting farmer's capability which refers to the carrying out of farming activities:",
-              "choices": [
-                "Marketing",
-                "Capital",
-                "Management",
-                "Land"
+                "Choice of rice cultivar",
+                "Basal fertilizer rate",
+                "Onset of monsoon rains and typhoons",
+                "Row spacing"
               ],
               "answer": 2,
-              "source": "Crop Science Q716"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A household resource characterized by size, quality, water availability, and location affecting productivity:",
+              "q": "Which approach examines soils, crops, livestock, markets, and household goals together as one interacting whole?",
               "choices": [
-                "Labor",
-                "Land",
-                "Capital",
-                "Management"
+                "Reductionist approach",
+                "Holistic systems approach",
+                "Single-factor trial",
+                "Random approach"
               ],
               "answer": 1,
-              "source": "Crop Science Q739"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A household resource which includes members of the household who are capable of working:",
+              "q": "Which household resource reflects the skills, planning, and execution capability governing how farm inputs are combined?",
               "choices": [
-                "Land",
-                "Labor",
-                "Capital",
-                "Management skills"
+                "Land tenure",
+                "Management",
+                "Soil texture",
+                "Photoperiod"
               ],
               "answer": 1,
-              "source": "Crop Science Q740"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Why must improved crop technologies fit a smallholder farmer's resources and goals?",
+              "choices": [
+                "Farmers have total control over weather",
+                "Most farmers face capital/labor limits and partial environmental control",
+                "Uniform global packages always perform identically",
+                "Farm decisions ignore household cash flow"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which input is directly controllable by the farm manager?",
+              "choices": [
+                "Global rice price",
+                "El Niño rainfall drop",
+                "Planting date and seed rate",
+                "Regional typhoon track"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -1268,65 +1377,70 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-10-1",
           "title": "X.1 Abiotic Climatic Factors (Climate, Weather, Rain, Temp, Wind, Light, RH)",
           "notes": [
-            "Climate (seasonal pattern year to year) vs. Weather (day-to-day momentary state). Macroclimate (1 m above canopy) vs. Microclimate (within/below canopy).",
-            "Absolute drought: 29 consecutive days without ≥0.25 mm rain; Partial drought: 15 days. Temperature drops 0.6°C per 100 m rise in altitude.",
-            "Light: Heliophytes (sun-loving, 5000 fc) vs. Sciophytes (shade-loving, 500 fc). Photoperiodism: Day-neutral, Short-day, Long-day. Effective wavelengths: Red & Blue (photosynthesis); Far-red & Red (photoperiodism)."
+            "1. Climate, Weather, Macroclimate & Microclimate",
+            "• Weather: Day-to-day momentary atmospheric state (temp, rain, pressure, wind, RH, clouds). Climate: Long-term seasonal pattern averaged over decades. Macroclimate: Above canopy (≥1 m). Microclimate: Inside/immediately beneath crop canopy.",
+            "2. Core Climatic Elements",
+            "• Precipitation / Rainfall: Moisture classes: Hydrophytes (aquatic), Mesophytes (most crops), Xerophytes (desert). Absolute drought = 29 consecutive days with <0.25 mm rain; Partial drought = 15 consecutive days <0.25 mm. Rain shadow effect: windward slopes trap heavy rain; leeward slopes stay drier.",
+            "• Temperature: Three cardinal temperatures (minimum, optimum, maximum). Environmental lapse rate: ~0.6°C drop per 100 m rise in altitude. Philippine elevation ranges: lowland ~23.3–31.5°C, highland ~13.2–24.6°C. Cool-season crops (cabbage, broccoli, carrot, potato) vs. warm-season (rice, banana) vs. tropical (coconut) vs. subtropical (citrus).",
+            "• Wind: PH average ~7.2 km/hr. Winds ≥30 km/hr tear banana/abaca leaves; typhoons shatter grains, lodge stalks, disperse spores, boost transpiration.",
+            "• Solar Radiation (Light): Three aspects — Intensity (foot-candles/lux; Heliophytes sun-loving ~5,000 fc vs. Sciophytes shade-loving ~500 fc), Wavelength/Quality (Photosynthesis = red & blue; Photoperiodism = red & far-red via phytochrome Pr/Pfr), and Duration/Photoperiodism (Day-neutral: tomato, corn, coconut, banana; Short-day [need long dark period]: rice, soybean, coffee, winged bean; Long-day [need short dark period]: onion, radish, aster).",
+            "• Relative Humidity (RH): PH average ~82%. Low RH + high temp = high evapotranspiration/wilting. High RH = low transpiration, elevated fungal/bacterial disease risk."
           ],
           "quiz": [
             {
-              "q": "The seasonal pattern of atmospheric conditions in a particular place occurring from year to year is called:",
+              "q": "If sea-level temperature is 30°C and air cools at roughly 0.6°C per 100 m rise in elevation, what is the approximate temperature atop a 1,000 m mountain?",
               "choices": [
-                "Weather",
-                "Climate",
-                "Season",
-                "Summer"
+                "18°C",
+                "24°C",
+                "30°C",
+                "36°C"
               ],
               "answer": 1,
-              "source": "Crop Science Q132"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Sciophytes are also known as:",
+              "q": "An agricultural area records 29 consecutive days without at least 0.25 mm of rainfall. What condition is this?",
               "choices": [
-                "Sun loving plants",
-                "Shade loving plants",
-                "Day neutral plants",
-                "Water loving plants"
+                "Partial drought",
+                "Absolute drought",
+                "Permanent flood",
+                "Rain shadow"
               ],
               "answer": 1,
-              "source": "Crop Science Q165"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The effective wavelength for photoperiodism is:",
+              "q": "Which wavelengths of light primarily regulate photoperiodic flowering via the phytochrome receptor?",
               "choices": [
-                "Red and blue",
-                "Far red and red",
-                "Ultra violet rays",
-                "Gamma rays"
+                "Green and yellow",
+                "Ultraviolet and X-ray",
+                "Red and far-red",
+                "Microwave only"
               ],
-              "answer": 1,
-              "source": "Crop Science Q164"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "An area is experiencing absolute drought if there is no rainfall of at least 0.25 mm in:",
+              "q": "Shade-loving understory crops such as black pepper, ginger, and ferns that saturate at low light intensities (~500 fc) are termed:",
               "choices": [
-                "365 consecutive days",
-                "29 consecutive days",
-                "15 consecutive days",
-                "5 consecutive days"
+                "Heliophytes",
+                "Sciophytes",
+                "Xerophytes",
+                "Halophytes"
               ],
               "answer": 1,
-              "source": "Crop Science Q200"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Based on temperature requirement, rice is a:",
+              "q": "High ambient relative humidity (>85%) persisting in a dense canopy tends to favor:",
               "choices": [
-                "Cool season crop",
-                "Warm season crop",
-                "Sub-tropical crop",
-                "Semi-temperature crop"
+                "Rapid grain drying in storage",
+                "Higher incidence of fungal and bacterial foliar diseases",
+                "Severe midday wilting from excessive evaporation",
+                "Complete stomatal closure year-round"
               ],
               "answer": 1,
-              "source": "Crop Science Q201"
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -1334,64 +1448,68 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-10-2",
           "title": "X.2 Edaphic, Biotic, Genetic & Human Factors",
           "notes": [
-            "Edaphic (soil) factors: Texture (sand, silt, clay), Structure (granular/crumb ideal), Bulk Density (1.0–1.3 g/cm³ normal), Soil pH (6–7 favorable; PH 5.5–6.5), CEC, SOM (2–3% in cultivated soils), Soil organisms.",
-            "Biotic factors: Beneficial organisms, pollinators, decomposers, natural pest enemies, pests. Genetic factors & GMOs. Human factors: farmer preference, capability, management."
+            "1. Edaphic (Soil) Factors",
+            "Summarizes soil conditions affecting crops: Texture (loam ideal for uplands; clay/clay loam for paddy rice), Structure (granular/crumb ideal for aeration & root penetration), Bulk density (normal 1.0–1.3 g/cm³; >1.3 signals compaction), Soil pH (6.0–7.0 ideal; PH typical 5.5–6.5), CEC (10–30+ cmolc/kg nutrient retention), SOM (2–3% typical cultivated soils — improves aggregation, buffering, water retention, biology).",
+            "2. Biotic, Genetic, and Human Factors",
+            "• Biotic Factors: Beneficial soil microbes (N-fixers, mycorrhizae), Pollinators (bees, bats, butterflies), Decomposers, Natural enemies (predators/parasitoids), and Pests (insects, pathogens, weeds, rodents, snails).",
+            "• Genetic Factors: Variety selection, yield ceiling, resistance genes, and modern biotechnology / Genetically Modified Organisms (GMOs) (e.g., Bt corn, FlavrSavr tomato) transferring targeted traits across species barriers.",
+            "• Human Factors: Farmer preferences, indigenous knowledge, financial capability, labor supply, market access, and day-to-day management skill."
           ],
           "quiz": [
             {
-              "q": "As a factor in crop production, edaphic factors refers to:",
+              "q": "In crop ecology, the term 'edaphic factors' refers specifically to:",
               "choices": [
-                "Climate",
-                "Man",
-                "Soil",
-                "Microorganism"
+                "Atmospheric wind and pressure",
+                "Soil physical, chemical, and biological properties",
+                "Market price elasticity",
+                "Pesticide legislation"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which of the following is a NON-living (abiotic) soil component rather than a biotic factor?",
+              "choices": [
+                "Earthworms",
+                "Mycorrhizal fungi",
+                "Soil texture (sand/silt/clay ratio)",
+                "Insect pollinators"
               ],
               "answer": 2,
-              "source": "Crop Science Q203"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The desirable soil texture for crops is:",
+              "q": "For most upland vegetable and field crops, which soil texture balances water retention, aeration, and ease of tillage best?",
               "choices": [
-                "Heavy soil",
-                "Loamy soil",
-                "Light soil",
-                "Sandy soil"
+                "Pure sand",
+                "Loam",
+                "Heavy sticky clay",
+                "Solid gravel"
               ],
               "answer": 1,
-              "source": "Crop Science Q205"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The desirable soil structure for crops is:",
+              "q": "Which acronym designates crops engineered through recombinant DNA techniques to carry specific genes from other organisms?",
               "choices": [
-                "Blocky",
-                "Granular",
-                "Columnar",
-                "Rectangular"
+                "IPM",
+                "GMO",
+                "LER",
+                "CEC"
               ],
               "answer": 1,
-              "source": "Crop Science Q206"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The biotic factor that affects plant growth and development excludes:",
+              "q": "Which beneficial biotic group is indispensable for transferring pollen grains in cucurbits and many fruit trees to ensure fruit set?",
               "choices": [
-                "Fungi",
-                "Earthworm",
-                "Organic matter",
-                "Butterfly"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q573"
-            },
-            {
-              "q": "GMO stands for:",
-              "choices": [
-                "Genetically made organisms",
-                "Genetically modified organisms",
-                "Genetically mixed organisms",
-                "Genetically male organisms"
+                "Decomposers",
+                "Pollinators",
+                "Root-knot nematodes",
+                "Herbivores"
               ],
               "answer": 1,
-              "source": "Crop Science Q207"
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -1407,64 +1525,72 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-11-1",
           "title": "XI.1 Plant Breeding: Creation of Variation & Selection",
           "notes": [
-            "Creation of variation: Domestication, germplasm collection, introduction, hybridization (topcross, testcross, backcross, polycross, reciprocal), heterosis (hybrid vigor), inbreeding depression, mutation, polyploidization, genetic engineering.",
-            "Selection: Natural vs. Artificial; Stabilizing, Directional, Disruptive. Qualitative (few genes) vs. Quantitative (many genes). Heritability: broad-sense & narrow-sense."
+            "1. Creating Genetic Variation",
+            "Breeding progresses through Variation → Selection → Evaluation → Multiplication → Distribution → Conservation. Variation comes from:",
+            "• Existing diversity: Domestication, germplasm collection, plant introduction.",
+            "• Hybridization crosses: Single cross, three-way cross, double cross, Backcross (hybrid crossed back to recurrent parent to add 1–few major genes), Topcross (inbred × open-pollinated variety), Testcross, Polycross, Reciprocal cross, Wide/distant cross, Introgression.",
+            "• Heterosis (Hybrid Vigor): Superiority of F₁ hybrid over parental average/better parent. Inbreeding depression: Loss of vigor from repeated selfing/mating close relatives (increases homozygosity). Combining ability: GCA (average across crosses) vs. SCA (specific cross deviation).",
+            "• Induced Mutation (radiation/chemical mutagens), Polyploidization, Somaclonal Variation (tissue culture), and Genetic Engineering (transgenic crops).",
+            "2. Selection, Traits & Heritability",
+            "• Natural vs. Artificial Selection. Modes: Stabilizing (favors average), Directional (shifts mean — used in breeding), Disruptive (favors extremes).",
+            "• Qualitative Traits (few major genes, discrete classes, low G×E — flower color) vs. Quantitative Traits (polygenic, continuous variation, strong G×E — yield, height).",
+            "• Variance & Heritability: Vp = Vg + Ve + Vg×e. Broad-sense heritability (H²) = Vg / Vp. Narrow-sense heritability (h²) = Va (additive variance) / Vp — best predicts response to selection."
           ],
           "quiz": [
             {
-              "q": "A basic type of hybrid cross wherein a hybrid is crossed to one of its parents:",
+              "q": "Repeatedly crossing an F₁ hybrid back to one of its original parents to transfer a single disease-resistance gene is called:",
               "choices": [
+                "Topcross",
                 "Polycross",
-                "Top cross",
-                "Double cross",
-                "Backcross"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q147"
-            },
-            {
-              "q": "It is a cross between an inbred and an open-pollinated variety:",
-              "choices": [
-                "Three-way cross",
-                "Double cross",
-                "Top cross",
-                "Backcross"
+                "Backcross",
+                "Open pollination"
               ],
               "answer": 2,
-              "source": "Crop Science Q148"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "This is the ratio of genotypic variance to the total variance:",
+              "q": "Which term describes the superior vigor and yield of an F₁ hybrid compared with the average of its two distinct inbred parents?",
               "choices": [
-                "Genetic advance",
-                "Repeatability",
-                "Heritability",
-                "Combining ability"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q270"
-            },
-            {
-              "q": "Characters that are governed by several genes with small effects are known as:",
-              "choices": [
-                "Qualitative characters",
-                "Dominant characters",
-                "Quantitative characters",
-                "Recessive characters"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q353"
-            },
-            {
-              "q": "Inbreeding leads to:",
-              "choices": [
-                "Heterosis",
-                "Homozygosity",
-                "Allelism",
-                "Increase productivity"
+                "Inbreeding depression",
+                "Heterosis (hybrid vigor)",
+                "Pleiotropy",
+                "Polyploidy"
               ],
               "answer": 1,
-              "source": "Crop Science Q605"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Repeated self-pollination (inbreeding) in a normally cross-pollinated crop like corn steadily increases:",
+              "choices": [
+                "Heterozygosity",
+                "Homozygosity",
+                "Hybrid vigor",
+                "Chromosome doubling"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Characteristics such as grain yield and plant height that show continuous variation and are governed by many minor genes are called:",
+              "choices": [
+                "Qualitative traits",
+                "Quantitative traits",
+                "Monogenic traits",
+                "Extrachromosomal traits"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Narrow-sense heritability (h²) specifically measures the ratio of which genetic variance component to total phenotypic variance?",
+              "choices": [
+                "Dominance variance",
+                "Epistatic variance",
+                "Additive genetic variance (Va)",
+                "Environmental variance"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -1472,65 +1598,69 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-11-2",
           "title": "XI.2 Evaluation, Multiplication, Seed Classes & Germplasm Conservation",
           "notes": [
-            "Yield tests: Observational → Preliminary → General → Advanced. Approved by NSIC (must pass DUS test: Distinctiveness, Uniformity, Stability).",
-            "Seed classes: Breeder seed (100% pure, white/breeder), Foundation seed (red tag in Ch. XI / white tag in Ch. XVIII), Registered seed (green/purple tag), Certified seed (blue tag), Good seeds.",
-            "Germplasm conservation: Cold storage, living field/in vitro, cryopreservation."
+            "1. Multi-Location Yield Evaluation & Variety Release",
+            "Candidate lines advance through: Observational Yield Trial (1 site) → Preliminary Yield Trial (≥2 sites) → General Yield Trial (≥3 sites, RCBD) → Advanced Yield Trial (6–10 sites, 4 reps). Must pass DUS (Distinctiveness, Uniformity, Stability) before approval by the National Seed Industry Council (NSIC)—created under RA 7308 (1992), replacing the Philippine Seed Board (PSB).",
+            "2. Variety Types & Official Seed Classes",
+            "• Variety types: Purelines/inbreds, Open-pollinated varieties (OPVs), Hybrids (3-line A/B/R system, 2-line, 1-line apomictic), Synthetics, Composites, Multilines, Landraces.",
+            "• Seed Certification Classes (Philippine standard tags): Breeder seed (white/originator tag — highest purity, maintained by breeder) → Foundation seed (red tag in classic crop texts; white/red note per BPI standard) → Registered seed (green tag) → Certified seed (blue tag — sold to farmers for commercial production). Good seeds = uncertified farmers' seeds from non-NSIC or saved stocks.",
+            "3. Germplasm Conservation",
+            "Germplasm is the total genetic/hereditary pool of a species. Conserved In situ (inside natural habitats/protected reserves/on-farm) or Ex situ (outside natural habitat: cold seed banks, field genebanks, slow-growth in vitro culture, cryopreservation in liquid nitrogen at −196°C)."
           ],
           "quiz": [
             {
-              "q": "The enactment of this law replaces the Philippine Seed Board with the National Seed Industry Council beginning March 27, 1992:",
+              "q": "Which 1992 Philippine law replaced the Philippine Seed Board (PSB) with the National Seed Industry Council (NSIC)?",
               "choices": [
-                "R.A. 7001",
-                "R.A. 7308",
-                "R.A. 2000",
-                "R.A. 8435"
+                "RA 8435",
+                "RA 7308",
+                "RA 7160",
+                "RA 10068"
               ],
               "answer": 1,
-              "source": "Crop Science Q8"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "It is a class of seeds intended for farmers' use after several tests and selections since they do not segregate anymore:",
+              "q": "Which seed certification class is produced directly for commercial planting by farmers and carries a BLUE tag in the Philippines?",
               "choices": [
-                "Registered seeds",
-                "Certified seeds",
-                "Breeder seeds",
-                "Foundation seeds"
+                "Breeder seed",
+                "Foundation seed",
+                "Registered seed",
+                "Certified seed"
+              ],
+              "answer": 3,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "In the DUS test required prior to official variety release, what does 'DUS' stand for?",
+              "choices": [
+                "Dryness, Utility, Size",
+                "Distinctiveness, Uniformity, Stability",
+                "Density, Uptake, Sweetness",
+                "Disease, Utilization, Storage"
               ],
               "answer": 1,
-              "source": "Crop Science Q154"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "This method of genetic conservation conserves plants outside the natural habitat:",
+              "q": "Storing rice seeds inside a cold-vault genebank or freezing shoot tips in liquid nitrogen (−196°C) exemplifies:",
               "choices": [
-                "Ex situ conservation",
-                "Cryopreservation",
                 "In situ conservation",
-                "None of the above"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q182"
-            },
-            {
-              "q": "The first transgenic variety that was commercialized:",
-              "choices": [
-                "FlavrSavr Tomato",
-                "Bt corn",
-                "Golden Rice",
-                "Nusan"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q211"
-            },
-            {
-              "q": "The new name of the agency authorized in approving the release of recommended crop varieties in the Philippines is:",
-              "choices": [
-                "Philippine Seed Board (PSB)",
-                "National Seed Industry Council (NSIC)",
-                "Department of Agriculture (DA)",
-                "IRRI"
+                "Ex situ conservation",
+                "Slash-and-burn farming",
+                "Open field selection"
               ],
               "answer": 1,
-              "source": "Crop Science Q592"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which genetically modified food crop—developed for delayed ripening—was the first transgenic variety approved for commercial food sale (1994)?",
+              "choices": [
+                "Golden Rice",
+                "FlavrSavr tomato",
+                "Bt eggplant",
+                "Roundup Ready coconut"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -1546,64 +1676,67 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-12-1",
           "title": "XII.1 Sustainable Agriculture: Definition, Characteristics & Dimensions",
           "notes": [
-            "Sustainable agriculture: Integrated plant/animal system that satisfies food/fiber needs, enhances environmental quality, uses resources efficiently, sustains economic viability, and enhances quality of life.",
-            "4 Characteristics: Flexible, Experiential, Participatory, Proactive. Features: Continuously evolving, gender-sensitive, ecologically sound, culturally appropriate, economically viable, location-specific, resource-based, social equity, holistic."
+            "1. Defining Sustainable Agriculture (SA)",
+            "An integrated plant-and-animal system that over the long term satisfies human food and fiber needs, protects/enhances environmental quality and the resource base, optimizes on-farm/renewable inputs and natural biological cycles, maintains economic viability, and uplifts farmer and community well-being. Traces broadly to the 1987 Brundtland Commission report (Our Common Future), stressing intergenerational equity (fairness between present and future generations).",
+            "2. Four Core Characteristics & Key Dimensions",
+            "• Four Characteristics: Flexible (no rigid one-size-fits-all recipe), Experiential (farmers test and adapt locally), Participatory (farmers actively co-innovate), Proactive (forward-looking, prevents degradation).",
+            "• Dimensions: Ecologically sound, economically viable, socially just and humane, culturally appropriate (respects indigenous knowledge), location-specific, resource-based, holistic/integrated, continuously evolving, and gender-sensitive."
           ],
           "quiz": [
             {
-              "q": "It is the successful management of the elements and resources of agriculture to satisfy changing human and development needs while maintaining the natural resource base:",
-              "choices": [
-                "Crop production",
-                "Food production",
-                "Sustainable agriculture",
-                "Agricultural production"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q233"
-            },
-            {
-              "q": "Sustainable agriculture is any practice, method, or system of production that makes agriculture attain this condition:",
-              "choices": [
-                "Economically feasible and ecologically sound",
-                "Socially just and humane",
-                "Culturally appropriate and grounded holistic science",
-                "All of the above"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q402"
-            },
-            {
-              "q": "Because it is not prescriptive of a defined set of practices, sustainable agriculture is considered as:",
-              "choices": [
-                "Flexible",
-                "Proactive",
-                "Experiential",
-                "Participatory"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q640"
-            },
-            {
-              "q": "Equity between the interests and rights of present and future generations is known as:",
+              "q": "Balancing resource consumption today so future generations inherit an equally productive planet is termed:",
               "choices": [
                 "Intragenerational equity",
                 "Intergenerational equity",
-                "Both a and b",
-                "None of the above"
+                "Externalization",
+                "Monoculture efficiency"
               ],
               "answer": 1,
-              "source": "Crop Science Q145"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The World Commission on Environment and Development (Brundtland Commission) issued this report in April 1987:",
+              "q": "Which 1987 UN Brundtland Commission report popularized the modern definition of sustainable development?",
               "choices": [
-                "Sustainable Development",
-                "Development and the Environment",
+                "Silent Spring",
                 "Our Common Future",
-                "Conserving the Earth"
+                "Wealth of Nations",
+                "Origin of Species"
               ],
-              "answer": 2,
-              "source": "Crop Science Q82"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Because sustainable agriculture avoids prescribing one rigid universal package of inputs across every farm, it is described as:",
+              "choices": [
+                "Rigid",
+                "Flexible",
+                "Extractive",
+                "Monocultural"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which of the following represents an EXTERNAL environmental cost that sustainable agriculture seeks to minimize?",
+              "choices": [
+                "Farmer net profit",
+                "Soil erosion, waterway pollution, and biodiversity loss",
+                "Improved seed vigor",
+                "Higher soil organic matter"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Stability in a farming system refers to:",
+              "choices": [
+                "Maximum debt accumulation",
+                "Constancy of production under variable environmental and economic conditions",
+                "Total dependence on imported fertilizers",
+                "Eliminating all crop rotations"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -1611,64 +1744,71 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-12-2",
           "title": "XII.2 Alternative Systems (Biodynamic, Natural, Kyusei, Permaculture, Organic, Precision)",
           "notes": [
-            "Biodynamic farming (Dr. Rudolf Steiner); Biological/ecological farming; Natural farming (no tillage, no fertilizers/pesticides); Kyusei Nature Farming (Teruo Higa, beneficial microorganisms).",
-            "Permaculture (Bill Mollison, 1970); Organic farming (Lord Northbourne — excludes synthetic chemicals); Regenerative agriculture; Precision farming (site-specific management with GPS/computers)."
+            "1. Major Alternative Sustainable Production Systems",
+            "• Biodynamic Farming (Rudolf Steiner): Holistic ecological farm approach integrating lunar/cosmic rhythms and specialized fermented compost/manure preparations.",
+            "• Biological / Ecological Farming: Minimizes synthetic agrochemicals by managing soil biology and natural controls.",
+            "• Natural Farming (e.g., Fukuoka): No-till, no synthetic fertilizer, no pesticides, minimal weeding/labor using polyculture and timing.",
+            "• Kyusei Nature Farming (Teruo Higa, Japan): Employs Effective Microorganisms (EM) and microbial inoculants to foster soil health.",
+            "• Permaculture (Bill Mollison, 1970s): 'Permanent agriculture/culture' — mimics natural ecosystems in low-maintenance, self-sustaining designs.",
+            "• Organic Farming (term coined by Lord Northbourne; PH law: RA 10068, Organic Agriculture Act of 2010): Excludes synthetic chemical fertilizers, pesticides, GMOs, and growth hormones; relies on compost, biological pest control, and crop rotation.",
+            "• Regenerative Agriculture: Actively rebuilds soil organic carbon, topsoil depth, water retention, and biodiversity.",
+            "• Precision Agriculture (Site-Specific Management): Uses GPS, sensors, drones, and variable-rate computers to apply exact water, seed, and nutrients only where needed inside heterogeneous fields."
           ],
           "quiz": [
             {
-              "q": "Which of the following practices are sustainable?",
+              "q": "Which alternative farming framework coined by Bill Mollison designs low-maintenance landscapes mimicking natural ecosystems?",
               "choices": [
-                "Recycling of nutrients and use of organic fertilizers",
-                "Non-pesticidal control of pests",
-                "Diversified and integrated farming system",
-                "All of the above"
+                "Precision farming",
+                "Permaculture",
+                "Conventional monoculture",
+                "Hydroponics"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which Japanese farming approach developed by Teruo Higa emphasizes beneficial microbial inoculants (Effective Microorganisms)?",
+              "choices": [
+                "Biodynamic farming",
+                "Kyusei Nature Farming",
+                "Industrial monocropping",
+                "Slash-and-burn"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Site-specific crop management using GPS mapping, soil sensors, and variable-rate applicators is called:",
+              "choices": [
+                "Natural farming",
+                "Precision agriculture",
+                "Kaingin farming",
+                "Biodynamic farming"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which production system strictly avoids synthetic chemical fertilizers, synthetic pesticides, and GMOs?",
+              "choices": [
+                "Conventional HEI agriculture",
+                "Organic farming",
+                "Hydroponic synthetic culture",
+                "Chemical-intensive monoculture"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which resource component is NOT classified as part of biological diversity (living genes, species, ecosystems)?",
+              "choices": [
+                "Plant cultivars",
+                "Soil microbes",
+                "Beneficial insects",
+                "Mineral bedrock"
               ],
               "answer": 3,
-              "source": "Crop Science Q574"
-            },
-            {
-              "q": "Some examples of external costs that are avoided in sustainable agriculture are:",
-              "choices": [
-                "Soil erosion, pollution, lower food quality",
-                "Loss of biodiversity and indigenous knowledge",
-                "Erosion of human health and social relationships",
-                "All of the above"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q462"
-            },
-            {
-              "q": "The constancy of production under a given set of environmental, economic, and management conditions is known as:",
-              "choices": [
-                "Stability",
-                "Flexibility",
-                "Sustainability",
-                "Resiliency"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q712"
-            },
-            {
-              "q": "The totality of genes, species, and ecosystems in a region:",
-              "choices": [
-                "Biodiversity",
-                "Sustainability",
-                "Ecology",
-                "Complexity"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q743"
-            },
-            {
-              "q": "Biological diversity includes the following except:",
-              "choices": [
-                "Plants",
-                "Animals",
-                "Soil",
-                "Microorganisms"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q232"
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -1684,64 +1824,66 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-13-1",
           "title": "XIII.1 Concept & Classification/Types of Farming Systems",
           "notes": [
-            "Farming system: Manner in which farm resources (land, labor, capital) are assembled within its environment by technology to produce primary agricultural products.",
-            "Classified by: Enterprise mix (monocropping vs. diversified), Dominant crop, Agro-environment (moisture, topography, elevation), Input use (HEI vs. LEI), Central feature (crop, livestock, integrated), Evolving/Specialized."
+            "1. Defining and Classifying Farming Systems",
+            "A farming system is the organized way a farm household combines land, labor, capital, and technology within its physical and socioeconomic environment to produce crops, livestock, aquaculture, or forestry outputs.",
+            "• Major Classification Criteria (Ruthenberg & FAO): Collection (gathering wild products), Cultivation (shifting cultivation, fallow systems, permanent upland/irrigated farming, perennial crops), and Grassland Utilization (total nomadism, partial nomadism, semi-nomadism, transhumance — permanent home base sending herds seasonally to distant pastures).",
+            "• Practical Classifications: Enterprise mix (monocropping vs. diversified), Dominant commodity (rice-based, coconut-based), Agro-environment (rainfed vs. irrigated; lowland vs. hilly/highland), Input intensity (HEI = high external input vs. LEI = low external input), Central feature (crop, livestock, integrated crop-livestock-fish), and Evolving/Specialized (agritourism, hobby, high-value cutflowers)."
           ],
           "quiz": [
             {
-              "q": "It is a classification of farming systems based on type and intensity of rotation, water supply, cropping patterns and animal activities:",
-              "choices": [
-                "Cultivation",
-                "Grassland",
-                "Collection",
-                "Fallow"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q87"
-            },
-            {
-              "q": "Which of the following does not belong to the classification of farming systems?",
-              "choices": [
-                "Collection",
-                "Grassland utilization",
-                "Cultivation",
-                "Cropping system"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q90"
-            },
-            {
-              "q": "Which of the following is not a type of agricultural systems?",
-              "choices": [
-                "Shifting cultivation system",
-                "Fallow system",
-                "Farming system",
-                "Ley system"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q115"
-            },
-            {
-              "q": "In grassland utilization, farmers with permanent residence sending herds to distant grazing areas is known as:",
+              "q": "In grassland utilization systems, farmers who keep permanent homes while sending herds seasonally with herders to distant pastures practice:",
               "choices": [
                 "Total nomadism",
-                "Partial nomadism",
-                "Semi-nomadism",
-                "Transhumance"
+                "Transhumance",
+                "Shifting cultivation",
+                "Zero-tillage rice"
               ],
-              "answer": 3,
-              "source": "Crop Science Q116"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A blueprint on how a farm is to be developed given its resources and the environment:",
+              "q": "A coconut-based farm integrating black pepper, cacao, and native chickens illustrates a system classified by:",
               "choices": [
-                "Farm plan",
-                "Land use",
-                "Site evaluation",
-                "Farm suitability"
+                "High chemical input only",
+                "Dominant crop and diversified enterprise mix",
+                "Nomadic grazing",
+                "Single-crop monoculture"
               ],
-              "answer": 0,
-              "source": "Crop Science Q525"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which acronym denotes farming heavily reliant on purchased synthetic fertilizers, pesticides, and hybrid seeds?",
+              "choices": [
+                "LEI",
+                "HEI",
+                "SALT",
+                "OPV"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which document lays out how a farm's land, labor, and capital will be allocated across enterprises over a cropping cycle?",
+              "choices": [
+                "Soil textural triangle",
+                "Farm plan",
+                "Insecticide label",
+                "BOP statement"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which traditional Philippine rural labor-exchange custom assists farming families during transplanting and harvesting peaks?",
+              "choices": [
+                "Kaingin",
+                "Bayanihan",
+                "Transhumance",
+                "Puddling"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -1749,63 +1891,68 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-13-2",
           "title": "XIII.2 General Types (Lowland, Upland, Agroforestry, Highland, Dryland)",
           "notes": [
-            "Lowland Farming System (paddy/swampy areas, continuous water), Upland Farming System (flat/plain, rainfed/irrigated), Agro-forestry (crops + animals + woody perennial), Highland Farming System (≥800–1000 m ASL), Dry Farming (≤500 mm annual rainfall without irrigation)."
+            "1. Five General Agro-Ecological Farming Systems",
+            "• Lowland Farming System: Flat bunded/paddy or swampy zones with regular standing water or reliable irrigation (e.g., irrigated rice, taro, kangkong, rice-fish culture).",
+            "• Upland Farming System: Flat to gently rolling non-flooded soils dependent on rainfall or supplemental irrigation (e.g., corn, upland rice, cassava, vegetables).",
+            "• Highland Farming System: Elevated mountainous terrain (≥800–1,000 m ASL) with cool temperatures suited to temperate vegetables (cabbage, carrots, potato, strawberry, cutflowers — Benguet/CAR).",
+            "• Agroforestry System: Deliberate spatial or temporal integration of woody perennials (timber/fruit/fodder trees) with annual crops and/or livestock (flat or sloping sites).",
+            "• Dryland / Dry Farming System: Rainfed farming without irrigation in semi-arid/arid zones receiving ≤500 mm annual rainfall, relying heavily on moisture conservation, mulching, and drought-tolerant crops."
           ],
           "quiz": [
             {
-              "q": "The following are types of shifting cultivation systems, except:",
+              "q": "Farming in cool mountainous areas at 800–1,000 m or higher above sea level—such as Benguet vegetable terraces—is classified as:",
               "choices": [
-                "Intercropping system",
-                "Migration system",
-                "Vegetative system",
-                "Clearance system"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q91"
-            },
-            {
-              "q": "It refers to the manner of utilizing land, including its allocation, development, and management:",
-              "choices": [
-                "Land use",
-                "Land use planning",
-                "Land use plan",
-                "Land distribution"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q89"
-            },
-            {
-              "q": "A type of agricultural system characterized by defined holdings with permanent field divisions and registered land ownership:",
-              "choices": [
-                "Shifting cultivation system",
-                "Fallow system",
-                "Systems with perennial crops",
-                "Grazing system"
+                "Lowland paddy farming",
+                "Highland farming system",
+                "Dryland desert farming",
+                "Swamp aquaculture"
               ],
               "answer": 1,
-              "source": "Crop Science Q68"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A work exchange system of traditional societies with agricultural roots which influences the farmer's agricultural production:",
+              "q": "Growing timber or fruit trees together with annual food crops and livestock on the same parcel defines:",
               "choices": [
-                "Credit system",
-                "Marketing system",
-                "Bayanihan system",
-                "Extension system"
+                "Monocropping",
+                "Agroforestry",
+                "Ley pasture only",
+                "Fallow abandonment"
               ],
-              "answer": 2,
-              "source": "Crop Science Q718"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A major cause of reduction in agricultural land areas due to political/urbanization factors:",
+              "q": "Which farming system operates WITHOUT irrigation in regions receiving 500 mm or less of annual rainfall?",
               "choices": [
-                "Land grabbing",
-                "Soil erosion",
-                "Land conversion",
-                "Agrarian reform"
+                "Wetland rice system",
+                "Dry farming system",
+                "Highland floriculture",
+                "Hydroponics"
               ],
-              "answer": 2,
-              "source": "Crop Science Q717"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which factor is a major socioeconomic driver shrinking total prime agricultural land near expanding Philippine cities?",
+              "choices": [
+                "Contour plowing",
+                "Land conversion for housing/industry",
+                "Green manuring",
+                "Crop rotation"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which system is typified by bunded, puddled fields maintaining regular standing water for rice production?",
+              "choices": [
+                "Upland farming",
+                "Lowland farming",
+                "Dryland farming",
+                "Orchard forestry"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -1821,63 +1968,70 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-14-1",
           "title": "XIV.1 Cropping Patterns (Monocropping, Multiple, Sequential, Intercropping, Relay)",
           "notes": [
-            "Monocropping (one crop annually). Multiple cropping (>1 crop/year on same land): Sequential cropping (hyphen '-', one after harvest of another), Ratoon cropping, Intercropping (plus '+', simultaneous overlap: parallel, companion, multi-storey, synergetic), Relay cropping (slash '/', second crop planted after flowering and before harvest of first)."
+            "1. Cropping System vs. Cropping Pattern & Notation Symbols",
+            "A cropping pattern is the yearly sequence and spatial layout of crops/fallows on a field. A cropping system combines that pattern with all management practices and interactions with resources.",
+            "• Monocropping (Monoculture): One crop species grown annually/continuously on the same land.",
+            "• Multiple Cropping: ≥2 crops grown on the same land within 12 months (intensifies space and/or time):",
+            "  - Sequential Cropping (hyphen '-'): e.g., Rice-Mungbean — second crop planted strictly AFTER first crop is harvested (double/triple cropping).",
+            "  - Ratoon Cropping: New crop regenerates from stubble/roots of harvested crop without replanting (sugarcane, occasionally rice/sorghum).",
+            "  - Intercropping (plus '+'): e.g., Corn+Peanut — ≥2 crops grown simultaneously during a substantial overlap (parallel, companion, multi-storey [coconut+cacao+banana+pineapple], synergetic).",
+            "  - Relay Cropping (slash '/'): e.g., Corn/Sweetpotato — second crop planted AFTER flowering and BEFORE harvest of the first."
           ],
           "quiz": [
             {
-              "q": "A system of cropping in which as many crops as possible are grown on the same land within a year:",
-              "choices": [
-                "Monocropping",
-                "Integrated farming",
-                "Multiple cropping",
-                "Sustainable farming"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q143"
-            },
-            {
-              "q": "It is defined as the spatial and temporal combination of crops in a given area and the management used to produce them:",
-              "choices": [
-                "Cropping system",
-                "Cropping pattern",
-                "Multiple cropping",
-                "Strip cropping"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q228"
-            },
-            {
-              "q": "It is the growing of two crops in rapid sequence of succession planting one after the harvest of the former:",
-              "choices": [
-                "Relay cropping",
-                "Ratoon cropping",
-                "Intercropping",
-                "Sequential cropping"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q229"
-            },
-            {
-              "q": "When a cropping pattern is written, sequential cropping is denoted by what symbol between two crops?",
+              "q": "In standard cropping-pattern notation, which symbol designates INTERCROPPING (two crops grown simultaneously with overlapping vegetative stages)?",
               "choices": [
                 "Hyphen (-)",
+                "Plus sign (+)",
                 "Slash (/)",
-                "Plus (+)",
-                "Multiply (×)"
+                "Equals (=)"
               ],
-              "answer": 0,
-              "source": "Crop Science Q563"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The most critical determinant of the cropping pattern rice followed by rice is:",
+              "q": "Planting mungbean AFTER lowland rice is completely harvested in the same year is written 'Rice–Mungbean' and illustrates:",
               "choices": [
-                "Water availability",
-                "Market accessibility",
-                "Soil texture and topography",
-                "Technology"
+                "Relay cropping",
+                "Sequential cropping",
+                "Ratoon cropping",
+                "Monoculture"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Sowing sweet potato vines beneath maturing corn AFTER corn tassels/flowers but BEFORE harvest exemplifies:",
+              "choices": [
+                "Intercropping",
+                "Relay cropping",
+                "Sole cropping",
+                "Fallow"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Allowing harvested sugarcane stubbles to sprout a second commercial crop without replanting seedpieces is called:",
+              "choices": [
+                "Ratooning",
+                "Stratification",
+                "Hardening",
+                "Roguing"
               ],
               "answer": 0,
-              "source": "Crop Science Q498"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which single resource is the most critical determinant of whether a lowland farmer can execute a 'Rice–Rice' sequential pattern?",
+              "choices": [
+                "Ornamental color",
+                "Reliable year-round water availability",
+                "Soil bedrock depth >10 m",
+                "Presence of windbreaks"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -1885,64 +2039,68 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-14-2",
           "title": "XIV.2 Strip, Sorjan, Alley, SALT, Agroforestry, LEISA & Limitations",
           "notes": [
-            "Strip cropping, Sorjan (parallel beds for upland crops and sinks for lowland rice), Alley cropping (annuals between contour hedgerows), SALT (Sloping Agricultural Land Technology), Crop rotation, LEISA (Low External Input Sustainable Agriculture).",
-            "Limitations of multiple cropping: Allelopathy (detrimental chemical effects) and Morphological differences (mutual shading). LER > 1.00 indicates yield advantage of intercropping."
+            "1. Specialized Multiple-Cropping Designs & LER",
+            "• Strip Cropping: Wide alternating strips of crops cultivated independently. Sorjan: Alternate raised beds (upland crops/vegetables) and flooded sinks (lowland rice/fish) in waterlogged plains. Alley Cropping / SALT: Annual crops between contour legume hedgerows. Crop Rotation: Planned year-to-year crop sequence breaking pest/disease cycles. LEISA: Low External Input Sustainable Agriculture optimizing local cycling.",
+            "• Land Equivalent Ratio (LER) = (Intercrop Yield A ÷ Sole Yield A) + (Intercrop Yield B ÷ Sole Yield B). LER > 1.00 means intercropping gives a land-use yield advantage over sole crops (e.g., LER = 1.25 means sole cropping needs 25% more land for equal yield).",
+            "2. Limitations of Multiple Cropping",
+            "• Biological: Allelopathy (inhibitory biochemicals released by one species) and mutual shading / morphological competition.",
+            "• Operational: Higher labor/management complexity, harder mechanization, unfamiliar companion crops, and strict timing demands."
           ],
           "quiz": [
             {
-              "q": "Land equivalent ratio (LER) is used to measure the yield advantage of intercropping. A LER value higher than 1.00 indicates:",
+              "q": "If Corn+Peanut intercropping yields 0.70 of sole corn and 0.55 of sole peanut on the same hectare, what is the LER and what does it indicate?",
               "choices": [
-                "Disadvantage of intercropping",
-                "Break-even point of intercropping",
-                "Advantage of intercropping",
-                "Intercropping is disastrous"
+                "0.15 — disadvantage",
+                "1.00 — break-even",
+                "1.25 — 25% land-use yield advantage over sole cropping",
+                "2.00 — double yield"
               ],
               "answer": 2,
-              "source": "Crop Science Q441"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "In crop rotation, the most critical factor to consider is:",
+              "q": "The alternate raised-bed (upland vegetables) and flooded-sink (lowland rice) layout designed for poorly drained plains is called:",
               "choices": [
-                "Proper combinations of crops",
-                "Proper intercropping",
-                "Right sequencing the growing crop",
-                "Proper mixing of crops"
+                "Sorjan system",
+                "Zero tillage",
+                "Central leader",
+                "Monoculture"
               ],
-              "answer": 2,
-              "source": "Crop Science Q223"
+              "answer": 0,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The intercropping of cabbages and tomatoes is commonly adopted in vegetable growing areas because of:",
+              "q": "Intercropping tomato alongside cabbage in Philippine vegetable plots is commonly used because tomato volatile compounds help lower:",
               "choices": [
-                "Allelopathy",
-                "Reduced incidence of diamond-back moth",
-                "Reduced incidence of diseases",
-                "Reduced cost of fertilizer"
+                "Soil pH",
+                "Diamondback moth infestation",
+                "Rainfall intensity",
+                "Seed dormancy"
               ],
               "answer": 1,
-              "source": "Crop Science Q315"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Hedgerow is critical in soil conservation. In hilly land farming, the most commonly used hedgerow crop is:",
+              "q": "What biological phenomenon occurs when chemical exudates released by one crop species suppress germination or growth of a neighboring crop?",
+              "choices": [
+                "Heterosis",
+                "Allelopathy",
+                "Phototropism",
+                "Parthenocarpy"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which legume shrub/tree is most widely planted along contour hedgerows in sloping upland farms (SALT) to curb erosion and provide mulch?",
               "choices": [
                 "Mahogany",
-                "Ipil-ipil",
-                "Eucalyptus",
-                "Rensonii"
+                "Ipil-ipil (Leucaena leucocephala)",
+                "Pine",
+                "Coconut"
               ],
               "answer": 1,
-              "source": "Crop Science Q387"
-            },
-            {
-              "q": "The multiple cropping technology is quite difficult for farmers to adopt because of:",
-              "choices": [
-                "The need to grow new and unfamiliar crops",
-                "The need for timely implementation of required practices",
-                "The need for additional resources",
-                "All of the above"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q617"
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -1958,64 +2116,74 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-15-1",
           "title": "XV.1 Site Selection: Socio-Economic & Biological Factors",
           "notes": [
-            "Establishing a crop enterprise requires finding a suitable site, matching suitable crops, and evaluating socio-economic, biological, and physical conditions.",
-            "Socio-Economic factors: Peace & order, manpower, market availability, farmers' preference, zoning/regulations, land tenure. Biological factors: Crops planted, pests & diseases."
+            "1. Purpose of Site Evaluation",
+            "Matching crop ecology to site characteristics minimizes external input costs, risk of failure, and land degradation. Evaluators weigh socio-economic, biological, and physical factors together before committing capital.",
+            "2. Socio-Economic Factors",
+            "• Land accessibility & farm-to-market roads (vital for perishables and bulky crops like banana, sugarcane, cassava).",
+            "• Distance to input suppliers, processing mills, cold storage, and target markets.",
+            "• Labor availability, local wage rates, and specialized worker skills (e.g., tappers for rubber, harvesters for coffee).",
+            "• Land tenure security (ownership vs. tenancy), peace and order, credit access, local ordinances, and community acceptance.",
+            "• Capital requirement and comparative market demand/price stability.",
+            "3. Biological Factors",
+            "• Existing vegetation & weed pressure (dense cogon or sedge infestations signal high land-clearing cost or acidic/compacted soil).",
+            "• Endemic pests, diseases, and soil-borne pathogens (e.g., bacterial wilt history rules out immediate susceptible tomato/eggplant; Panama disease history restricts Cavendish banana).",
+            "• Presence of pollinators, natural enemies, and beneficial soil biota."
           ],
           "quiz": [
             {
-              "q": "The process of assessing the site's resources and environment for developing a crop production enterprise:",
+              "q": "Why is proximity to farm-to-market roads especially critical when selecting a site for leafy vegetables or ripe fruits?",
               "choices": [
-                "Farm plan",
-                "Land use",
-                "Site evaluation",
-                "Farm suitability"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q526"
-            },
-            {
-              "q": "A factor wherein population, neighborhood, peace and order are considered in site selection for crop production:",
-              "choices": [
-                "Biological factor",
-                "Environmental factor",
-                "Sociological factor",
-                "Ecological factor"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q672"
-            },
-            {
-              "q": "What factor is considered when the cost of land, local taxes, labor and facilities are given priority?",
-              "choices": [
-                "Environmental factor",
-                "Economic factor",
-                "Biological factor",
-                "Ecological factor"
+                "They are immune to bruising",
+                "They are bulky and highly perishable, risking rapid postharvest spoilage",
+                "They require zero sunlight",
+                "They store indefinitely at room temperature"
               ],
               "answer": 1,
-              "source": "Crop Science Q679"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "This factor pertains to the people and resources:",
+              "q": "A field with a documented history of severe Ralstonia solanacearum (bacterial wilt) primarily represents which type of site constraint?",
               "choices": [
-                "Physical factor",
-                "Biological factor",
-                "Climatic factor",
-                "Socio-economic factor"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q529"
-            },
-            {
-              "q": "When climate, soil, water and air are given attention in site selection, what factor is considered?",
-              "choices": [
-                "Economical factor",
-                "Biological factor",
-                "Ecological factor",
-                "Sociological factor"
+                "Climatic",
+                "Topographic",
+                "Biological",
+                "Sociopolitical"
               ],
               "answer": 2,
-              "source": "Crop Science Q680"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which of the following is classified as a socio-economic factor in crop site selection?",
+              "choices": [
+                "Soil pH",
+                "Local labor availability and wage rates",
+                "Mean annual rainfall",
+                "Slope steepness"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Heavy natural dominance of cogon grass (Imperata cylindrica) on idle upland parcels often serves as a biological indicator of:",
+              "choices": [
+                "Rich calcareous peat",
+                "Acidic, degraded, nutrient-poor upland soil",
+                "Deep freshwater marsh",
+                "Optimal orchard fertility"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which consideration best determines whether a farmer invests in long-term perennial orchards rather than annual crops on a leased parcel?",
+              "choices": [
+                "Soil color only",
+                "Land tenure security and lease duration",
+                "Daily wind speed",
+                "Leaf venation"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -2023,64 +2191,69 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-15-2",
           "title": "XV.2 Physical Factors (Resources, Soil, Topography & Philippine Climate Stats)",
           "notes": [
-            "PH Climate averages: Rainfall 2,553 mm; Wind speed 7.2 km/hr (leaf tearing in banana/abaca at 30 km/hr); Relative humidity 82%.",
-            "PH Temperature: High elevation 13.2–24.6°C; Low elevation 23.3–31.5°C (−0.6°C per 100 m rise)."
+            "1. Physical Factors",
+            "• Climate: Rainfall pattern/distribution, temperature, sunlight hours, RH, typhoon frequency/belt (Eastern Luzon/Visayas/Bicol lie in higher typhoon incidence than Mindanao).",
+            "• Topography / Slope: Flat (0–3%) suits mechanized annual crops and flooded rice; gently rolling (3–15%) needs contour tillage/strip cropping; steep (>18–30%) favors agroforestry, perennial trees, or protection forest.",
+            "• Soil Attributes: Depth (perennials need deep well-drained profiles >1–1.5 m), texture, structure, pH, fertility, internal drainage, salinity, stoniness, water table depth.",
+            "• Water Resources: Reliability of irrigation canals, rivers, springs, or groundwater wells.",
+            "2. General Philippine Climate Context",
+            "As a humid tropical archipelago influenced by the Southwest Monsoon (Habagat, roughly May–October) and Northeast Monsoon (Amihan, roughly November–April), the Philippines typically experiences warm lowland temperatures year-round (~25–28°C mean annual average, slightly cooler Dec–Feb and hottest Apr–May), high average relative humidity (~75–85%), and distinct spatial rainfall differences governed by mountain ranges (Cordillera, Sierra Madre) and prevailing wind exposure."
           ],
           "quiz": [
             {
-              "q": "This environmental factor includes temperature, rainfall, light and gases:",
+              "q": "Which monsoon typically brings peak southwest rainfall across western Luzon and Visayas between May and October?",
               "choices": [
-                "Physical factor",
-                "Biological factor",
-                "Climatic factor",
-                "Socio-economic factor"
+                "Amihan (Northeast Monsoon)",
+                "Habagat (Southwest Monsoon)",
+                "Polar Vortex",
+                "Harmattan"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Deep-rooted perennial fruit trees such as durian, mango, and rambutan require which soil condition above all?",
+              "choices": [
+                "Perennially waterlogged clay",
+                "Deep, well-drained soil free of shallow hardpans",
+                "Solid bedrock at 15 cm depth",
+                "Saline coastal crust"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which major island group of the Philippines generally experiences the lowest typhoon landfall frequency, favoring banana, pineapple, and cacao plantations?",
+              "choices": [
+                "Bicol Region",
+                "Cagayan Valley",
+                "Mindanao",
+                "Eastern Visayas"
               ],
               "answer": 2,
-              "source": "Crop Science Q528"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "High relative humidity can cause:",
+              "q": "On steep slopes exceeding 18–30%, which land use minimizes accelerated erosion most sustainably?",
               "choices": [
-                "Plant wilting",
-                "Grain drying",
-                "High disease incidence",
-                "Breakage seeds"
+                "Intensive up-and-down row-crop plowing",
+                "Agroforestry, perennial tree crops, or forest cover",
+                "Bare continuous fallow",
+                "Shallow flooded rice without bunds"
               ],
-              "answer": 2,
-              "source": "Crop Science Q202"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Given the relative humidity values below, in which condition will the plant need more water?",
+              "q": "Which physical factor directly governs whether an upland farm can sustain double-cropping during the dry season?",
               "choices": [
-                "60%",
-                "80%",
-                "70%",
-                "90%"
+                "Seed coat color",
+                "Access to reliable irrigation water supply",
+                "Local dialect",
+                "Market stall size"
               ],
-              "answer": 0,
-              "source": "Crop Science Q429"
-            },
-            {
-              "q": "It is generally more rainy at:",
-              "choices": [
-                "Mountainous area",
-                "Low-lying areas",
-                "Seaside areas",
-                "Flat lands"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q168"
-            },
-            {
-              "q": "The temperature, sunlight, humidity and other climatic conditions in a small localized area:",
-              "choices": [
-                "Climate",
-                "Weather",
-                "Microclimate",
-                "None of the above"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q750"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -2096,64 +2269,66 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-16-1",
           "title": "XVI.1 Type I & Type II Philippine Climates",
           "notes": [
-            "Type I: Two pronounced seasons — dry from Nov to May, wet from June to Oct (Ilocos, Occidental Mindoro, Antique, Negros Occidental). Ideal for mango flowering (distinct dry season).",
-            "Type II: No dry season with pronounced maximum rain period from Nov to Jan (Bicol, Samar, Leyte, Surigao, Agusan, Davao)."
+            "1. Basis of PAGASA's Modified Corona Climate Classification",
+            "Developed by Fr. Jose Corona (1920) based on seasonal rainfall distribution (specifically occurrence and length of dry vs. wet periods; a dry month receives <50 mm rain, wet month >200 mm or pronounced rain):",
+            "• Type I — Two Pronounced Seasons: Distinct DRY season (generally November to April) and WET season (May to October). Typical areas: Western Luzon (Ilocos, La Union, Pangasinan, Central Luzon western side, Metro Manila, Cavite, Batangas), western Mindoro, western Negros, and western Panay (e.g., Iloilo, Antique). Best for wet-season rice followed by drought-tolerant dry-season crops (corn, mungbean, tobacco, onion, garlic, watermelon) or irrigated second rice.",
+            "• Type II — No Dry Season, Very Pronounced Maximum Rain Period: Heavy rainfall peaks typically from November/December to January (exposed to Northeast Monsoon and Pacific typhoons); NO true dry season. Typical areas: Eastern coastal belts facing the Pacific — Catanduanes, Sorsogon, eastern Albay, eastern Camarines provinces, eastern Quezon, Northern/Eastern Samar, eastern Leyte, and eastern Mindanao (Surigao, Dinagat, eastern Davao Oriental). Ideal for water-loving perennials (abaca, coconut, cacao, pili) and year-round rainfed rice; grain sun-drying requires mechanical dryers."
           ],
           "quiz": [
             {
-              "q": "Mango requires a climate with distinct dry season of at least four consecutive months. The best climate for mango is:",
+              "q": "The Modified Corona Climate Classification used by PAGASA groups Philippine regions primarily according to:",
               "choices": [
-                "Type 1",
-                "Type 2",
-                "Type 3",
-                "Type 4"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q564"
-            },
-            {
-              "q": "Aurora province is on the eastern part of Luzon, between the Pacific Ocean and Sierra Madre. When the northeast monsoon prevails:",
-              "choices": [
-                "More rain falls in Aurora than in Gabaldon",
-                "More rain falls in Gabaldon than in Aurora",
-                "Equal amounts of rain",
-                "El Niño occurs in both"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q639"
-            },
-            {
-              "q": "An easterly wind blows in this direction:",
-              "choices": [
-                "From east to west",
-                "From the equator to the east",
-                "From west to east",
-                "From the equator to the west"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q388"
-            },
-            {
-              "q": "Which of the following are not elements of weather?",
-              "choices": [
-                "Temperature and wind",
-                "Atmospheric pressure and humidity",
-                "Typhoons and tornadoes",
-                "Precipitation and cloudiness"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q60"
-            },
-            {
-              "q": "The lack of rain during El Niño episodes is an example of:",
-              "choices": [
-                "Permanent drought",
-                "Contingent drought",
-                "Seasonal drought",
-                "Invisible drought"
+                "Elevation above sea level",
+                "Seasonal rainfall distribution (dry vs. wet months)",
+                "Soil parent material",
+                "Daily wind velocity"
               ],
               "answer": 1,
-              "source": "Crop Science Q711"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which Corona climate type features two sharply pronounced seasons—dry from November to April and wet from May to October?",
+              "choices": [
+                "Type I",
+                "Type II",
+                "Type III",
+                "Type IV"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Eastern Samar, Catanduanes, and Sorsogon—with NO dry season and very heavy rainfall peaking from November to January—belong to:",
+              "choices": [
+                "Type I",
+                "Type II",
+                "Type III",
+                "Desert arid"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Why is postharvest mechanical grain drying especially valuable in Type II climate zones?",
+              "choices": [
+                "Ambient rainfall stays high nearly year-round, hampering open sun-drying",
+                "Temperatures fall below freezing",
+                "Rice cannot grow there",
+                "Relative humidity stays under 20%"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Western Luzon provinces such as Ilocos Norte, Pangasinan, and Tarlac fall predominantly under which Corona climate type?",
+              "choices": [
+                "Type I",
+                "Type II",
+                "Type IV",
+                "Polar tundra"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -2161,64 +2336,64 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-16-2",
           "title": "XVI.2 Type III & Type IV Philippine Climates",
           "notes": [
-            "Type III: No very pronounced maximum rain period, with a short dry season lasting 1–3 months (Feb–Apr; Cagayan, Nueva Vizcaya, Capiz, Cebu, Negros Oriental, Masbate, Mt. Province).",
-            "Type IV: Rainfall more or less evenly distributed throughout the year; no dry season (Isabela, Bohol, Cotabato, Lanao, Zamboanga, Bukidnon). Best for most fruit crops."
+            "• Type III — No Very Pronounced Maximum Rain Period; Short Dry Season: Seasons are NOT sharply pronounced—relatively dry for 1–3 months (typically Nov–Apr or Dec–May) and wet the rest of the year. Typical areas: Western Cagayan Valley, Isabela, Mountain Province, eastern Mindoro, Masbate, Romblon, Cebu, eastern Negros, eastern Panay, western Palawan, Bukidnon, and western Mindanao (Zamboanga del Sur).",
+            "• Type IV — Rainfall More or Less Evenly Distributed Throughout the Year: No pronounced dry or peak-rain season; moderate rains fall in nearly every month. Typical areas: Batanes, northeastern Luzon, western Camarines provinces, western Albay, Marinduque, western Leyte, Bohol, northern Cebu, eastern Palawan, and large interiors of Mindanao (Davao, Cotabato, Lanao, Agusan, Bukidnon pockets). Excellent for continuous multi-storey agroforestry, banana, pineapple, cacao, coffee, and rubber."
           ],
           "quiz": [
             {
-              "q": "A prevailing environmental condition in a region over a period:",
+              "q": "Which Corona climate type exhibits NO very pronounced maximum rain period and only a short, relatively dry season lasting 1 to 3 months?",
               "choices": [
-                "Temperature",
-                "Climate",
-                "Weather",
-                "Humidity"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q649"
-            },
-            {
-              "q": "Day to day changes of environmental conditions as influenced by wind, rainfall, temperature and light:",
-              "choices": [
-                "Humidity",
-                "Climate",
-                "Weather",
-                "Intensity"
+                "Type I",
+                "Type II",
+                "Type III",
+                "Type IV"
               ],
               "answer": 2,
-              "source": "Crop Science Q650"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The sum total or average weather of a place on earth:",
+              "q": "Rainfall distributed fairly evenly across all twelve months characterizes:",
               "choices": [
-                "Weather",
-                "Climate",
-                "Climate change",
-                "Global warming"
+                "Type I",
+                "Type II",
+                "Type III",
+                "Type IV"
+              ],
+              "answer": 3,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Bohol, Marinduque, Batanes, and much of central/southern Mindanao (e.g., Davao and Cotabato) exemplify which climate type?",
+              "choices": [
+                "Type I",
+                "Type II",
+                "Type III",
+                "Type IV"
+              ],
+              "answer": 3,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which commercial perennial crops thrive particularly well in Type IV climates because they dislike prolonged droughts?",
+              "choices": [
+                "Desert date palms only",
+                "Banana, pineapple, cacao, rubber, and coffee",
+                "Temperate barley exclusively",
+                "Cacti"
               ],
               "answer": 1,
-              "source": "Crop Science Q555"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A long-term significant change in the average weather in a given region over decades to millions of years:",
+              "q": "Cebu, eastern Negros, and parts of western Cagayan Valley are classically categorized under:",
               "choices": [
-                "Weather",
-                "Climate",
-                "Climate change",
-                "Global warming"
+                "Type I",
+                "Type II",
+                "Type III",
+                "Type IV"
               ],
               "answer": 2,
-              "source": "Crop Science Q560"
-            },
-            {
-              "q": "To obtain a good result, a farmer can spray his crop if the clouds in the sky are of this type:",
-              "choices": [
-                "Cumulonimbus clouds",
-                "Cirrus clouds",
-                "Nimbus clouds",
-                "Nimbostratus clouds"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q499"
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -2234,64 +2409,68 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-17-1",
           "title": "XVII.1 Upland vs. Lowland Land Preparation & Physical/Chemical Changes",
           "notes": [
-            "Jethro Tull: Father of modern tillage. Lowland/wetland preparation (soaking, plowing, harrowing, puddling, leveling — destroys macropores, forms plowpan, anaerobic, pH moves toward neutral).",
-            "Upland/dryland preparation (plowing, harrowing/rotavation, leveling — maintains macro & micropores, aerobic, friable at field capacity)."
+            "1. Upland vs. Lowland Land Preparation",
+            "• Upland (Dryland) Preparation: Performed at friable moisture (moist enough to crumble cleanly without smearing or forming hard clods). Preserves granular/crumb structure, aerates roots, incorporates weeds/residues, and builds furrows/ridges or raised beds for drainage. Excessive wet plowing destroys structure; plowing bone-dry yields hard clods.",
+            "• Lowland (Wetland/Paddy) Preparation: Performed submerged (saturated). Steps: (1) Soak soil to soften → (2) Repair/clean bunds/dikes → (3) Flood and plow (15–20 cm) → (4) Puddle by repeated harrowing/rotavating under shallow water → (5) Level uniformly with a wooden plank/leveler (saves irrigation water, ensures even herbicide/water depth & uniform seedling establishment). Purpose: intentionally destroys aggregates into a dispersed massive mud layer and builds a dense plowpan to curb downward percolation losses.",
+            "2. Physical & Chemical Changes After Flooding (Puddling)",
+            "• Physical: Macropores collapse, bulk density changes/settles into dense mud, percolation slows sharply, subsurface O₂ drops to zero within ~24 hours (leaving only a thin oxidized brown surface film, a few mm thick).",
+            "• Chemical: Soil redox potential (Eh) drops sharply; pH converges toward neutrality (acid soils rise toward ~6.5–7.0; alkaline soils drop); oxidized ions reduce (NO₃⁻ → N₂ gas loss; Fe³⁺ → Fe²⁺; Mn⁴⁺ → Mn²⁺; SO₄²⁻ → H₂S); soluble P and Si availability initially rise; methane (CH₄) generates anaerobically."
           ],
           "quiz": [
             {
-              "q": "The Father of Modern Tillage:",
+              "q": "At which soil consistency should an UPLAND cornfield be plowed to preserve granular structure and avoid clods or smearing?",
               "choices": [
-                "Jethro Till",
-                "Jethro Tull",
-                "James Tull",
-                "John Tull"
+                "Dry and brick-hard",
+                "Friable (moist)",
+                "Sticky liquid slurry",
+                "Frozen solid"
               ],
               "answer": 1,
-              "source": "Crop Science Q133"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A system of land preparation involving plowing and harrowing under submerged condition:",
+              "q": "What is the chief agronomic objective of puddling a flooded lowland rice paddy?",
               "choices": [
-                "Lowland",
-                "Upland",
-                "Dryland",
-                "Tillage"
+                "Maximizing rapid water percolation downward",
+                "Reducing soil percolation loss, controlling weeds, and creating a soft level bed for transplanting",
+                "Increasing oxygen supply deep in the subsoil",
+                "Raising bulk density of dry sand"
               ],
-              "answer": 0,
-              "source": "Crop Science Q105"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The lowland system of preparing the soil results in this physical change:",
+              "q": "Within roughly 24 hours after flooding a lowland paddy, where does free oxygen remain present?",
               "choices": [
-                "Soil structure and granulation are maintained",
-                "Macropores and micropores are maintained",
-                "Macropores are lost and only micropores prevail",
-                "Downward movement of water is normal"
+                "Throughout the entire 1-meter profile",
+                "Only inside a thin oxidized surface soil film (~1–10 mm) and rice root aerenchyma",
+                "Strictly below the plowpan",
+                "Nowhere at all"
               ],
-              "answer": 2,
-              "source": "Crop Science Q106"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A unique component of lowland or wetland system of land preparation:",
+              "q": "Why is accurate field leveling essential after puddling a lowland rice field?",
               "choices": [
-                "Plowing",
-                "Harrowing",
-                "Leveling",
-                "Flooding"
+                "It eliminates the need for fertilizer",
+                "It promotes uniform water depth, better weed suppression, and even crop growth",
+                "It creates standing puddles on half the field",
+                "It converts clay into sand"
               ],
-              "answer": 3,
-              "source": "Crop Science Q135"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Condition of the soil when puddled:",
+              "q": "Upon submergence of an alkaline paddy soil (pH 8.3), soil pH typically shifts:",
               "choices": [
-                "Percolation of water is sharply decreased",
-                "Drainage of water is normal",
-                "Soil clods are broken into aggregates",
-                "Plow sole is absent"
+                "Higher toward pH 10.5",
+                "Downward toward neutrality (~6.5–7.2)",
+                "Stays rigidly at 8.3",
+                "Drops below pH 3.0"
               ],
-              "answer": 0,
-              "source": "Crop Science Q136"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -2299,65 +2478,75 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-17-2",
           "title": "XVII.2 Types/Forms of Tillage Operations & Tillage Patterns",
           "notes": [
-            "Operations: Primary tillage (most aggressive — plowing), Secondary tillage (harrowing, discing, leveling), Seedbed preparation, Inter-tillage.",
-            "Forms: Conventional (residue-free) vs. Conservation tillage (zero/no-till, mulch, strip/zone, minimum, ridge).",
-            "Tillage patterns: Circuitous, Up-and-back/Headland (most field-efficient), Land system."
+            "1. Primary vs. Secondary Tillage",
+            "• Primary Tillage: First deep soil-breaking operation (15–30 cm) to invert soil, kill weeds, and bury crop residues (moldboard plow, disc plow, chisel plow, subsoiler).",
+            "• Secondary Tillage: Shallower follow-up passes to break clods, level the seedbed, incorporate basal fertilizers/pre-emergence herbicides, and uproot emerging weeds (disc/spike-tooth/comb harrow, rotavator, furrowing plow).",
+            "2. Tillage Systems by Intensity",
+            "• Conventional Tillage: Full primary + multiple secondary passes (<15% surface residue). Clean seedbed, higher erosion/fuel/OM-loss risk.",
+            "• Reduced / Minimum Tillage: Fewer passes disturbing only necessary depth/zones.",
+            "• Zero Tillage (No-Till): No prior plowing; seeds dropped straight into slit/dibbled hole through residue (weeds managed via mulch/herbicides).",
+            "• Conservation Tillage: ≥30% surface crop residue retained after planting (mulch-till, strip-till, ridge-till, no-till).",
+            "3. Common Field Plowing Patterns",
+            "• Headland Pattern: Plowing back-and-forth across field interior leaving turning strips ('headlands') at ends, finished last.",
+            "• Circuitous (Round-and-Round) Pattern: Spiraling inward from perimeter or outward from center; fewer turns but leaves diagonal ridges/furrows.",
+            "• Lands Pattern: Dividing wide fields into parallel rectangular strips ('lands') plowed systematically in alternating casting/gathering bouts.",
+            "• Contour Pattern: Following level contour curves across sloping terrain to cut runoff and erosion."
           ],
           "quiz": [
             {
-              "q": "The most aggressive tillage operation:",
+              "q": "Which implement exemplifies a PRIMARY tillage tool designed to cut and invert soil slices during initial land breaking?",
               "choices": [
-                "Ridging",
-                "Plowing",
-                "Harrowing",
-                "Weeding"
+                "Spike-tooth harrow",
+                "Moldboard or disc plow",
+                "Manual knapsack sprayer",
+                "Seed drill"
               ],
               "answer": 1,
-              "source": "Crop Science Q139"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A tillage practice where only necessary operations are performed:",
+              "q": "Which tillage operation shatters clods, levels seedbeds, and incorporates pre-emergence herbicides following initial plowing?",
               "choices": [
-                "Minimum",
-                "Maximum",
-                "Zero",
-                "Upland"
+                "Subsoiling",
+                "Secondary tillage (harrowing/rotavating)",
+                "Contour surveying",
+                "Fallowing"
               ],
-              "answer": 0,
-              "source": "Crop Science Q169"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The final step in upland preparation where furrows or beds are prepared:",
+              "q": "To be classified as conservation tillage, how much surface residue must remain after planting?",
               "choices": [
-                "Ridging",
-                "Plowing",
-                "Harrowing",
-                "Weeding"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q170"
-            },
-            {
-              "q": "The tillage operation that does the initial cutting or breaking of the soil:",
-              "choices": [
-                "Secondary tillage",
-                "Zero tillage",
-                "Primary tillage",
-                "Maximum tillage"
+                "0%",
+                "At least 10%",
+                "At least 30%",
+                "At least 90%"
               ],
               "answer": 2,
-              "source": "Crop Science Q218"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "To prevent soil erosion, the direction of tillage on rolling or hilly fields should be:",
+              "q": "On rolling upland farms, which plowing pattern keeps furrows level across the hillside to minimize water erosion?",
               "choices": [
-                "Across the contour",
-                "Follow the general contour of the land",
-                "Against the contour",
-                "Down-up direction"
+                "Up-and-down slope",
+                "Headland vertical",
+                "Contour plowing",
+                "Diagonal spiral"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Inserting corn seeds directly into narrow punched holes inside rice stubble without plowing illustrates:",
+              "choices": [
+                "Conventional moldboard tillage",
+                "Zero (no-till) tillage",
+                "Wet puddling",
+                "Deep subsoiling"
               ],
               "answer": 1,
-              "source": "Crop Science Q678"
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -2373,65 +2562,69 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-18-1",
           "title": "XVIII.1 Sexual Propagation, Seed Quality/Classes, Seed Performance & Planting Methods",
           "notes": [
-            "Flowers: Staminate, Pistillate, Hermaphroditic, Monoecious (cucurbits), Dioecious (papaya). Hybrid vs. Open-pollinated.",
-            "Seed classes: Breeder, Foundation (white tag), Registered (purple tag), Certified (blue tag), Good seeds. Hardening: 7–14 days prior to transplanting.",
-            "Raising rice seedlings: Wetbed (25–30 days), Dapog (10–14 days on cement/banana leaves/plastic), Dry-bed (20–40 days)."
+            "1. Seed Quality Attributes & Certification Classes",
+            "High-quality planting seed excels in: (1) Genetic purity (true-to-type), (2) Physical purity (free of weed seeds, inert debris, broken grains), (3) High germination & vigor (fast uniform emergence under field stress), (4) Seed health (free of seed-borne fungi, bacteria, viruses, insects), and (5) Low optimal moisture content (≤12–14% for orthodox cereals).",
+            "Certification Chain: Breeder Seed → Foundation Seed → Registered Seed → Certified Seed (commercial farmers).",
+            "2. Seed Performance Indicators & Direct vs. Indirect Planting",
+            "• Germination = radicle/plumule emergence in ideal lab tests vs. Field Emergence (always lower under crusting, pests, drought). Vigor = rapid, uniform, resilient seedling growth under stress.",
+            "• Direct Seeding: Sowing seeds straight into the final field. Used for large-seeded crops, taprooted/transplant-sensitive crops (corn, mungbean, peanut, carrot, radish, okra, direct-seeded rice). Methods: Broadcast, Drilling (continuous row), Hill/Dibbling (spaced pockets).",
+            "• Indirect Seeding (Transplanting): Raising seedlings in a nursery before transferring to the field—ideal for small/expensive seeds, slow initial growers, or to maximize main-field turnover (rice, tomato, eggplant, cabbage, onion, pechay). Rice nursery methods: Wetbed (most common, 20–25 days), Dapog (mat on concrete/banana leaves, no soil, 10–14 days, minimal root shock), Drybed (rainfed)."
           ],
           "quiz": [
             {
-              "q": "Rice seedlings raised through Dapog method are ready for transplanting in:",
+              "q": "In lowland rice cultivation, which seedbed method raises seedlings tightly packed on plastic sheets or concrete WITHOUT soil so they can be transplanted in 10–14 days?",
               "choices": [
-                "25 to 30 days",
-                "10 to 14 days",
-                "20 to 42 days",
-                "40 to 0 days"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q213"
-            },
-            {
-              "q": "A process that starts 7 to 10 days before transplanting of vegetable seedlings wherein gradual withholding of water is made:",
-              "choices": [
-                "Blocking",
-                "Hardening",
-                "Pricking",
-                "Spotting"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q215"
-            },
-            {
-              "q": "In rice seeds, a white tag is attached to the bag of this class of seed:",
-              "choices": [
-                "Breeder Seed",
-                "Registered Seed",
-                "Foundation Seed",
-                "Certified Seed"
+                "Wetbed",
+                "Drybed",
+                "Dapog",
+                "Hydroponic trough"
               ],
               "answer": 2,
-              "source": "Crop Science Q531"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The most favorable condition for storing orthodox seed is:",
+              "q": "Why are root crops like carrot and radish almost always direct-seeded instead of transplanted?",
               "choices": [
-                "Dry and cool condition",
-                "Dry and hot condition",
-                "Moist and cool condition",
-                "Moist and hot condition"
+                "They have no true roots",
+                "Transplanting damages the developing taproot, causing forked or deformed roots",
+                "Their seeds never germinate in soil",
+                "They require grafting"
               ],
-              "answer": 0,
-              "source": "Crop Science Q659"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Crops which have the following characteristics can be planted through direct seeding:",
+              "q": "Which seed quality attribute specifically reflects a seed lot's speed and uniformity of emergence under suboptimal field stress?",
               "choices": [
-                "Seeds are difficult to germinate",
-                "Seeds are expensive",
-                "Seedlings cannot tolerate root disturbance",
-                "Seedlings develop multiple tap roots"
+                "Color brightness",
+                "Seed vigor",
+                "Kernel weight alone",
+                "Husk thickness"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which moisture range is generally recommended for safe medium-term storage of orthodox cereal seeds such as rice and corn?",
+              "choices": [
+                "30–35%",
+                "22–26%",
+                "12–14% or lower",
+                "45–50%"
               ],
               "answer": 2,
-              "source": "Crop Science Q9"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Placing 2–3 corn seeds manually into uniformly spaced pockets along a furrow exemplifies:",
+              "choices": [
+                "Broadcast seeding",
+                "Hill (dibbling) planting",
+                "Dapog transplanting",
+                "Air layering"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -2439,64 +2632,66 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-18-2",
           "title": "XVIII.2 Asexual Propagation & Nursery Practices",
           "notes": [
-            "Natural vegetative propagation: Bulbs (onion), Corms (taro/gabi), Offsets (Eichhornia), Rhizomes (banana, ginger), Stolons (strawberry), Tubers (potato), Leaf plantlets (Bryophyllum), Bulbils (Agave).",
-            "Artificial vegetative propagation: Cuttage, Air layerage/marcotting, Graftage, Separation, Division, Tissue culture."
+            "1. Common Commercial Vegetative Propagules (Philippines)",
+            "Cassava (mature woody stem cuttings, 20–25 cm), Sweet potato (apical vine cuttings, 25–30 cm), Sugarcane (2–3 budded stem setts/canepoints), Banana (sword suckers — narrow leaves & wide base preferred over water suckers; or tissue-cultured plantlets), Pineapple (crowns [slowest, uniform], slips [intermediate], suckers [fastest fruiting]), Gabi/Taro (corms/cormels/setts), Ginger (rhizome pieces), Black pepper (orthotropic/climbing runner cuttings).",
+            "2. Essential Nursery Management Practices",
+            "Good nursery media combine drainage/aeration (sand/rice hull/coco coir), water/nutrient holding (loam soil/compost/peat), and sterility (solarization/roasting/steam to eliminate damping-off fungi Pythium, Rhizoctonia). Key operations: Potting/bagging in perforated polyethylene bags, gradual shade reduction (75% → 50% → full sun), hardening (gradually withholding water/increasing light 7–14 days pre-transplant to toughen cuticle and prevent transplant shock), pricking off (transferring crowded young seedlings into individual containers/trays), and roguing (removing off-type/diseased plants)."
           ],
           "quiz": [
             {
-              "q": "The type of planting material used for Chinese gabi:",
+              "q": "In banana propagation, why are 'sword suckers' preferred over 'water suckers'?",
               "choices": [
-                "Corm",
-                "Stem cutting",
-                "Rhizome",
-                "Bulb"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q172"
-            },
-            {
-              "q": "The leafy shoots originating from axillary buds borne at the base of the pineapple fruit are called:",
-              "choices": [
-                "Suckers",
-                "Slips",
-                "Runners",
-                "Crowns"
+                "They lack any roots or leaves",
+                "They have vigorous wide rhizome bases, narrow leaves, and bear bunches sooner",
+                "They grow without sunlight",
+                "They produce seedless coconuts"
               ],
               "answer": 1,
-              "source": "Crop Science Q179"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The common planting material for abaca:",
+              "q": "Among pineapple vegetative planting materials, which type generally fruits SOONEST after planting?",
               "choices": [
-                "Tubers",
-                "Bulbs",
-                "Suckers",
-                "Rhizomes"
+                "Crown",
+                "Slip",
+                "Sucker (ground/shoot sucker)",
+                "Dry seed"
               ],
               "answer": 2,
-              "source": "Crop Science Q647"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Crops that could be propagated by crown, suckers and slips:",
+              "q": "Gradually reducing watering and shading on vegetable seedlings 7–10 days before transplanting to boost cuticle thickness and survival is called:",
               "choices": [
-                "Abaca",
-                "Pineapple",
-                "Banana",
-                "Gabi"
+                "Pricking off",
+                "Hardening",
+                "Roguing",
+                "Stratification"
               ],
               "answer": 1,
-              "source": "Crop Science Q648"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Another term for propagating material:",
+              "q": "Transferring newly sprouted seedlings from a crowded seedbox into wider individual pots or trays is known as:",
               "choices": [
-                "Vegetative",
-                "Division",
-                "Separation",
-                "Propagules"
+                "Pricking off",
+                "Marcotting",
+                "Ratooning",
+                "Topping"
               ],
-              "answer": 3,
-              "source": "Crop Science Q682"
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Removing weak, off-type, or virus-infected seedlings from a nursery bed to protect purity and plant health is called:",
+              "choices": [
+                "Hardening",
+                "Roguing",
+                "Puddling",
+                "Etiolation"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -2512,64 +2707,67 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-19-1",
           "title": "XIX.1 Seed Analysis & Viability Testing (Germination & Tetrazolium)",
           "notes": [
-            "Standard Germination Test: Rag doll (rolled-towel) method, Seedbox method (sterilized soil), Petri dish method (absorbent filter paper — best for very small seeds).",
-            "Tetrazolium Test: Colorimetric biochemical test — viable respiring seeds stain RED; dead seeds remain colorless."
+            "1. Seed Sampling and Viability Tests",
+            "Accurate lab tests require drawing a representative composite/working sample from across the seed lot (top, middle, bottom of bags).",
+            "• Germination Test (Standard: e.g., 4 replicates × 100 seeds): Rolled-paper/ragdoll, Petri-dish, or sand/seedbox methods. % Germination = (Normal Seedlings Germinated ÷ Total Seeds Tested) × 100. Only healthy, balanced normal seedlings count (abnormal/weak/rotted excluded). Example: 340 normal out of 400 seeds → 85% germination.",
+            "• Tetrazolium (TZ) Biochemical Viability Test: Fast (~24 hr) test for dormant or slow-germinating seeds. Soaked/bisected seeds are immersed in 2,3,5-triphenyl tetrazolium chloride (colorless). Living respiring embryo tissues reduce TZ via dehydrogenase enzymes into red formazan; dead tissue stays white/unstained.",
+            "• Other Rapid Checks: Float test (empty/unfilled seeds float), Cut test (visual embryo soundness), Excised embryo test."
           ],
           "quiz": [
             {
-              "q": "In a tetrazolium test, viable seeds will stain:",
+              "q": "In a ragdoll germination test using 200 rice seeds, 166 produce healthy normal seedlings, 14 are abnormal, and 20 fail to sprout. What is the official % germination?",
               "choices": [
-                "Red",
-                "Blue",
-                "Green",
-                "Yellow"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q305"
-            },
-            {
-              "q": "To ensure high emergence, seeds must be viable enough. Which method is commonly used in testing seed viability?",
-              "choices": [
-                "Rag doll method",
-                "Petri-dish method",
-                "Seed box method",
-                "78 hours"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q374"
-            },
-            {
-              "q": "What is the germination percentage of corn if 180 normal seedlings emerged out of 200 seeds sown?",
-              "choices": [
-                "80%",
                 "90%",
-                "85%",
-                "95%"
+                "83%",
+                "76%",
+                "93%"
               ],
               "answer": 1,
-              "source": "Crop Science Q438"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The most suitable substrate for germination test of very small seeds is:",
+              "q": "In the Tetrazolium (TZ) viability test, LIVING respiring embryo tissues turn what color due to formazan formation?",
               "choices": [
-                "Rolled filter paper",
-                "Petri dish lined with filter paper",
-                "Ragdoll method",
-                "Sand"
+                "Blue",
+                "Bright red/pink",
+                "Pitch black",
+                "Translucent yellow"
               ],
               "answer": 1,
-              "source": "Crop Science Q662"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A seed is considered alive in the tetrazolium test when the:",
+              "q": "Which enzyme group in living seed embryos drives the reduction of colorless tetrazolium chloride to red formazan?",
               "choices": [
-                "Whole seed is stained",
-                "Radicle portion is not stained",
-                "Plumule portion is not stained",
-                "Half the seed is stained"
+                "Amylases",
+                "Dehydrogenases",
+                "Cellulases",
+                "Proteases"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Why is the Tetrazolium test particularly useful for dormant tree or grass seeds?",
+              "choices": [
+                "It skips waiting weeks for germination by testing viability within ~24 hours",
+                "It kills weed seeds inside the bag",
+                "It doubles genetic purity",
+                "It replaces field irrigation"
               ],
               "answer": 0,
-              "source": "Crop Science Q632"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "If a standard germination test detects 15% severely twisted rootless seedlings, those seedlings should be:",
+              "choices": [
+                "Counted as normal",
+                "Excluded from % germination as abnormal",
+                "Replanted as certified breeders",
+                "Averaged with inert sand"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -2577,64 +2775,70 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-19-2",
           "title": "XIX.2 Seed Purity, Seeding Rate & Planting Population",
           "notes": [
-            "Seed purity: Percentage of pure seed of the desired kind without contaminants.",
-            "Seeding rate adjustment: Actual seed needed = Recommended seeding rate / (% germination / 100). Planting systems: Square, Quincunx (square + center plant), Triangular, Contour/Terrace."
+            "1. Physical Purity & Pure Live Seed (PLS)",
+            "• % Purity = (Weight of Pure Seeds ÷ Total Sample Weight) × 100. Sample components: pure seed, other crop seed, weed seed, inert matter (chaff, stones, soil).",
+            "• % Pure Live Seed (PLS) = (% Purity × % Germination) ÷ 100. Example: 96% purity × 85% germ ÷ 100 = 81.6% PLS.",
+            "• Adjusted Seeding Rate = Recommended Rate ÷ (% Germ / 100) [or ÷ (% PLS / 100)]. Example: Rec 20 kg/ha, 80% germ → 20 ÷ 0.80 = 25 kg/ha needed.",
+            "2. Plant Population & Spacing Formulas (Worked Examples)",
+            "• Square / Rectangular Spacing: Population = Area (m²) ÷ (Distance between rows × Distance between hills) × Plants per hill. Example: Corn in 1 ha (10,000 m²), 0.75 m × 0.25 m, 1 plant/hill → 10,000 ÷ 0.1875 = 53,333 plants/ha.",
+            "• Triangular (Equilateral) Spacing: Holds ~15.5% more plants than square spacing at equal inter-plant distance: Population = Area ÷ (d² × 0.866). Example: Trees 10 m apart in 1 ha: 10,000 ÷ (100 × 0.866) = 115 trees (vs. 100 square).",
+            "• Quincunx (Diagonal) Spacing: Square grid + one filler/center tree per square."
           ],
           "quiz": [
             {
-              "q": "The recommended seeding rate of peanut is 90 kg/ha. To ensure a good crop stand, how many kg of seed is needed if germination is only 70%?",
+              "q": "A seed lot shows 95% purity and 80% germination. What is its Pure Live Seed (PLS) percentage?",
               "choices": [
-                "100.0",
-                "125.0",
-                "112.5",
-                "128.6"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q495"
-            },
-            {
-              "q": "A system of spacing and arrangement in planting of perennial crops wherein seedlings are sown using square arrangement with an additional plant in the center:",
-              "choices": [
-                "Square arrangement",
-                "Quincunx",
-                "Triangular",
-                "Contour or Terrace system"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q260"
-            },
-            {
-              "q": "A drill method of seeding mungbean with 30 seeds per linear meter and rows spaced at 50 cm gives how many plants per hectare?",
-              "choices": [
-                "60,000",
-                "66,000",
-                "63,000",
-                "69,000"
+                "76%",
+                "87.5%",
+                "95%",
+                "175%"
               ],
               "answer": 0,
-              "source": "Crop Science Q546"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "In the wet bed method of raising rice seedlings, how many square meters of seedbed is needed to sow a bag of palay seed to plant one hectare?",
+              "q": "If the recommended corn seeding rate is 16 kg/ha at 100% germination, how much seed should be sown if the seed bag tests at 80% germination?",
               "choices": [
-                "200 sq m",
-                "400 sq m",
-                "300 sq m",
-                "500 sq m"
+                "12.8 kg/ha",
+                "16 kg/ha",
+                "20 kg/ha",
+                "24 kg/ha"
               ],
-              "answer": 1,
-              "source": "Crop Science Q614"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A desiccant commonly used in seed storage to prevent further moisture absorption by seeds:",
+              "q": "Calculate the exact plant population of 1 hectare (10,000 m²) planted to corn at 0.80 m between rows × 0.25 m between hills, 1 plant per hill:",
               "choices": [
-                "Silica gel",
-                "Carnauba wax",
-                "Freon",
-                "Liquid nitrogen"
+                "25,000 plants/ha",
+                "40,000 plants/ha",
+                "50,000 plants/ha",
+                "80,000 plants/ha"
               ],
-              "answer": 0,
-              "source": "Crop Science Q173"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Compared to a square planting layout at equal tree-to-tree spacing, approximately how many more trees fit per hectare using an equilateral triangular layout?",
+              "choices": [
+                "5% fewer",
+                "Exactly the same",
+                "About 15.5% more",
+                "Twice as many (100% more)"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "In physical seed purity analysis, broken seed fragments smaller than half original size, soil particles, and chaff are sorted as:",
+              "choices": [
+                "Pure seed",
+                "Other crop seed",
+                "Inert matter",
+                "Noxious weed seed"
+              ],
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -2650,64 +2854,67 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-20-1",
           "title": "XX.1 Windbreak, Shading, Hardening, Pricking, Roguing, Mulching & Pruning",
           "notes": [
-            "Windbreak (protects from strong wind), Shading (for sciophytes), Hardening (acclimatization), Pricking (transfer from overcrowded container), Roguing (removal of off-type/diseased plants), Mulching.",
-            "Pruning: Heading-back (terminal cuts, capitalizes on apical dominance) vs. Thinning-out (complete branch removal)."
+            "• Windbreaks / Shelterbelts: Rows of deep-rooted, wind-firm trees (e.g., bamboo, Casuarina/agoho, kakawate, ipil-ipil) placed perpendicular to prevailing destructive winds; protect a downwind zone of roughly 10–20× tree height.",
+            "• Shading: Overhead nets/nurse trees protecting sciophytes (cacao, coffee, vanilla, anthurium, nursery seedlings) from excess heat/radiation.",
+            "• Hardening / Pricking / Roguing: Acclimating seedlings pre-transplant; spacing crowded seedlings; removing off-types/diseased plants.",
+            "• Mulching: Organic (rice straw, leaves) or plastic film covering soil to conserve moisture, buffer temperature, block weeds, prevent splashing of soil-borne spores, and lower erosion. Silver/black plastic mulch repels aphids/thrips while blocking weeds.",
+            "• Pruning: Selective removal of plant parts to train architecture, balance vegetative vs. reproductive growth, admit sunlight/air (reducing fungal disease), remove dead/diseased wood, or rejuvenate older trees. Modes: Heading back (removing terminal shoot tips → encourages lateral branching), Thinning out (removing entire branches from point of origin → opens canopy), Topping/Pinching (removing soft apical tips), Rejuvenation pruning. Tree forms: Central leader, Modified leader, Open-center/vase (peach, citrus, coffee capping)."
           ],
           "quiz": [
             {
-              "q": "The judicious removal of plant parts to control the growth of a plant physically:",
+              "q": "Which type of pruning cuts back only the terminal portion of a shoot to stimulate lateral branching below the cut?",
               "choices": [
-                "Trimming",
-                "Training",
-                "Topping",
-                "Pruning"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q57"
-            },
-            {
-              "q": "A process of transferring the seedlings from one container such as seedbox to another container before they are brought to the field:",
-              "choices": [
-                "Pricking",
-                "Blocking",
-                "Hardening",
-                "Seeding"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q274"
-            },
-            {
-              "q": "Which are not included as rogues in seed production?",
-              "choices": [
-                "Weeds",
-                "Plants that are genetically pure and conform with the standard of the variety",
-                "Plants of other cultivars of the same species",
-                "Diseased plants of the same cultivar"
+                "Thinning out",
+                "Heading back",
+                "Desuckering",
+                "Girdling"
               ],
               "answer": 1,
-              "source": "Crop Science Q177"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The general term for techniques that control the growth of plants in terms of shape, size, and spatial direction:",
+              "q": "Removing an entire shaded or rubbing branch completely back to its point of origin on the trunk to open canopy light is called:",
               "choices": [
-                "Training",
-                "Pruning",
+                "Thinning out",
                 "Pinching",
-                "Trimming"
+                "Banding",
+                "Tuxying"
               ],
               "answer": 0,
-              "source": "Crop Science Q141"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The most practical mulching material in the lowland tropics is:",
+              "q": "Which plastic mulch design simultaneously suppresses weed germination beneath the film and repels flying insect vectors such as aphids?",
               "choices": [
-                "Dark plastic",
-                "Rice straw",
-                "Leaves",
-                "Rice hull"
+                "Clear transparent plastic",
+                "Silver-on-black reflective plastic mulch",
+                "Bare moist clay",
+                "Dry sawdust"
               ],
               "answer": 1,
-              "source": "Crop Science Q732"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "To be most effective against typhoon gusts, a live windbreak should be planted:",
+              "choices": [
+                "Parallel to the wind direction",
+                "Perpendicular to the prevailing destructive wind direction",
+                "Only inside concrete greenhouses",
+                "Directly underneath the orchard canopy"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which cultural practice removes dead, diseased, or unproductive branches to improve canopy airflow and fruit quality?",
+              "choices": [
+                "Subsoiling",
+                "Pruning",
+                "Puddling",
+                "Vernalization"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -2715,64 +2922,68 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-20-2",
           "title": "XX.2 Fruit Thinning, Ratooning, Desuckering, Trellising, Propping, Bagging & Flower Induction",
           "notes": [
-            "Fruit thinning, Deblossoming, Ratooning, Desuckering (banana/abaca), Training, Trellising, Propping, Fruit bagging (prevents fruit flies & damage), Latex stimulation (Ethrel in rubber).",
-            "Flower induction: Hacking, smudging, KNO₃ (Carabao, Pico, Pahutan mango), CaC₂/Ethrel (pineapple). Sex expression: Maleness (long days, high temp, GA); Femaleness (short days, low temp, auxin/ethylene)."
+            "• Fruit Thinning: Removing excess young fruitlets so remaining fruits grow larger, sweeter, and avoid alternate/biennial bearing (mango, citrus, apple, grapes).",
+            "• Ratooning: Allowing stubble/regrowth after first harvest to form a second crop (sugarcane, occasionally rice/sorghum).",
+            "• Desuckering / Pruning Suckers: Removing excess shoots/suckers competing with the main fruit-bearing stem (banana — keep 1 mother + 1 follower + 1 peeper; tobacco topping + desuckering).",
+            "• Trellising & Propping: Trellises support climbing vines (ampalaya, cucumber, pole sitao, passionfruit, black pepper) off wet soil for cleaner fruit and better light; Props (bamboo/wood poles) brace heavy fruiting banana/mango/papaya stalks against wind snap.",
+            "• Bagging (Wrapping): Enclosing developing fruits (mango, jackfruit, guava, banana bunches) in paper/newsprint/plastic sleeves to exclude fruit flies, borers, latex stains, and bruising.",
+            "• Flower Induction: Forcing uniform/off-season flowering—e.g., Potassium nitrate (KNO₃, ~1–2% spray) on mature Philippine Carabao mango shoots (discovered by Dr. Ramon C. Barba!), ethephon/calcium carbide (CaC₂) in pineapple, smudging (smoke ethylene) in mango, vernalization (chilling), or photoperiod manipulation (night-break lighting in chrysanthemum)."
           ],
           "quiz": [
             {
-              "q": "Cultural control of fruit flies attacking mangoes in Guimaras:",
+              "q": "Which Filipino horticulturist won international acclaim for discovering that spraying potassium nitrate (KNO₃) induces uniform off-season flowering in Carabao mango?",
               "choices": [
-                "Bagging",
-                "Releasing sterilized male fruit flies",
-                "Using yellow sticky traps",
-                "Pruning"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q367"
-            },
-            {
-              "q": "It is the training system of trees that results in the strongest branches but allows the entry of the least light in the canopy:",
-              "choices": [
-                "Central leader",
-                "Open center or vase",
-                "Modified leader",
-                "None of the above"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q615"
-            },
-            {
-              "q": "The use of specialized structure to shield plants from too much rain:",
-              "choices": [
-                "Crop forcing",
-                "Crop improvement",
-                "Cropping system",
-                "Drainage"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q663"
-            },
-            {
-              "q": "The most suitable mulching material in the highland because of lower temperature is:",
-              "choices": [
-                "Leaves",
-                "Dark plastic",
-                "Rice straw",
-                "Grasses"
+                "Dr. Pedro Escuro",
+                "Dr. Ramon C. Barba",
+                "Dr. Emerita de Guzman",
+                "Dr. Dolores Ramirez"
               ],
               "answer": 1,
-              "source": "Crop Science Q733"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Light requirement of shade-tolerant crops can be manipulated by the following practices except:",
+              "q": "Wrapping developing mango and jackfruit fruits inside brown paper or newspaper bags primarily protects them against:",
               "choices": [
-                "Building shading structures",
-                "Application of plant growth regulators",
-                "Manipulating plant density",
-                "Intercropping"
+                "Soil acidity",
+                "Fruit fly oviposition, physical scars, and latex burns",
+                "Root-knot nematodes",
+                "Potassium deficiency"
               ],
               "answer": 1,
-              "source": "Crop Science Q729"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "In commercial Cavendish banana production, leaving only one mother plant, one follower, and one young peeper per mat requires regular:",
+              "choices": [
+                "Vernalization",
+                "Desuckering",
+                "Tuxying",
+                "Subsoiling"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Propping banana pseudostems bearing heavy developing bunches with bamboo poles primarily prevents:",
+              "choices": [
+                "Iron chlorosis",
+                "Stalk breakage and toppling under bunch weight or wind",
+                "Pollination failure",
+                "Bacterial wilt"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Applying short artificial light breaks during the middle of the night prevents premature flowering in which classic short-day cutflower?",
+              "choices": [
+                "Pineapple",
+                "Chrysanthemum",
+                "Tomato",
+                "Corn"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -2788,65 +2999,67 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-21-1",
           "title": "XXI.1 Methods of Irrigation (Surface, Sprinkler, Drip/Trickle)",
           "notes": [
-            "Surface irrigation: Furrow method (gentle slope, high WHC), Basin method (hilly lands, 60–70% efficiency).",
-            "Sprinkler system: Small droplets, various slopes/soils, 70–80% efficiency.",
-            "Drip/trickle system: Directly to root zone, combinable with fertigation, requires filtration, most efficient (80–90%)."
+            "1. Three Major Irrigation Methods",
+            "• Surface / Gravity Irrigation (lowest equipment cost; ~40–60% efficiency): Water flows by gravity across/along the soil surface. Types: Flooding (wild/border/basin — standard for lowland rice), Furrow (water flows in trenches between crop ridges — corn, sugarcane, vegetables; reduces foliage wetting). Requires well-leveled land.",
+            "• Sprinkler / Overhead Irrigation (~65–80% efficiency): Pressurized water pumped through nozzles simulates rain. Adapts to rolling slopes/sandy soils; good for frost protection; disadvantages: high capital/energy cost, wind drift, and wetting leaves can worsen fungal/bacterial diseases.",
+            "• Drip / Trickle / Micro-Irrigation (highest efficiency: ~85–95%): Pressurized low-volume delivery through emitters directly into the root zone drop by drop. Saves water, keeps foliage dry, suppresses inter-row weeds, supports fertigation (soluble fertilizer injection); disadvantages: highest upfront cost and emitter clogging (requires filtration!).",
+            "• Subsurface Irrigation: Buried perforated pipes/soaker lines or controlled raised water tables feeding roots from below."
           ],
           "quiz": [
             {
-              "q": "In environments where water is scarce and expensive, and the soil is sandy and porous, irrigation is best done by:",
+              "q": "Which irrigation method delivers the HIGHEST water-use efficiency (~85–95%) while keeping crop foliage dry to limit fungal diseases?",
               "choices": [
+                "Wild surface flooding",
                 "Furrow irrigation",
-                "Overhead irrigation",
-                "Drip irrigation",
-                "All of the above"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q83"
-            },
-            {
-              "q": "Because irrigation water is applied in small amounts without disturbing the surface, soil erosion and crustation are eliminated when using:",
-              "choices": [
-                "Flood-irrigation",
-                "Drip irrigation",
-                "Furrow irrigation",
-                "Sprinkler irrigation"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q146"
-            },
-            {
-              "q": "The method of slowly applying small amounts of water directly to the plant root zone:",
-              "choices": [
-                "Water harvesting",
-                "Chemigation",
-                "Trickle irrigation",
-                "Fertigation"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q635"
-            },
-            {
-              "q": "The artificial means of applying water to plants:",
-              "choices": [
-                "Flooding",
-                "Irrigation",
-                "Drip irrigation",
-                "Water harvesting"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q589"
-            },
-            {
-              "q": "The collection of rain water runoff for a productive use:",
-              "choices": [
-                "Flooding",
-                "Irrigation",
-                "Drip irrigation",
-                "Water harvesting"
+                "Overhead sprinkler",
+                "Drip (trickle) irrigation"
               ],
               "answer": 3,
-              "source": "Crop Science Q590"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which operational problem is the most frequent maintenance hazard in drip irrigation systems using surface pond or river water?",
+              "choices": [
+                "Extreme leaf scalding",
+                "Emitter clogging by silt, algae, or mineral precipitates",
+                "Severe wind drift",
+                "Massive runoff gullies"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "On uneven sandy hillsides where gravity surface flooding causes severe seepage and erosion, which method is better suited?",
+              "choices": [
+                "Furrow flooding",
+                "Sprinkler or drip irrigation",
+                "Paddy basin",
+                "Check dam only"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Injecting water-soluble fertilizers directly through a drip or sprinkler network is known as:",
+              "choices": [
+                "Topdressing",
+                "Fertigation",
+                "Foliar dusting",
+                "Hydroponic aeration"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which surface irrigation method channels water down trenches between raised ridges for row crops like corn, cotton, and eggplant?",
+              "choices": [
+                "Basin flooding",
+                "Furrow irrigation",
+                "Subirrigation",
+                "Fogging"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -2854,64 +3067,66 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-21-2",
           "title": "XXI.2 Managing Soil Moisture (Dry & Wet Seasons) & Drainage",
           "notes": [
-            "Dry season: Mulch (rice straw, leaves, silver-coated plastic — avoid black plastic), shade young plants, weed control, incorporate compost.",
-            "Wet season: Raised/high beds to prevent waterlogging, plant wet-tolerant crops (taro, kangkong), trellis vines. Drainage removes excess water for root aeration."
+            "1. Water Requirements & Seasonal Moisture Management",
+            "• Critical Growth Stages for Water: Seed germination, flowering/tasseling/silking (most sensitive in corn!), panicle initiation/heading (rice), and fruit enlargement. Alternate Wetting and Drying (AWD) in lowland rice saves 15–30% water and lowers CH₄ emissions without cutting yield.",
+            "• Dry Season: Mulching, minimum tillage, drought-tolerant cultivars, windbreaks, deficit irrigation prioritized at flowering, organic matter buildup, small farm reservoirs (SFRs).",
+            "• Wet Season & Drainage: Drainage removes excess gravitational water from the root zone to prevent O₂ starvation (hypoxia), H₂S buildup, and root rots. Surface drainage (graded open ditches, furrows, raised beds, cambered plots) removes ponded surface runoff; Subsurface drainage (buried perforated pipes/tiles, mole drains) lowers a persistently high water table."
           ],
           "quiz": [
             {
-              "q": "Compared to shallow-rooted plants, deep-rooted plants require:",
+              "q": "During which physiological stage is maize (corn) MOST sensitive to yield loss from severe water deficit?",
               "choices": [
-                "More frequent irrigation and larger volume",
-                "More frequent irrigation but smaller volume",
-                "Less frequent irrigation but larger volume of water per irrigation",
-                "Less frequent irrigation and smaller volume"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q530"
-            },
-            {
-              "q": "Irrigation water is no longer needed at this stage of rice development:",
-              "choices": [
-                "Seedling",
-                "Vegetative",
-                "Reproductive",
-                "Ripening"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q308"
-            },
-            {
-              "q": "The removal of excess water from the soil through the construction of drainage canals:",
-              "choices": [
-                "Evaporation",
-                "Drainage",
-                "Transpiration",
-                "Seepage"
+                "Dry harvest maturity",
+                "Tasseling and silking (flowering)",
+                "Late leaf senescence",
+                "Dry storage"
               ],
               "answer": 1,
-              "source": "Crop Science Q610"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Drainage is important in agriculture. Which is not a role of drainage?",
+              "q": "What water-saving paddy practice periodically lets flooded water recede ~15 cm below the soil surface before re-flooding?",
               "choices": [
-                "Soil aeration",
-                "Entry of oxygen into the soil",
-                "Release of CO₂ to the atmosphere",
-                "Dissolve nutrients in the soil"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q641"
-            },
-            {
-              "q": "A water impounding earth-dam structure designed to collect rainfall and runoff water:",
-              "choices": [
-                "Tube well",
-                "Small farm reservoir",
-                "Diversion system",
-                "Rainfall"
+                "Continuous deep flooding",
+                "Alternate Wetting and Drying (AWD)",
+                "Subsurface salinization",
+                "Rainfed fallow"
               ],
               "answer": 1,
-              "source": "Crop Science Q313"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "The primary objective of installing agricultural drainage in waterlogged upland soils is to:",
+              "choices": [
+                "Raise soil temperature above 60°C",
+                "Remove excess gravitational water and restore root-zone oxygen (aeration)",
+                "Leach out all soil clay",
+                "Promote methane generation"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Raised beds and graded open ditches used to carry standing rainwater away from vegetable plots exemplify:",
+              "choices": [
+                "Subsurface tile drainage",
+                "Surface drainage",
+                "Drip fertigation",
+                "Hydroponics"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which soil-water saving practice simultaneously lowers evaporation, moderates topsoil heat, and suppresses weed emergence during dry months?",
+              "choices": [
+                "Bare clean plowing",
+                "Organic or plastic mulching",
+                "Overhead midday misting",
+                "Repeated deep rotavation"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -2927,64 +3142,68 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-22-1",
           "title": "XXII.1 Fertilizer Application Methods, Organic Sources & Liming",
           "notes": [
-            "Methods: Broadcast, Band application (2–3 cm beneath & beside seed), Sidedressing, Topdressing, Localized placement (urea mudballs), Foliar application (corrects trace element deficiency).",
-            "Other sources: Organic compost (Trichoderma harzianum speeds decomposition: 10 kg/ton), Green manure, Azolla (Anabaena azolla: 30 T/ha = 150 kg N/ha). Liming ideal pH: 6.0–6.5."
+            "1. Nutrient Stewardship (The 4R Framework)",
+            "Maximize fertilizer efficiency and protect waterways using Right Source, Right Rate, Right Time, Right Place.",
+            "• Placement: Broadcast (rice/pasture), Band (2–5 cm side/below seed), Basal in-row (P/K), Topdress/Sidedress (split N), Ring/Hole (trees), Foliar (micronutrients), Fertigation (drip).",
+            "• Common Fertilizer Examples: Urea (46-0-0), Ammonium sulfate (21-0-0 + 24% S), Ammophos (16-20-0), DAP (18-46-0), Complete (14-14-14), Muriate of potash (0-0-60).",
+            "• Organic Sources & Biofertilizers: Animal manures (poultry highest N–P–K among common farm manures), compost, vermicast, green manures, Azolla (floating fern hosting Anabaena azollae in paddies), Rhizobium inoculants (legumes), Mycorrhizae (P uptake).",
+            "• Liming Acidic Soils: Apply calcitic (CaCO₃) or dolomitic (CaMg(CO₃)₂) lime ahead of planting and incorporate; raises pH, neutralizes toxic Al³⁺, and frees fixed phosphorus."
           ],
           "quiz": [
             {
-              "q": "The method of fertilizer application where materials are applied uniformly over the entire area before planting or while crops are growing:",
+              "q": "Which floating aquatic fern harbors the nitrogen-fixing cyanobacterium Anabaena azollae and serves as green manure in irrigated rice paddies?",
               "choices": [
-                "Broadcast",
-                "Localized application",
-                "Foliar application",
-                "Knife application"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q708"
-            },
-            {
-              "q": "Nutrients are applied on the aerial part of the plant and penetrate the cuticle of the leaf or the stomata:",
-              "choices": [
-                "Broadcast",
-                "Localized application",
-                "Foliar application",
-                "Knife application"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q709"
-            },
-            {
-              "q": "The minimum guarantee of the plant nutrient content in terms of % total N, available P and water-soluble K:",
-              "choices": [
-                "Fertilizer",
-                "Fertilizer grade",
-                "Fertilizer recommendation",
-                "Filler"
+                "Water hyacinth",
+                "Azolla",
+                "Cogon grass",
+                "Salvinia"
               ],
               "answer": 1,
-              "source": "Crop Science Q707"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The materials or substances added to the soil or applied to plants to provide needed nutrients:",
+              "q": "Among standard farm animal manures, which generally contains the highest concentration of nitrogen and phosphorus?",
               "choices": [
-                "Fertilizer",
-                "Fertilizer grade",
-                "Fertilizer recommendation",
-                "Filler"
+                "Dry rice straw",
+                "Poultry (chicken) manure",
+                "Sawdust bedding",
+                "Fresh cow urine alone"
               ],
-              "answer": 0,
-              "source": "Crop Science Q693"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Considered the best soil pH for crop production:",
+              "q": "What are the four pillars of the 4R Nutrient Stewardship framework?",
               "choices": [
-                "Strongly acidic",
-                "Moderately acidic",
-                "Slightly acidic",
-                "Alkaline"
+                "Right Seed, Rain, Row, Rent",
+                "Right Source, Right Rate, Right Time, Right Place",
+                "Right Price, Region, Road, Risk",
+                "Right pH, Root, Rain, Residue"
               ],
-              "answer": 2,
-              "source": "Crop Science Q588"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Why is phosphorus fertilizer typically applied basally near the root zone rather than split-topdressed late in the season?",
+              "choices": [
+                "P volatilizes instantly as gas",
+                "P is highly immobile in soil and needed early for root establishment and energy transfer",
+                "P bleaches leaf chlorophyll",
+                "P moves rapidly into groundwater"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "What is the chief advantage of applying dolomitic limestone instead of calcitic limestone to an acidic soil deficient in magnesium?",
+              "choices": [
+                "Dolomite dissolves in zero water",
+                "Dolomite supplies both Ca and Mg while neutralizing acidity",
+                "Dolomite lowers soil pH below 4.0",
+                "Dolomite contains 46% nitrogen"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -2992,64 +3211,67 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-22-2",
           "title": "XXII.2 Mineral Nutrition, 17 Essential Elements, Fertility Decline & Uptake",
           "notes": [
-            "17 Essential elements: Macronutrients (C, H, O, N, P, K, Ca, Mg, S) and Micronutrients (Fe, Mn, B, Cu, Zn, Mo, Cl, Ni).",
-            "Decline in soil fertility: Erosion, crop removal, conversion to unavailable forms (fixation, volatilization, leaching). Uptake: Passive (apoplast, no ATP) vs. Active (plasmalemma, requires ATP)."
+            "1. Causes of Soil Fertility Decline",
+            "(1) Continuous crop harvest removal without replenishment; (2) Water/wind erosion stripping fertile topsoil; (3) Leaching of mobile ions (NO₃⁻, K⁺, Ca²⁺, Mg²⁺, SO₄²⁻); (4) Volatilization (NH₃ from surface urea) and denitrification (N₂/N₂O under waterlogging); (5) Fixation/precipitation (P locked by Al/Fe in acid soils or Ca in alkaline soils); (6) Burning crop residues (volatilizes N and S, destroys OM).",
+            "2. Quick Diagnostic Deficiency Guide (Essential 17)",
+            "• Older/Lower Leaves First (Mobile): N (uniform pale yellowing/V-shaped chlorosis from tip), P (purplish/reddish anthocyanin tint + stunting), K (marginal leaf scorch/necrosis starting at tips/edges), Mg (interveinal chlorosis while veins stay green).",
+            "• Younger/Upper Leaves First (Immobile): Ca (distorted/hooked growing tips, blossom-end rot in tomato/pepper), Fe (sharp interveinal chlorosis on youngest leaves), B (hollow stem, brittle buds, poor pollen/fruit set), S (uniform pale yellowing of young leaves — unlike N on older leaves!)."
           ],
           "quiz": [
             {
-              "q": "There are ________ essential elements required by plants:",
+              "q": "A corn plant develops purplish discoloration along older lower leaf margins and severe stunting—classic deficiency symptom of:",
               "choices": [
-                "15",
-                "16",
-                "17",
-                "18"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q667"
-            },
-            {
-              "q": "The elements naturally supplied by air and water:",
-              "choices": [
-                "NPK",
-                "NCO",
-                "CHO",
-                "OHP"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q668"
-            },
-            {
-              "q": "The movement of substances against a concentration or chemical gradient is known as:",
-              "choices": [
-                "Passive transport",
-                "Chemical transport",
-                "Active transport",
-                "Membrane transport"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q345"
-            },
-            {
-              "q": "Which is not an example of an essential micronutrient?",
-              "choices": [
-                "B",
-                "Cu",
-                "Zn",
-                "K"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q344"
-            },
-            {
-              "q": "The deficiency of this element will cause hollow heart in peanuts or hollow stem in celery:",
-              "choices": [
+                "Nitrogen",
+                "Phosphorus",
                 "Calcium",
-                "Magnesium",
-                "Boron",
-                "Zinc"
+                "Iron"
               ],
-              "answer": 2,
-              "source": "Crop Science Q691"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Marginal yellowing and scorching along the edges of OLDER leaves signals a deficiency of:",
+              "choices": [
+                "Boron",
+                "Potassium",
+                "Iron",
+                "Sulfur"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "How do visual deficiency symptoms help distinguish nitrogen (N) deficiency from sulfur (S) deficiency in the field?",
+              "choices": [
+                "N shows yellowing on older lower leaves first; S shows yellowing on younger upper leaves first",
+                "N turns roots purple; S turns stems black",
+                "N causes hollow fruits; S causes scorched tips",
+                "Both always appear identically on dead bark"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Blossom-end rot appearing as a leathery dark sunken patch at the base of ripening tomatoes is primarily linked to localized deficiency of:",
+              "choices": [
+                "Potassium",
+                "Calcium",
+                "Molybdenum",
+                "Chlorine"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Burning rice straw directly in the field after harvest causes near-total gaseous loss of which two nutrients present in the straw?",
+              "choices": [
+                "Calcium and phosphorus",
+                "Nitrogen and sulfur",
+                "Iron and zinc",
+                "Potassium and magnesium"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -3065,65 +3287,70 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-23-1",
           "title": "XXIII.1 Harvesting, Maturity Indices, Durables vs. Perishables & Storage",
           "notes": [
-            "Harvesting at physiological maturity onwards. Primary processing (original plant part recognizable) vs. Secondary processing (canning, dehydration, fermentation, freezing).",
-            "Durables (≤14% MC: rice, corn, mungbean) vs. Perishables (80–95% MC: fruits, vegetables, ornamentals).",
-            "Shelf-life extension: Cold storage, Evaporative cooling, Modified Atmosphere (MA), Controlled Atmosphere (CA). Climacteric (ripen after harvest: banana, mango, tomato) vs. Non-climacteric (citrus, pineapple, watermelon)."
+            "1. Horticultural vs. Physiological Maturity",
+            "• Physiological Maturity: End of growth/development; maximum dry matter accumulated (e.g., cereal grains ~20–24% MC ready to harvest; seed crops harvested here).",
+            "• Commercial / Horticultural Maturity: Stage when plant part meets buyer/consumer culinary preference (e.g., young baby corn, crisp green sitao, ripe mango, mature-green tomato). Maturity indices: visual (color change, dry husk, full shoulders), physical (firmness, float test — mature Carabao mango sinks in 1% salt solution), chemical (°Brix sugar, acid/sugar ratio, starch-iodine), chronological (days after flowering/bloom — DAB/DAF).",
+            "2. Durables vs. Perishables & Climacteric vs. Non-Climacteric Fruits",
+            "• Durables (rice, corn, beans, copra, coffee beans): Low moisture (<14%), hard coat, low respiration, store months to years dry.",
+            "• Perishables (fruits, veggies, cutflowers, roots): High moisture (>80%), soft, active respiration/transpiration, spoil fast; need cool chain, gentle handling, RH management.",
+            "• Climacteric Fruits (ripen after harvest with respiration + ethylene surge: banana, mango, papaya, tomato, avocado, chico, rambutan? [note: rambutan/lanzones/citrus/pineapple/grape/strawberry are non-climacteric!]). Non-Climacteric fruits do NOT continue ripening in sweetness after picking—harvest fully ripe/mature.",
+            "• Storage Principles: Cool temp slows respiration (mind chilling injury threshold ~10–13°C for tropical fruits like banana/mango/pineapple!), high RH (85–95%) curbs shriveling in perishables, MA/CA storage (low O₂, elevated CO₂) delays senescence, FIFO (First In, First Out) inventory rotation."
           ],
           "quiz": [
             {
-              "q": "Post-harvest processing activities that do not change the structure of the commodity:",
+              "q": "In Philippine Carabao mango quality grading, mature fruits destined for harvest typically sink in:",
               "choices": [
-                "Secondary processing",
-                "Primary processing",
-                "Tertiary processing",
-                "All of the above"
+                "Boiling water",
+                "A 1% salt (brine) solution",
+                "Pure cooking oil",
+                "Ice slush"
               ],
               "answer": 1,
-              "source": "Crop Science Q58"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The end of the development stage of a fruit or fruit vegetable when it has developed the ability to ripen normally after harvest:",
+              "q": "Which of the following groups consists strictly of CLIMACTERIC fruits that continue ripening after being picked at mature-green stage?",
               "choices": [
-                "Commercial maturity",
-                "Horticultural maturity",
-                "Physiological maturity",
-                "Botanical maturity"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q142"
-            },
-            {
-              "q": "Type of fruits that exhibits an increase in respiration rate when it starts to ripen:",
-              "choices": [
-                "Non-climacteric fruit",
-                "Tropical fruits",
-                "Climacteric fruit",
-                "Temperate fruits"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q497"
-            },
-            {
-              "q": "A type of storage for perishable crops that involves manipulating O₂ and CO₂ through gas generators:",
-              "choices": [
-                "Refrigeration",
-                "Controlled atmosphere storage",
-                "Modified atmosphere storage",
-                "Evaporative cooling"
+                "Citrus, pineapple, grape, strawberry",
+                "Mango, banana, papaya, tomato",
+                "Watermelon, lanzones, rambutan, orange",
+                "Cucumber, calamansi, grape, pineapple"
               ],
               "answer": 1,
-              "source": "Crop Science Q490"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A gas that is removed from modified atmosphere storage to slow down ripening of Cavendish bananas:",
+              "q": "Storing green Cavendish bananas at 4°C inside a standard household refrigerator causes grayish skin discoloration and failure to ripen properly. This is:",
               "choices": [
-                "Oxygen",
-                "Carbon dioxide",
-                "Ethylene",
-                "Potassium permanganate"
+                "Curing",
+                "Chilling injury",
+                "Suberization",
+                "Vernalization"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which commodity group is categorized as a 'durable' crop capable of safe storage for months when dried below ~14% moisture?",
+              "choices": [
+                "Fresh lettuce",
+                "Ripe tomato",
+                "Dry paddy rice and mungbean seeds",
+                "Cut orchids"
               ],
               "answer": 2,
-              "source": "Crop Science Q522"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Lowering O₂ and slightly raising CO₂ inside sealed cold-storage chambers to slow fruit respiration is known as:",
+              "choices": [
+                "Blanching",
+                "Controlled/Modified Atmosphere (CA/MA) storage",
+                "Tuxying",
+                "Scarification"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -3131,64 +3358,70 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-23-2",
           "title": "XXIII.2 Postharvest Terms (Curing, Precooling, Grading, Sorting, Waxing, Tuxying)",
           "notes": [
-            "Curing: Toughening/self-healing of bruises in roots/tubers or neck closing in bulbs. Precooling: Rapid cooling within 48 hrs after harvest.",
-            "Grading (recognized quality/size standards) vs. Sorting (person's own criteria). Waxing (surface coating), Degreening (citrus peel color), Vascular streaking (cassava), Tuxying (abaca leafsheath separation), Dehaulming (cutting potato vines)."
+            "1. Essential Postharvest & Primary Processing Operations",
+            "• Precooling: Rapid removal of field heat immediately after harvest (hydrocooling, forced-air cooling, icing, vacuum cooling) to curb respiration and water loss.",
+            "• Sorting vs. Grading: Sorting separates marketable produce from culls/damaged/diseased units; Grading classifies marketable units into uniform quality classes (size, weight, color, shape) using official standards.",
+            "• Curing: Holding root/bulb/tuber crops (onion, garlic, sweet potato, potato) at controlled warm humid conditions to heal wounds via suberization/periderm formation and dry outer neck scales—preventing storage rots.",
+            "• Waxing: Applying thin food-grade wax coating (e.g., citrus, tomato, apple) to replace lost natural wax, cut transpiration/shriveling, and add sheen.",
+            "• Degreening: Exposing mature-green citrus to low-dose ethylene to break down chlorophyll and reveal orange/yellow peel.",
+            "• Vapor Heat Treatment (VHT) / Hot Water Treatment (HWT): Non-chemical quarantine/disease treatments—e.g., HWT (52–55°C, 10 min) controls mango anthracnose; VHT kills fruit fly eggs for mango export to Japan/Korea.",
+            "• Commodity-Specific Primary Processing: Retting (microbial softening to separate bast fibers in jute, kenaf, ramie); Tuxying & Stripping (peeling outer fiber ribbons/tuxies from abaca leaf sheaths before stripping); Decortication (mechanical scraping of leaves like sisal/maguey); Winnowing (blowing chaff off grains); Parboiling (steaming paddy before milling to harden kernels and push B-vitamins inward)."
           ],
           "quiz": [
             {
-              "q": "Rapid closing of the neck of bulb crops under favorable condition:",
+              "q": "Rapidly removing field heat from freshly picked broccoli or sweet corn right after harvest before transport is called:",
               "choices": [
-                "Tightening",
                 "Curing",
-                "Drying",
-                "Healing"
+                "Precooling",
+                "Retting",
+                "Waxing"
               ],
               "answer": 1,
-              "source": "Crop Science Q309"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Rapid cooling of produce soon after harvest within 48 hours or less to a desired transit temperature:",
+              "q": "Holding freshly dug sweet potatoes and onions under warm, humid airflow to heal harvest wounds and dry outer skins is:",
               "choices": [
-                "Cold storage",
-                "Pre-cooling",
-                "Processing",
-                "Top icing"
+                "Degreening",
+                "Curing",
+                "Winnowing",
+                "Tuxying"
               ],
               "answer": 1,
-              "source": "Crop Science Q428"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The process of classifying produce into groups according to a set of recognized criteria of quality and size:",
+              "q": "Which quarantine/postharvest treatment kills oriental fruit fly eggs inside export Philippine mangoes bound for Japan?",
               "choices": [
-                "Sorting",
-                "Grading",
-                "Sizing",
-                "Selection"
+                "Retting",
+                "Vapor Heat Treatment (VHT)",
+                "Parboiling",
+                "Heavy waxing"
               ],
               "answer": 1,
-              "source": "Crop Science Q556"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "The application of a foliar/surface coating to fruits and vegetables:",
+              "q": "Separating outer fiber-bearing strips (tuxies) from the overlapping leaf sheaths of abaca stalks prior to stripping is known as:",
               "choices": [
-                "Waxing",
-                "Artificial",
-                "Painting",
-                "All of the above"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q440"
-            },
-            {
-              "q": "A root crop having a short shelf life of not more than 48 hours and should be processed immediately after harvest:",
-              "choices": [
-                "Sweet potato",
-                "Yam",
-                "Cassava",
-                "Taro"
+                "Winnowing",
+                "Decortication",
+                "Tuxying",
+                "Suberization"
               ],
               "answer": 2,
-              "source": "Crop Science Q485"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Soaking stems of jute or kenaf in water so microbes digest gummy pectin and free the bast fibers is called:",
+              "choices": [
+                "Retting",
+                "Curing",
+                "Precooling",
+                "Degreening"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -3204,64 +3437,67 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-24-1",
           "title": "XXIV.1 Breakeven Yield (BEY) & Cost to Produce a Kilogram",
           "notes": [
-            "Breakeven Yield (BEY) = Total cost / Unit price. Yield below BEY implies loss; yield above BEY implies profit.",
-            "Cost to produce a kilogram (Cost/kg) = (Total cost/ha) / (Yield in kg/ha). Higher yield at same total cost reduces unit cost."
+            "1. Core Farm Cost-and-Return Metrics (Worked Examples)",
+            "Treating farming as a business requires separating Fixed Costs (unchanged regardless of output — land rent, depreciation, permanent salaries) from Variable Costs (change with scale — seed, fertilizer, fuel, hired harvest labor). Total Cost (TC) = Fixed + Variable.",
+            "• Cost per Kilogram (Unit Cost) = Total Production Cost ÷ Total Yield (kg). Example: If TC = ₱45,000/ha and yield = 4,500 kg palay, Unit Cost = ₱45,000 ÷ 4,500 = ₱10.00/kg.",
+            "• Breakeven Yield (BEY) = Total Cost ÷ Selling Price per kg. (Minimum yield needed to earn zero profit/zero loss.) Example: TC = ₱45,000/ha, farmgate price = ₱18.00/kg → BEY = ₱45,000 ÷ ₱18.00 = 2,500 kg/ha.",
+            "• Breakeven Price (BEP) = Total Cost ÷ Expected Yield (equals Cost/kg). At 4,500 kg, farmer breaks even at ₱10.00/kg."
           ],
           "quiz": [
             {
-              "q": "Comparative advantage in agriculture means:",
+              "q": "A rice farmer spends ₱48,000 per hectare in total costs and sells palay at ₱20.00/kg. What is the Breakeven Yield (BEY)?",
               "choices": [
-                "Higher land area devoted to agriculture",
-                "Higher efficiency in resource use for agriculture",
-                "Higher yield of export crops",
-                "Higher yield of rice and corn"
+                "1,600 kg/ha",
+                "2,400 kg/ha",
+                "3,200 kg/ha",
+                "4,800 kg/ha"
               ],
               "answer": 1,
-              "source": "Crop Science Q31"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "It refers to the ability to compete in terms of price, quality, and volume of agriculture and fishery products relative to other countries:",
+              "q": "If total corn production cost is ₱36,000/ha and actual yield is 4,500 kg/ha, what is the cost to produce one kilogram?",
               "choices": [
-                "Trade liberalization",
-                "Extension services",
-                "Competitive advantage",
-                "Global competitiveness"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q43"
-            },
-            {
-              "q": "A large-scale type of vegetable production:",
-              "choices": [
-                "Market gardening",
-                "Truck gardening",
-                "Home gardening",
-                "Backyard gardening"
+                "₱6.00/kg",
+                "₱8.00/kg",
+                "₱10.00/kg",
+                "₱12.50/kg"
               ],
               "answer": 1,
-              "source": "Crop Science Q566"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Short season crops grown for additional income:",
+              "q": "Which of the following is a VARIABLE cost in vegetable farming?",
               "choices": [
-                "Cash crops",
-                "Cover crops",
-                "Nurse crops",
-                "Trap crops"
+                "Annual land lease",
+                "Tractor depreciation",
+                "Fertilizer and vegetable seeds",
+                "Permanent warehouse insurance"
               ],
-              "answer": 0,
-              "source": "Crop Science Q599"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Mechanical harvesting is not common in the Philippines due to:",
+              "q": "When a farmer's actual harvest yield is EXACTLY equal to the Breakeven Yield (BEY), net farm income equals:",
               "choices": [
-                "Low income of farmers",
-                "Small landholdings",
-                "Uneven ripening",
-                "All of the above"
+                "Twice total cost",
+                "Zero (TR = TC)",
+                "Half of fixed cost",
+                "100% ROI"
               ],
-              "answer": 3,
-              "source": "Crop Science Q433"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Lowering the cost per kilogram of output is achieved most directly by:",
+              "choices": [
+                "Wasting extra fertilizer",
+                "Raising marketable yield per peso spent (improving input efficiency)",
+                "Selling below variable cost",
+                "Reducing planting uniformity"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -3269,64 +3505,69 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-24-2",
           "title": "XXIV.2 Return on Investment (ROI) & Agribusiness Economics",
           "notes": [
-            "Return on Investment (ROI) = Gross Return (Yield × Unit Price) / Total Cost (excluding interest). An ROI of P2.25 means P1.25 earned per P1.00 invested.",
-            "Other farm economics: Milling recovery (≥62% for rice mill license), cooperative/association organization, trade liberalization impacts."
+            "1. Profitability Indicators (Worked Example)",
+            "• Gross Revenue / Income (TR) = Yield × Selling Price.",
+            "• Net Income / Profit (π) = Gross Revenue − Total Cost.",
+            "• Return on Investment (ROI %) = (Net Income ÷ Total Cost) × 100. Example: TC = ₱40,000, Yield = 4,000 kg @ ₱15/kg → TR = ₱60,000 → Net = ₱20,000 → ROI = (20,000 ÷ 40,000) × 100 = 50% (every ₱1.00 invested returns ₱0.50 net profit).",
+            "• Benefit–Cost Ratio (BCR) = Gross Revenue ÷ Total Cost (here ₱60,000 ÷ ₱40,000 = 1.50; >1.0 indicates profitable).",
+            "2. Four Pillars of Agribusiness & Key Farm Records",
+            "Agribusiness links: (1) Input supply, (2) Farm production, (3) Processing/value-adding, and (4) Marketing/distribution. Essential farm records include cashbook/journal, input inventory, labor/activity log, harvest/sales record, and simple enterprise budget—crucial for credit applications and diagnosing profitable crops."
           ],
           "quiz": [
             {
-              "q": "To be given a license to operate a rice mill, milling recovery should not go below:",
+              "q": "A vegetable grower invests ₱50,000 and harvests tomatoes worth ₱80,000 gross. What is the Net Income and ROI?",
               "choices": [
-                "62%",
-                "52%",
-                "42%",
-                "32%"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q456"
-            },
-            {
-              "q": "An actor affecting crop production related to government programs which adversely affect productivity of local farmers due to market competition:",
-              "choices": [
-                "Importation",
-                "Exportation",
-                "Land conversion",
-                "Taxation"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q742"
-            },
-            {
-              "q": "In the implementation of the Comprehensive Agrarian Reform Law, a farm household cannot own a farm larger than:",
-              "choices": [
-                "3 has",
-                "7 has",
-                "10 has",
-                "5 has"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q41"
-            },
-            {
-              "q": "The concept of basic and nutritious food being available, accessible, affordable and stable in supply:",
-              "choices": [
-                "Food availability",
-                "Food security",
-                "Food safety",
-                "Food accessibility"
+                "₱30,000 net; 37.5% ROI",
+                "₱30,000 net; 60% ROI",
+                "₱80,000 net; 60% ROI",
+                "₱50,000 net; 160% ROI"
               ],
               "answer": 1,
-              "source": "Crop Science Q199"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "How many heads of coconut will make 1 kg of copra?",
+              "q": "A Benefit–Cost Ratio (BCR) of 1.35 on a soybean enterprise means that for every ₱1.00 spent:",
               "choices": [
-                "3 to 5",
-                "5 to 7",
-                "7 to 10",
-                "1 to 3"
+                "The farm loses ₱0.35",
+                "The farm breaks even",
+                "The farm receives ₱1.35 in gross revenue (₱0.35 net gain)",
+                "Total costs equal zero"
               ],
-              "answer": 0,
-              "source": "Crop Science Q489"
+              "answer": 2,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which partial/enterprise tool compares added returns against added costs when testing ONE small change (like adding a new fertilizer)?",
+              "choices": [
+                "Soil textural triangle",
+                "Partial budget",
+                "Seed purity worksheet",
+                "Munsell book"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Why is keeping accurate farm financial records indispensable for smallholders?",
+              "choices": [
+                "It substitutes for irrigation",
+                "It reveals enterprise profitability, guides crop choices, and supports loan applications",
+                "It prevents typhoon winds",
+                "It alters soil texture"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which sector of the agribusiness system converts raw cassava roots into starch, chips, or flour?",
+              "choices": [
+                "Primary input supply",
+                "Processing / value-adding sector",
+                "Weather forecasting",
+                "Seed certification"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -3342,64 +3583,70 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-25-1",
           "title": "XXV.1 Phases & Basic Elements of Landscape Design",
           "notes": [
-            "Landscaping: Art and science of selecting, arranging, and growing plants for aesthetics, privacy, and pleasure. 3 Major phases: Design, Implementation, Maintenance.",
-            "Basic elements: Line (straight = rigidity/formality; curved = gracefulness/softness), Form (3D outline), Texture (fine = distance; coarse = closeness), Color, Light, Volume/Space."
+            "1. Core Phases of Landscape Development",
+            "(1) Site Survey & Inventory Analysis (measure boundaries, topography, drainage, existing trees, views, utilities, sun/shade, client needs/budget); (2) Design / Conceptual & Planting Plan (bubble diagram → master plan → detailed planting & hardscape specs); (3) Site Preparation & Installation (grading, drainage, soil amendments, hardscaping, planting trees/shrubs/groundcovers/turf); (4) Maintenance (watering, mowing, pruning, fertilizing, IPM, replanting).",
+            "2. Five Basic Elements of Landscape Design (Visual Building Blocks)",
+            "• Line: Shapes movement of the eye (straight = formal/direct; curved = informal/natural/relaxing).",
+            "• Form: 3D silhouette/habit (columnar, pyramidal, rounded, weeping, sprawling, vase-shaped).",
+            "• Texture: Relative visual coarseness/fineness of foliage & bark (coarse = large leaves like banana/monstera, advances toward viewer; fine = small leaves like bermuda grass/fern, recedes visually and enlarges small spaces).",
+            "• Color: Cool colors (blue, green, violet) recede/calm; Warm colors (red, orange, yellow) advance/energize as focal points.",
+            "• Space / Mass & Void: Balance between planted volumes (mass) and open lawn/patio areas (void)."
           ],
           "quiz": [
             {
-              "q": "It refers to the visual impact of the total mass of an object such as a group of plants:",
+              "q": "Which phase of landscaping comes FIRST before drawing any planting plan or installing pavers?",
               "choices": [
+                "Regular mowing and pruning",
+                "Site survey, inventory, and client needs analysis",
+                "Fertilizer broadcasting",
+                "Purchasing exotic turf"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Using fine-textured small-leafed plants along the far border of a compact urban backyard tends to make the space visually appear:",
+              "choices": [
+                "Much smaller and cramped",
+                "Larger and deeper",
+                "Completely pitch-black",
+                "Formal symmetrical"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which element of landscape design describes the 3D outer silhouette—such as weeping, pyramidal, columnar, or rounded?",
+              "choices": [
+                "Line",
                 "Color",
                 "Form",
-                "Line",
-                "Texture"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q275"
-            },
-            {
-              "q": "Straight lines give a feeling of rigidity and formality while curved lines radiate a feeling of:",
-              "choices": [
-                "Gracefulness",
-                "Softness",
-                "Both A and B",
-                "None of the above"
+                "Scale"
               ],
               "answer": 2,
-              "source": "Crop Science Q439"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "In landscaping, the fine texture of small leaves gives an illusion of distance while the coarse texture of broadleaves gives an illusion of:",
+              "q": "Warm colors such as bright red, orange, and yellow are best deployed in a tropical garden to:",
               "choices": [
-                "Softness",
-                "Closeness",
-                "Neatness",
-                "Gracefulness"
+                "Make distant walls recede invisibly",
+                "Create attention-grabbing focal accents",
+                "Replace irrigation lines",
+                "Suppress weeds"
               ],
               "answer": 1,
-              "source": "Crop Science Q496"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Orchids are commonly used as:",
+              "q": "Gently curving garden pathways typically evoke which spatial character compared to rigid straight walkways?",
               "choices": [
-                "Florist greens",
-                "Florist crops",
-                "Landscape plants",
-                "Vegetable crops"
+                "Strict militaristic formality",
+                "Natural, relaxed, informal movement",
+                "Complete emptiness",
+                "Industrial sterility"
               ],
               "answer": 1,
-              "source": "Crop Science Q53"
-            },
-            {
-              "q": "Doña Aurora is easily propagated through:",
-              "choices": [
-                "Marcotting",
-                "Grafting",
-                "Seedling",
-                "Cutting"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q54"
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -3407,64 +3654,74 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-25-2",
           "title": "XXV.2 Principles of Landscape Design & Plants Used in Landscaping",
           "notes": [
-            "Principles: Balance, Unity, Repetition, Sequence, Contrast/Variety, Emphasis (focal point), Scale & Proportion, Harmony.",
-            "Plants used: Ground covers, Edging plants, Specimen plants (exhibited alone), Accents/Focal point, Barriers/Screens/Hedges, Foundation plants."
+            "1. Key Design Principles",
+            "• Unity / Harmony: Cohesive theme tying plants and hardscapes together via repetition and consistent materials.",
+            "• Balance: Equal visual weight — Symmetrical (formal) mirror image vs. Asymmetrical (informal) dynamic balance (preferred for natural tropical gardens).",
+            "• Rhythm & Sequence: Smooth visual flow through repeating forms, colors, or spaced intervals.",
+            "• Proportion & Scale: Sizing trees, shrubs, and beds appropriately relative to buildings and human viewers.",
+            "• Emphasis / Focal Point: One clear centerpiece (specimen palm, sculpture, fountain, flowering tree) anchoring the view.",
+            "• Simplicity & Variety: Restraint (avoiding cluttered 'plant collector' chaos) blended with enough contrast to prevent monotony.",
+            "2. Landscape Plant Categories (Philippine Tropical Examples)",
+            "• Shade/Ornamental Trees: Narra, Fire tree (Delonix regia), Banaba, Rain tree/Acacia, Caballero, Royal/Foxtail palm.",
+            "• Shrubs & Hedges: Bougainvillea, Gumamela (Hibiscus), Santan (Ixora), San Francisco (Codiaeum), Pandakaki, Dura/Golden duranta.",
+            "• Groundcovers & Vines: Peanut grass (Arachis pintoi), Wedelia, Mondo grass, Cadena de amor, Jade vine.",
+            "• Turfgrasses: Carabao grass (Paspalum conjugatum — shade-tolerant), Bermuda grass (Cynodon dactylon — full sun, sports), Zoysia / Manila grass (Zoysia matrella — fine, drought-tolerant)."
           ],
           "quiz": [
             {
-              "q": "A design principle that focuses the attention of the eye on some dominant feature of the design:",
+              "q": "Arranging different-sized palms on the left and a cluster of low flowering shrubs plus rocks on the right to achieve equal visual weight illustrates:",
               "choices": [
-                "Emphasis",
-                "Unity",
-                "Balance",
-                "Contrast"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q694"
-            },
-            {
-              "q": "Flowering plants can be jewels of the landscape if they are planted in:",
-              "choices": [
-                "Group",
-                "Random",
-                "Both a and b",
-                "None of the above"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q375"
-            },
-            {
-              "q": "A plant belonging to the grass family which has a very extensive root system and is effective as soil stabilizer:",
-              "choices": [
-                "Corn",
-                "Vetiver",
-                "Lemon grass",
-                "Napier grass"
+                "Symmetrical formal balance",
+                "Asymmetrical (informal) balance",
+                "Complete disunity",
+                "Linear monotony"
               ],
               "answer": 1,
-              "source": "Crop Science Q749"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A woody plant that needs a support to be able to stand upright is a:",
+              "q": "Which landscape principle prevents visual clutter by limiting excessive random species and repeating core colors or textures?",
               "choices": [
-                "Vine",
-                "Shrub",
-                "Liana",
-                "Climber"
+                "Simplicity and unity",
+                "Overcrowding",
+                "Random focalization",
+                "Symmetrical discord"
               ],
-              "answer": 2,
-              "source": "Crop Science Q714"
+              "answer": 0,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "A plant, like sineguelas, that loses its leaves during a certain time of the year before it bears fruit is a:",
+              "q": "Which tropical turfgrass is best suited for a heavily trafficked, FULL-SUN sports field or athletic lawn?",
               "choices": [
-                "Seasonal plant",
-                "Deciduous plant",
-                "Evergreen plant",
-                "None of the above"
+                "Carabao grass",
+                "Bermuda grass (Cynodon dactylon)",
+                "Mondo grass",
+                "Boston fern"
               ],
               "answer": 1,
-              "source": "Crop Science Q464"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which turfgrass performs best under partial shade beneath mature residential canopy trees in the Philippines?",
+              "choices": [
+                "Carabao grass (Paspalum conjugatum)",
+                "Cactus turf",
+                "Wheat",
+                "Sugarcane"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "A lone specimen fountain or striking flowering Fire Tree placed to naturally draw the viewer's eye creates:",
+              "choices": [
+                "Rhythm",
+                "Emphasis (focal point)",
+                "Proportion error",
+                "Hardscape drainage"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -3480,64 +3737,69 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-26-1",
           "title": "XXVI.1 Cereals, Sugarcane, Root/Tuber Crops, Legumes & Fiber Crops",
           "notes": [
-            "Rice: IR 66 (salinity tolerant), UPL Ri-5 (acid sulfate tolerant), PSB RC-26H & PSB RC-72H (F1 hybrids). Maize: IPB Var 1 (Ginintuan), IPB Var 2 (Tanco White).",
-            "Sugarcane: Phil, SRA, VMC varieties. Cassava: Lakan, Sultan, Datu. Sweet potato: Kinabakab, Tinipay. Mungbean: Pag-asa (UPL Mg). Peanut: Biyaya. Soybean: Tiwala. Cotton: Batac (UPL Ct)."
+            "1. Representative Philippine Classic / Landmark Cultivars (Note: Check latest NSIC catalogue for newest releases)",
+            "• Rice (Oryza sativa): Historic Green Revolution breakthrough IR8 ('Miracle Rice', semi-dwarf), IR64 (benchmark eating quality), PSB Rc18 (Ala), PSB Rc82 (Peñaranda), NSIC Rc160 (Tubigan 14), NSIC Rc222 (Tubigan 18), hybrid Mestizo 1 (PSB Rc72H).",
+            "• Corn (Zea mays): Open-pollinated varieties (IPB Var 1, IPB Var 6, Tiniguib white flint, DMR downy-mildew-resistant series) and commercial yellow/glutinous hybrids (including Bt/stacked traits).",
+            "• Sugarcane (Saccharum officinarum): Phil / VMC series (e.g., Phil 80-13, Phil 93-1601, VMC 86-550) selected for sucrose content (LKg/TC), ratoonability, and smut/downy mildew resistance.",
+            "• Root/Tuber Crops: Cassava (Lakan 1, Golden Yellow, Sultan series), Sweet potato (VSP / NSIC Sp series — e.g., VSP-6), White potato (Granola, Igorota, Solibao), Ube/Yam (Kinampay — famous aromatic purple yam of Bohol).",
+            "• Grain Legumes: Mungbean (Pag-asa 7, Pag-asa 19), Peanut (Biyaya, NSIC Pn series), Soybean (Tiwala / PSB Sy series).",
+            "• Fiber Crops: Abaca (Tangongon, Bongolanon, Maguindanao, Lausigon, Tinawagan — strong, marine-grade fiber resistant to saltwater)."
           ],
           "quiz": [
             {
-              "q": "Which of the following is not a rice hybrid being recommended by the National Seed Industry Council (NSIC)?",
+              "q": "Which famous semi-dwarf rice variety released by IRRI in 1966 sparked the Asian Green Revolution and was nicknamed 'Miracle Rice'?",
               "choices": [
-                "PSB Rc 26 H (Magat)",
-                "PSB Rc 62 H (Makiling)",
-                "PSB Rc 72 H (Mestizo)",
-                "PSB Rc 76 H (Panay)"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q189"
-            },
-            {
-              "q": "An agency actively doing breeding work in sugarcane varieties:",
-              "choices": [
-                "National Seed Industry Council",
-                "Institute of Plant Breeding",
-                "DLU Pearl Sweet",
-                "Victorias Milling Company"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q209"
-            },
-            {
-              "q": "A recommended variety of cotton:",
-              "choices": [
-                "Biyaya 12",
-                "Batac 1",
-                "Sagana",
-                "Tiwala 4"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q212"
-            },
-            {
-              "q": "A native Abaca variety grown in Mindanao:",
-              "choices": [
-                "Maguindanao",
-                "Lausigon",
-                "Linlay",
-                "Tinawagang Puti"
+                "IR8",
+                "Kinampay",
+                "Tiniguib",
+                "Carabao"
               ],
               "answer": 0,
-              "source": "Crop Science Q263"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "This institution exists to rationalize the release of varieties emanating from different sources:",
+              "q": "Which widely grown Philippine rice benchmark variety is celebrated for its superior grain and eating quality across Southeast Asia?",
               "choices": [
-                "Philippine Seed Board",
-                "Department of Agriculture",
-                "National Seed Industry Council",
-                "Asian Hybrid Corporation"
+                "IR64",
+                "Tangongon",
+                "Lakan 1",
+                "Granola"
               ],
-              "answer": 2,
-              "source": "Crop Science Q175"
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which renowned aromatic purple yam (ube) landrace is culturally and commercially identified with Bohol province?",
+              "choices": [
+                "Pag-asa 7",
+                "Kinampay",
+                "Igorota",
+                "VSP-6"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Why was the traditional Philippine corn population 'Tiniguib' prized in Visayas and Mindanao?",
+              "choices": [
+                "It is a high-sugar sweet corn exclusively",
+                "It is an early white flint variety producing firm milled corn grits staple",
+                "It grows submerged in paddies",
+                "It requires zero sunlight"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which classic fiber-crop variety belongs to abaca (Musa textilis), valued for strong saltwater-resistant cordage?",
+              "choices": [
+                "Tangongon",
+                "Phil 80-13",
+                "Tiwala",
+                "Biyaya"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -3545,64 +3807,65 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-26-2",
           "title": "XXVI.2 Vegetables, Fruit Crops & Plantation Crops",
           "notes": [
-            "Vegetables: Tomato (Marikit, Marilag, Maligaya), Pole sitao (Sandigan), Cabbage (KK Cross, KY Cross heat-tolerant), Cucumber (Pilipina, Pinagpala).",
-            "Fruits: Mango (Carabao, Pico, Nam Doc Mai), Papaya (Cavite, Solo, Sinta), Pineapple (Cayenne, Queen), Rambutan (Maharlika), Pili (Mayon, Isarog, Katutubo). Plantation: Coconut (Typica, Javanica, Nana), Coffee (Arabica, Robusta, Excelsa, Liberica), Cacao (Criollo, Forastero, Trinitario)."
+            "• Vegetables: Tomato (Improved Pope, Marikit, Apollo, Diamante), Eggplant (Dumaguete Long Purple, Mara, Morena), Ampalaya (Galaxy, Jade Star, Sta. Rita), Squash (Rizalina, Suprema), Cabbage (Scorpio, Rare Ball), Onion (Red Creole, Yellow Granex, Batanes native), Pepper (Kawit, Django).",
+            "• Fruit Crops: Mango (Carabao / Manila Super Mango [export standard], Pico, Pahutan), Banana (Lakatan [dessert], Latundan, Saba [cooking], Cavendish [export]), Pineapple (Smooth Cayenne / Queen / MD2), Durian (Puyat, Arancillo, Duyaya, Monthong), Rambutan (Maharlika, R5), Lanzones (Paete, Longkong), Papaya (Solo, Red Lady, Sinta hybrid), Citrus (Calamansi, Ladu, Szinkom).",
+            "• Plantation / Beverage / Industrial Crops: Coconut (Tall — Laguna, Baybay, San Ramon; Dwarf — Catigan, Tacunan, Malayan Yellow/Red; Hybrids — PCA 15 series), Coffee (Arabica [highland, fine flavor], Robusta [lowland, soluble/instant], Liberica/Barako, Excelsa), Cacao (UF18, BR25, Criollo/Forastero/Trinitario), Rubber (RRIM 600, PB 217, PB 260)."
           ],
           "quiz": [
             {
-              "q": "A variety of mango that bears oblong fruits with distinct beak at the apex:",
+              "q": "Which Philippine mango cultivar is globally recognized as 'Manila Super Mango' for its sweetness, thin fiberless flesh, and export status?",
               "choices": [
-                "Carabao",
+                "Pahutan",
                 "Pico",
-                "Maharlika",
-                "Queen"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q255"
-            },
-            {
-              "q": "A variety of papaya developed at the Institute of Plant Breeding which has excellent fruit qualities:",
-              "choices": [
-                "Solo",
-                "Cavite Special",
-                "Sinta",
-                "Kapoho"
+                "Carabao",
+                "Katchamita"
               ],
               "answer": 2,
-              "source": "Crop Science Q256"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Which among the choices is a variety of pili?",
+              "q": "Which banana cultivar dominates Philippine export plantations in Mindanao, while Saba is primarily used for cooking and chips?",
               "choices": [
-                "Mestizo",
-                "Mayon #2",
-                "Amarillo",
-                "Igorota"
-              ],
-              "answer": 1,
-              "source": "Crop Science Q35"
-            },
-            {
-              "q": "Embryo culture technique in true-breeding Makapuno trees was developed by:",
-              "choices": [
-                "Dr. Emerita V. De Guzman",
-                "Dr. Estrelita V. De Guzman",
-                "Dr. Emerita B. De Guzman",
-                "Dr. Estrelita B. De Guzman"
+                "Cavendish",
+                "Latundan",
+                "Senorita",
+                "Lakatan"
               ],
               "answer": 0,
-              "source": "Crop Science Q259"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Industrial crops classified as beverage:",
+              "q": "Which coffee species requires cool highland elevations (>900–1,000 m ASL) and produces the mildest, highest-priced aromatic cup?",
               "choices": [
-                "Coconut",
-                "Papaya",
-                "Cacao",
-                "Vanilla"
+                "Robusta",
+                "Arabica",
+                "Liberica (Barako)",
+                "Excelsa"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which notable durian cultivar popularized in Davao is prized for its thick golden-yellow, bittersweet creamy flesh?",
+              "choices": [
+                "Solo",
+                "Puyat",
+                "Maharlika",
+                "Longkong"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which coconut dwarf variety from Davao/Mindanao is famous for early bearing, short stature, and high copra/nut quality?",
+              "choices": [
+                "Laguna Tall",
+                "San Ramon Tall",
+                "Tacunan Dwarf",
+                "Baybay Tall"
               ],
               "answer": 2,
-              "source": "Crop Science Q579"
+              "source": "Original LEA Practice Item"
             }
           ]
         }
@@ -3618,63 +3881,72 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-27-1",
           "title": "XXVII.1 Volume of Production by Region (BAS Data)",
           "notes": [
-            "Top regional producers (BAS Feb 2015): Coconut (Davao Region), Sugarcane (Western Visayas), Banana Cavendish & Durian (Davao Region), Pineapple (Northern Mindanao), Coffee (SOCCSKSARGEN), Abaca (Bicol Region), Tobacco (Ilocos Region), Cabbage/Carrots/White Potato (CAR), Cassava (ARMM), Tomato (Ilocos Region), Onion (Central Luzon), Watermelon (Western Visayas)."
+            "1. Note on Data Agency Transition & Regional Specialization",
+            "The former Bureau of Agricultural Statistics (BAS) was merged under RA 10625 (Philippine Statistical Act of 2013) into the Philippine Statistics Authority (PSA), which now publishes official annual crop volume statistics online (openstat.psa.gov.ph). Always consult the latest PSA release for exact current tonnage figures—exact yearly rankings shift with typhoons and droughts.",
+            "2. Enduring Regional Crop Production Belts (Broad Structural Patterns)",
+            "• Palay (Rice): Central Luzon (Region III — 'Rice Granary of the Philippines') and Cagayan Valley (Region II) consistently anchor national output, alongside Western Visayas (Region VI) and Ilocos Region (Region I).",
+            "• Corn: Cagayan Valley (Region II — major yellow corn belt), Northern Mindanao (Region X), SOCCSKSARGEN (Region XII), and ARMM/BARMM.",
+            "• Banana & Pineapple: Davao Region (Region XI), Northern Mindanao (Region X — Bukidnon highlands), and SOCCSKSARGEN (Region XII).",
+            "• Coconut: Quezon (CALABARZON), Bicol (Region V), Eastern Visayas, Zamboanga Peninsula, Davao Region, and Northern Mindanao.",
+            "• Sugarcane: Western Visayas (especially Negros Occidental — historic sugar heartland) plus Bukidnon (Region X) and Batangas/Central Luzon.",
+            "• Vegetables (Temperate / Semi-temperate): Cordillera Administrative Region (CAR — Benguet 'Salad Bowl of the Philippines').",
+            "• Abaca: Bicol Region (Region V), Eastern Visayas (Region VIII), and Caraga/Davao."
           ],
           "quiz": [
             {
-              "q": "The leading region in terms of volume of pineapple produced in metric tons:",
+              "q": "Under RA 10625 (2013), the functions of the former Bureau of Agricultural Statistics (BAS) were integrated into which national agency?",
               "choices": [
-                "Northern Mindanao",
-                "Davao Region",
-                "SOCCSKSARGEN",
-                "ARMM"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q726"
-            },
-            {
-              "q": "White potato is mostly produced in what region?",
-              "choices": [
-                "Cordillera Administrative Region",
-                "Cagayan Valley",
-                "CARAGA",
-                "SOCCSKSARGEN"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q755"
-            },
-            {
-              "q": "Carrots and cabbage are mostly produced in what region?",
-              "choices": [
-                "Western Visayas",
-                "CALABARZON",
-                "Cagayan Valley",
-                "CAR"
-              ],
-              "answer": 3,
-              "source": "Crop Science Q757"
-            },
-            {
-              "q": "Which region is the top producer of sugarcane?",
-              "choices": [
-                "Ilocos region",
-                "Central Luzon",
-                "Western Visayas",
-                "CALABARZON"
-              ],
-              "answer": 2,
-              "source": "Crop Science Q782"
-            },
-            {
-              "q": "The highest volume of durian production is registered in which region?",
-              "choices": [
-                "Northern Mindanao",
-                "Davao region",
-                "Eastern Visayas",
-                "CARAGA"
+                "National Food Authority",
+                "Philippine Statistics Authority (PSA)",
+                "Fertilizer and Pesticide Authority",
+                "Department of Trade and Industry"
               ],
               "answer": 1,
-              "source": "Crop Science Q762"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which Philippine region is historically known as the 'Rice Granary of the Philippines' due to its vast irrigated alluvial plains?",
+              "choices": [
+                "Central Luzon (Region III)",
+                "Cordillera Administrative Region (CAR)",
+                "Bicol Region (Region V)",
+                "Zamboanga Peninsula (Region IX)"
+              ],
+              "answer": 0,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which region leads the Philippines in highland temperate vegetable production (cabbage, carrots, potato, lettuce)?",
+              "choices": [
+                "Davao Region",
+                "Cordillera Administrative Region (CAR)",
+                "Western Visayas",
+                "Central Visayas"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Commercial export plantations of Cavendish banana and MD2/Smooth Cayenne pineapple are most heavily concentrated in:",
+              "choices": [
+                "Ilocos Region",
+                "Mindanao (Regions X, XI, XII)",
+                "Batanes",
+                "Eastern Samar"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Where should an examinee check for the most up-to-date official annual crop tonnage rankings by region in the Philippines?",
+              "choices": [
+                "Undated 2005 printouts",
+                "Philippine Statistics Authority (PSA / OpenSTAT)",
+                "Random social media posts",
+                "Soil texture triangle"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         },
@@ -3682,63 +3954,73 @@ window.CROP_SCIENCE_DATA = {
           "id": "cs-27-2",
           "title": "XXVII.2 Top Producing Provinces in the Philippines",
           "notes": [
-            "Benguet (cutflowers, cabbage, carrots, white potato), Ilocos Norte (garlic, tamarind), Ilocos Sur (Virginia tobacco), Pangasinan (mango, eggplant, peanut), Isabela (native tobacco, mongo), Nueva Ecija (onion, okra), Quezon (coconut, ampalaya), Oriental Mindoro (calamansi), Palawan (cashew), Negros Occidental (sugarcane), Bohol (ube), Leyte (camote), Bukidnon (pineapple, tomato, lettuce), Davao del Norte (banana, durian), Davao del Sur (cacao), Sultan Kudarat (coffee Arabica/Robusta), Sulu (lanzones, mangosteen, Excelsa/Liberica)."
+            "1. Classic Provincial Agricultural Identities (Check PSA for Exact Yearly Rank)",
+            "• Rice: Nueva Ecija, Isabela, Pangasinan, Tarlac, Iloilo.",
+            "• Yellow/White Corn: Isabela, Bukidnon, South Cotabato, Cagayan, Maguindanao.",
+            "• Sugarcane: Negros Occidental (largest sugar bowl), Bukidnon, Negros Oriental, Batangas.",
+            "• Temperate Vegetables & Strawberries: Benguet ('Salad Bowl').",
+            "• Onion & Garlic: Nueva Ecija (Bongabon — onion capital), Ilocos Norte (garlic).",
+            "• Tobacco: Ilocos Norte, Ilocos Sur, La Union, Abra, Isabela.",
+            "• Abaca: Catanduanes, Leyte, Davao Oriental, Albay.",
+            "• Pineapple: Bukidnon, South Cotabato, Camarines Norte (Formosa/Queen).",
+            "• Mango: Pangasinan, Guimaras (protected GI sweet mango island), Zambales, Cebu.",
+            "• Coffee / Cacao: Sultan Kudarat, Bukidnon, Cavite (coffee); Davao provinces (cacao capital)."
           ],
           "quiz": [
             {
-              "q": "This province is the top producer of cutflowers Chrysanthemum, gladiola, and roses:",
+              "q": "Which province is historically famous as the largest producer of palay (rice) inside Central Luzon?",
               "choices": [
                 "Benguet",
-                "Albay",
-                "Quezon",
-                "Palawan"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q705"
-            },
-            {
-              "q": "Sugarcane has the most production in which province?",
-              "choices": [
-                "Negros Occidental",
-                "Negros Oriental",
-                "Pangasinan",
-                "Isabela"
-              ],
-              "answer": 0,
-              "source": "Crop Science Q687"
-            },
-            {
-              "q": "The top producer of ube belongs to this province in the Visayas:",
-              "choices": [
-                "Cebu",
-                "Bohol",
-                "Samar",
-                "Leyte"
+                "Nueva Ecija",
+                "Guimaras",
+                "Catanduanes"
               ],
               "answer": 1,
-              "source": "Crop Science Q759"
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Which province has the highest asparagus production?",
+              "q": "Negros Occidental is widely regarded as the historic center of which Philippine industrial crop?",
               "choices": [
-                "Bukidnon",
-                "Laguna",
-                "Benguet",
-                "South Cotabato"
+                "Tobacco",
+                "Sugarcane",
+                "Garlic",
+                "Strawberry"
               ],
-              "answer": 3,
-              "source": "Crop Science Q765"
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             },
             {
-              "q": "Central Luzon is the top producer of onion. The top onion producer at the provincial level is:",
+              "q": "Which island province holds strong geographical-indication fame for sweet export Carabao mangoes?",
               "choices": [
-                "Nueva Ecija",
-                "Nueva Viscaya",
                 "Ilocos Norte",
-                "Isabela"
+                "Guimaras",
+                "Catanduanes",
+                "Batanes"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which Bicol island province is traditionally known for producing a major share of the nation's abaca fiber?",
+              "choices": [
+                "Catanduanes",
+                "Nueva Ecija",
+                "Bukidnon",
+                "Tarlac"
               ],
               "answer": 0,
-              "source": "Crop Science Q753"
+              "source": "Original LEA Practice Item"
+            },
+            {
+              "q": "Which two provinces are classic leaders in Philippine onion (Bongabon) and garlic production, respectively?",
+              "choices": [
+                "Benguet & Davao",
+                "Nueva Ecija & Ilocos Norte",
+                "Leyte & Bohol",
+                "Cavite & Sorsogon"
+              ],
+              "answer": 1,
+              "source": "Original LEA Practice Item"
             }
           ]
         }
